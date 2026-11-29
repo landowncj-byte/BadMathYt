@@ -1,0 +1,21 @@
+{
+ "file": "7401242188027350314/video.mp4",
+ "duration_s": 38.88,
+ "cuts": 6,
+ "cuts_per_10s": 1.54,
+ "longest_no_cut_s": 9.88,
+ "first_cut_s": 4.125,
+ "pct_time_moving": 83.2,
+ "longest_static_s": 1.25,
+ "longest_static_at_s": 2.75,
+ "first3s_change": 0.0329,
+ "cut_times": [
+  4.12,
+  11.0,
+  20.88,
+  29.75,
+  32.88,
+  36.25
+ ],
+ "label": "7401242188027350314"
+}

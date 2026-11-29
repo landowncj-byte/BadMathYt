@@ -1,0 +1,23 @@
+[  0.1] There are many reasons why you want to keep a model internal.
+[  4.0] The main one being it's not safe to put into the hands of just the average person because
+[  8.9] we don't know whether it can go off and do malicious things on its own or whether it
+[ 13.6] could be kind of jailbroken in any way.
+[ 15.5] That's why AI labs have gone through a whole process with the government and internally
+[ 19.7] of kind of clamping down on security of these models.
+[ 22.7] We saw the hugging face attack earlier this year and a string of other cyber attacks.
+[ 25.6] We don't want that to repeat.
+[ 26.4] If we can't effectively distribute these AI models and intelligence to anyone and
+[ 31.1] everyone around the world, then how do we feel about an anthropic and
+[ 35.4] open AI becoming the major discoverers of every major breakthrough,
+[ 41.4] whether it's in pharmaceuticals, medicine, science, materials, engineering,
+[ 46.2] and then dominating and owning that for the foreseeable future?
+[ 49.7] You kind of have one, two, maybe three companies which are then effectively
+[ 55.5] going to be gatekeeping some of the highest orders of intelligence available
+[ 59.9] to only a very select few.
+[ 61.6] There's going to be this incredible intelligence gap where you can't get
+[ 65.6] ahead of the competition or the best in your field unless you have access
+[ 69.4] to these models and if a few companies are gatekeeping it,
+[ 71.5] I don't think that's a good future.
+[ 73.6] Of course, the alternative is going to be things like open source democratization
+[ 78.0] of infrastructure and hardware, making it more accessible to privately own
+[ 81.4] your data and run your own private AI.

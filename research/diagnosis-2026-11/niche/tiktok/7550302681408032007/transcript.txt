@@ -1,0 +1,11 @@
+[  0.0] Would you take 1 million dollars up front or a single penny that is doubled for 30 days?
+[  8.1] So day 1, 2, 3, 4 and day 5 we have 16 cents.
+[ 13.0] Still just some spare change.
+[ 15.3] Now if we move over to day 10 we have 5 dollars.
+[ 18.4] Not enough but maybe enough for a coffee.
+[ 21.3] Now we're going to jump over to day 25.
+[ 24.0] That is enough to buy a brand new Porsche.
+[ 27.2] And from there we're going to jump to day 30.
+[ 30.6] That is over 5 million dollars.
+[ 33.1] All from a penny just doubling daily.
+[ 35.8] This is what exponential growth really looks like.

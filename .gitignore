@@ -72,3 +72,4 @@ research/diagnosis-2026-11/reels/*/audio.wav
 # niche study downloads (third-party, study only)
 research/diagnosis-2026-11/niche/**/*.mp4
 research/diagnosis-2026-11/niche/**/*.wav
+research/diagnosis-2026-11/niche/youtube/*/sb_*

@@ -1,0 +1,6 @@
+[  0.0] A universal basic income is a financial support system that gives money to everybody in an
+[  5.1] economy with very few exceptions. Normally UBI proposals don't include payments for people
+[ 10.8] under the age of 18, or people who are not citizens of the country making the payment.
+[ 15.8] Outside of that, everybody gets it. And everybody gets the same amount. It's universal.
+[ 22.2] If you are a student studying full-time, you get the UBI. If you are a working professional,
+[ 27.0] you get the UBI. If you are a multi-millionaire, you get the UBI.
