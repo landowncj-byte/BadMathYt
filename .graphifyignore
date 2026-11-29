@@ -1,0 +1,12 @@
+# graphify: keep the graph to code and docs (see research/TOOLS-REVIEW.md). Run `/graphify tools` or `/graphify brand/engine-v2`, not `/graphify .`
+videos/
+archive/
+inbox/
+node_modules/
+research/diagnosis-2026-11/niche/
+research/diagnosis-2026-11/reels/
+brand/photos/
+brand/sfx-library/
+**/*.mp4
+**/*.wav
+**/*.mp3

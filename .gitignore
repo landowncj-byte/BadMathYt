@@ -68,3 +68,7 @@ node_modules/
 # diagnosis: third-party reels and audio stay local
 research/diagnosis-2026-11/reels/*/video.mp4
 research/diagnosis-2026-11/reels/*/audio.wav
+
+# niche study downloads (third-party, study only)
+research/diagnosis-2026-11/niche/**/*.mp4
+research/diagnosis-2026-11/niche/**/*.wav
