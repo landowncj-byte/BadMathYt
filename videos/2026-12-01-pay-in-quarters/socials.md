@@ -6,7 +6,7 @@ Title: What If Your Boss Paid Your Whole Year in Quarters?
 Description:
 The typical full-time worker makes about $1,232 a week, about $64,064 a year. Paid in quarters, that's 256,256 coins. One week alone is about 4,928 quarters, 61.6 pounds, more than a normal 50-lb airline bag. The whole year weighs about 3,203 pounds, more than a Honda Civic sedan (2,877 lb). Pay the same money in $100 bills and it's about 640 bills, around 22 ounces: about one basketball.
 
-Sources: BLS weekly earnings (Oct 2026), US Mint coin specs, BEP, Honda specs, NBA rules. Scenes are illustrations. Sounds and music CC0 ("FBI OPEN UP PVII" not used). Pure arithmetic, not financial advice.
+Sources: BLS weekly earnings (Oct 2026), US Mint coin specs, BEP, Honda specs, NBA rules. Scenes are illustrations. Sounds and music CC0. Pure arithmetic, not financial advice.
 #shorts #money #math #whatif #badmath
 First comment: How many quarters could you carry home? 👇
 

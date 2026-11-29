@@ -128,3 +128,8 @@ mix.py bed -24 → -30 LUFS, vocal-band EQ dip, harder ducking, SFX bus -3 dB. E
 
 ## 2026-11-29: OLD STYLE CANCELLED (owner: "cancel all the old style videos")
 All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: double or nothing, anna delvey, van meegeren, million or 100 a day, victor lustig, pennies to the moon, billionaires split, hitler diaries; + the "fakes" long-form). Already-published posts stay live. Only v3 episodes from here (RULES 140: 3 Shorts/day at 16:00Z · 20:00Z · 00:00Z = 11 AM · 3 PM · 7 PM ET, + 1 long-form/week).
+
+## v3 posts (RULES 140: 16:00Z · 20:00Z · 00:00Z)
+| topic | slot | post ids (YT / TT / IG / FB) | status |
+|---|---|---|---|
+| toy plane airline (Pearlman, Decoded, the standard) | 16:00Z Mon 11/30 (11 AM ET) | 363e783f / 2ac8cc7b / b16b76cb / 30dec16e | APPROVED |
