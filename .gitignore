@@ -64,3 +64,7 @@ inbox/*
 !inbox/.gitkeep
 .venv/
 node_modules/
+
+# diagnosis: third-party reels and audio stay local
+research/diagnosis-2026-11/reels/*/video.mp4
+research/diagnosis-2026-11/reels/*/audio.wav

@@ -1,0 +1,24 @@
+{
+  "name": "badmathyt",
+  "version": "1.0.0",
+  "description": "The working files for the **Bad Math** channel: the math behind money's wildest hypotheticals (**What If**) and biggest documented cons (**Decoded**).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/landowncj-byte/BadMathYt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/landowncj-byte/BadMathYt/issues"
+  },
+  "homepage": "https://github.com/landowncj-byte/BadMathYt#readme",
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}

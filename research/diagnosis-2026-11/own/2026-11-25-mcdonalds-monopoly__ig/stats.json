@@ -1,0 +1,19 @@
+{
+ "file": "videos/2026-11-25-mcdonalds-monopoly/ig/video.mp4",
+ "duration_s": 17.88,
+ "cuts": 4,
+ "cuts_per_10s": 2.24,
+ "longest_no_cut_s": 8.0,
+ "first_cut_s": 0.125,
+ "pct_time_moving": 67.6,
+ "longest_static_s": 1.25,
+ "longest_static_at_s": 16.0,
+ "first3s_change": 0.0325,
+ "cut_times": [
+  0.12,
+  4.88,
+  12.88,
+  14.12
+ ],
+ "label": "2026-11-25-mcdonalds-monopoly__ig"
+}

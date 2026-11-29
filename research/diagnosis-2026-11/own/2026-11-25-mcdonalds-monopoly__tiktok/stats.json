@@ -1,0 +1,22 @@
+{
+ "file": "videos/2026-11-25-mcdonalds-monopoly/tiktok/video.mp4",
+ "duration_s": 33.75,
+ "cuts": 7,
+ "cuts_per_10s": 2.07,
+ "longest_no_cut_s": 11.88,
+ "first_cut_s": 7.0,
+ "pct_time_moving": 61.9,
+ "longest_static_s": 1.5,
+ "longest_static_at_s": 21.0,
+ "first3s_change": 0.0308,
+ "cut_times": [
+  7.0,
+  8.75,
+  20.62,
+  27.25,
+  27.75,
+  29.12,
+  33.62
+ ],
+ "label": "2026-11-25-mcdonalds-monopoly__tiktok"
+}

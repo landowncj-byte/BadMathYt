@@ -1,0 +1,16 @@
+{
+ "file": "research/diagnosis-2026-11/reels/DdXP2FTOhfj/video.mp4",
+ "duration_s": 39.38,
+ "cuts": 1,
+ "cuts_per_10s": 0.25,
+ "longest_no_cut_s": 36.88,
+ "first_cut_s": 36.875,
+ "pct_time_moving": 43.9,
+ "longest_static_s": 3.75,
+ "longest_static_at_s": 13.75,
+ "first3s_change": 0.0415,
+ "cut_times": [
+  36.88
+ ],
+ "label": "research__diagnosis-2026-11__reels__DdXP2FTOhfj"
+}

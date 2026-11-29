@@ -1,0 +1,24 @@
+{
+ "file": "videos/2026-11-25-overdraft-apr/video.mp4",
+ "duration_s": 51.88,
+ "cuts": 9,
+ "cuts_per_10s": 1.73,
+ "longest_no_cut_s": 12.0,
+ "first_cut_s": 4.625,
+ "pct_time_moving": 34.8,
+ "longest_static_s": 4.5,
+ "longest_static_at_s": 21.25,
+ "first3s_change": 0.0221,
+ "cut_times": [
+  4.62,
+  6.75,
+  13.88,
+  18.75,
+  30.75,
+  34.25,
+  38.12,
+  47.0,
+  49.75
+ ],
+ "label": "2026-11-25-overdraft-apr"
+}

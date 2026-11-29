@@ -1,0 +1,32 @@
+{
+ "file": "videos/2026-11-24-fyre-bail/tiktok/video.mp4",
+ "duration_s": 31.0,
+ "cuts": 17,
+ "cuts_per_10s": 5.48,
+ "longest_no_cut_s": 3.38,
+ "first_cut_s": 0.375,
+ "pct_time_moving": 60.2,
+ "longest_static_s": 1.0,
+ "longest_static_at_s": 0.75,
+ "first3s_change": 0.0497,
+ "cut_times": [
+  0.38,
+  2.0,
+  3.62,
+  5.12,
+  7.0,
+  8.88,
+  12.12,
+  14.5,
+  16.38,
+  18.0,
+  19.88,
+  23.25,
+  24.0,
+  25.25,
+  27.25,
+  29.25,
+  30.75
+ ],
+ "label": "2026-11-24-fyre-bail__tiktok"
+}

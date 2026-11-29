@@ -1,0 +1,26 @@
+{
+ "file": "videos/2026-11-25-parlay-math/tiktok/video.mp4",
+ "duration_s": 28.38,
+ "cuts": 11,
+ "cuts_per_10s": 3.88,
+ "longest_no_cut_s": 5.5,
+ "first_cut_s": 3.25,
+ "pct_time_moving": 65.5,
+ "longest_static_s": 1.25,
+ "longest_static_at_s": 13.5,
+ "first3s_change": 0.0413,
+ "cut_times": [
+  3.25,
+  6.0,
+  7.12,
+  8.38,
+  10.88,
+  13.25,
+  15.0,
+  16.62,
+  19.12,
+  21.0,
+  22.88
+ ],
+ "label": "2026-11-25-parlay-math__tiktok"
+}
