@@ -15,3 +15,9 @@ Both fire into the session named in HANDOFF.md. To move: create_trigger with the
 - trig_01HsuaDHY5sosjY8XzUaTgAT "Add music to the Salad Oil Short" (one-shot, paid ElevenLabs music) — disabled 2026-11-25: conflicts with the free-music rule; video already posted.
 
 Note: scheduled tasks may expire ~30 days after creation. Daily build created 2026-11-24 → renew before ~2026-12-24.
+
+
+## 2026-11-29 status
+- Daily build `trig_01AxWKDeui5AqNP2bAbWCAk4`: DISABLED (production halt, RULES 117). Its prompt is outdated; do not re-enable it as is.
+- 6-hour check-up `trig_01GWgHcHXNB5BHJLBe9m5f7Q`: DISABLED.
+- Comment sweep `trig_01Mba35oBybPbDuPUXyWNyCo`: still enabled, fires into the cloud session.

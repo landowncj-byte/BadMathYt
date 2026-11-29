@@ -46,3 +46,10 @@ First Bad Math posts go out tonight (YouTube FTX 20:00 ET, lottery 22:00 ET; Tik
 - Read: longer story-led cuts hold; short fact-dump cuts die in 3 s. Next check-up will show the first rebuilt crime-show Shorts.
 
 - 2026-11-26 15:38 UTC comment sweep: no new/unread comments.
+
+## 2026-11-29 14:05 UTC pull (86 published posts) — full table in research/diagnosis-2026-11/OWN-POSTS.md
+- Median impressions per post: YouTube 45 · Instagram 133 · TikTok 187 · Facebook 211. No post left the first test audience.
+- 65–90 s videos average 10–25 s watched (goal: 50% of the video). Facebook 3–9 s. 1 share in 86 posts.
+- Best: fake prince IG 1,454 impr / 32 s / 24% skip / 29 likes; two buttons IG 1,253 / 18 s; weight-vs-height YT 996 / 38 s; penny doubled TT 25 s avg, 16% full watch.
+- Owner halted production the same day (RULES 117).
+- Comment sweep 14:30 UTC: 4 unread TikTok conversations, all our own first comments. No replies, flags or topic requests. (The sweeps of 11/26–11/29 did not run: weekly usage limit.)

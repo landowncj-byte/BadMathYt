@@ -117,3 +117,6 @@ mix.py bed -24 → -30 LUFS, vocal-band EQ dip, harder ducking, SFX bus -3 dB. E
 | pennies to the moon | 16:00Z Tue | 4cfa2d5a / 701693df / b7072428 / c088a1f0 | APPROVED (old deleted) |
 | billionaires split | 20:00Z Tue | ce9c673b / c690b943 / 8b27ff3a / 6639f62c | APPROVED (old deleted) |
 | hitler diaries | 00:00Z Wed 12/2 | 2a740733 / d55b76d7 / 1efba7f0 / f26f5e11 | APPROVED (old deleted) — ALL 18 SHORTS REMIXED |
+| LONG-FORM fakes (quieter music, same picture) | YT Tue 12/1 22:00Z | 2928feb0-3e65-4b21-abb5-4bd47b931579 | APPROVED (old 216392a3 deleted 2026-11-29) |
+
+## 2026-11-29: PRODUCTION HALTED (RULES 117). 37 posts stay scheduled through Tue 12/1; nothing new is added. See PLAN-RESET.md.

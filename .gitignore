@@ -58,3 +58,9 @@ videos/2026-11-27-five-cons/video.mp4
 **/ffmpeg2pass*
 **/video.new.mp4
 **/video.loudbed.mp4
+
+# local
+inbox/*
+!inbox/.gitkeep
+.venv/
+node_modules/
