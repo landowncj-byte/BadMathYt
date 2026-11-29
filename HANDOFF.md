@@ -118,3 +118,5 @@ Regenerate with `python3 archive/export.py` (writes all of the above).
 - After any new user rule or big decision: append to `CHANNEL.md` log AND update the relevant section here.
 - End of every work block / nightly build: update §7, run `python3 archive/export.py`, commit + push.
 - **Context budget:** each time this session's context is auto-compacted, run the export immediately. After the **3rd compaction** (or if summaries start losing detail), start a successor: `create_session` on this repo/environment with prompt "Read HANDOFF.md and take over Bad Math as the successor session", send it anything not yet in the files, move the scheduled tasks to it (§8 step 3), and tell the user the new session link.
+
+- 2026-11-29 (late): Pearlman Decoded (toy_plane_airline) preview v3 sent for approval: grade-2.3 script re-voiced (61 s), RULES 137-139 applied (third-grade scripts; every person/place fits the story: new lou/grandpa/judge/police/senior extras; detailed you-are-there scenes: crowds, new accountant_office set, folder prop, court plaque, CC0 place ambience). Next: on approval schedule it + Field vs Court (What If) via PostFast; engine changes stay local.
