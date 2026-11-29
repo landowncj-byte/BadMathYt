@@ -51,3 +51,11 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | Fri 12/4 heists long-form | heist_bed_2, mystery_bed_3, orchestral_bed_3, synth_bed_2, quirky_bed_1, acoustic_bed_3 (per chapter) |
 | fake_prince (Town Story Engine pilot) | noir_bed_2 |
 | fake prince v3 | noir_bed_2 (CC0) |
+| toy plane airline (v3) | mystery_bed_2 (CC0) |
+| field vs court (v3) | gameshow_bed_1 (CC0) |
+| pay in quarters (v3) | funk_bed_3 (CC0) |
+| fort knox (v3) | heist_bed_1 (CC0) |
+| epa fake spy (v3) | heist_bed_2 (CC0) |
+| twelve days (v3) | christmas_bed_1 = "Xmas Jam 2" by NERDtasticBEATS (CC0, Freesound 666572) |
+| eric conn (v3) | noir_bed_2 (CC0) |
+| fat leonard (v3) | heist_bed_3 (CC0) |

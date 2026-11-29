@@ -132,4 +132,5 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 ## v3 posts (RULES 140: 16:00Z · 20:00Z · 00:00Z)
 | topic | slot | post ids (YT / TT / IG / FB) | status |
 |---|---|---|---|
-| toy plane airline (Pearlman, Decoded, the standard) | 16:00Z Mon 11/30 (11 AM ET) | 363e783f / 2ac8cc7b / b16b76cb / 30dec16e | APPROVED |
+| toy plane airline (Pearlman, Decoded, the standard) | 00:00Z Mon 11/30 (7 PM ET Sun) — moved up so Sun has 3 posts; remixed with louder bed (RULES 141) | 9a3a945e / 6a6e7bf4 / 1664eb30 / 51ea6f53 | APPROVED |
+| field vs court (What If) | 02:00Z Mon 11/30 (9 PM ET Sun) | 4c3cccb9 / b192c16b / dbd8c9dc / 22dbbaac | APPROVED |

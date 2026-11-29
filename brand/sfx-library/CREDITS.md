@@ -243,3 +243,4 @@ All CC0 1.0, sourced from Freesound with the license filter "Creative Commons 0"
 | `music/acoustic_bed_1.mp3` | Positive Acoustic Guitar Background Music | guitarman213 | CC0 1.0 | <https://freesound.org/people/guitarman213/sounds/712071> |
 | `music/acoustic_bed_2.mp3` | Dark Instrumental | AlmightyPsyche | CC0 1.0 | <https://freesound.org/people/AlmightyPsyche/sounds/494905> |
 | `music/acoustic_bed_3.mp3` | Happy Acoustic Guitar | guitarman213 | CC0 1.0 | <https://freesound.org/people/guitarman213/sounds/713738> |
+| `music/christmas_bed_1.mp3` | Xmas Jam 2 .mp3 | NERDtasticBEATS | CC0 1.0 | <https://freesound.org/people/NERDtasticBEATS/sounds/666572> |
