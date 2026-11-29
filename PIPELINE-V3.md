@@ -2,10 +2,10 @@
 
 The owner approved this recipe on the Fake Prince pilot ("now that you have created it and it looks good… you got the system pretty down"). It replaces the engine-v2 canvas Shorts for new posts. Rules it rests on: RULES 117–130 and `research/diagnosis-2026-11/FINDINGS.md`. Everything is made and shipped **on the owner's PC**; the Town Story Engine lives at `inbox/town-story-engine` (git-ignored, never pushed).
 
-Reference episode (copy it for every new one): `inbox/town-story-engine/bounce/clips/fake_prince/`.
+Reference episode (copy it for every new one): **`inbox/town-story-engine/bounce/clips/toy_plane_airline/`** (RULES 140; was fake_prince). Its `make_plan.py`, `gfx/episode.js`, `gfx/sfx_cues.py` (hits + place ambience) and `CAST-SETS.md` are the templates.
 
 ## 0. Cadence and format
-- **2 posts a day per platform: 1 Decoded + 1 What If** (owner 2026-11-29). Never schedule more than 7 days out.
+- **3 Shorts a day per platform at 11:00 · 15:00 · 19:00 ET, mixed Decoded / What If, + 1 long-form a week on YouTube** (owner 2026-11-29, RULES 140). Never schedule more than 7 days out.
 - **One video per topic**, posted to YouTube, TikTok, Instagram and Facebook with **captions, first comment and hashtags written per platform** (owner 2026-11-29). This replaces STYLE §15's three cuts per topic.
 - Length 45–60 s (FINDINGS: YouTube's 60–90 s bucket was weakest). Narration ~190–210 wpm.
 - Show the owner the preview before the final only when asked; otherwise ship (owner: "just go ahead").
@@ -21,7 +21,7 @@ Score every idea 0–2 on each line; script only at **9+/12**, never with a 0 on
 Research format: `research/<date>/<slug>/research.md` (copy `research/2026-11-26/gignac-fake-prince/research.md`).
 
 ## 2. Script
-Loop chain (RULES 119): stakes + deadline in sentence 1 → big question → head fake → re-hook → payoff → callback ending (no "follow"). Stakes first, context second (FINDINGS §4). 160–190 words. Decoded opens on the person and the money, never on a date. Use the research file's safe wording only.
+Loop chain (RULES 119): stakes + deadline in sentence 1 → big question → head fake → re-hook → payoff → callback ending, then ONE comment-question CTA tied to the story (RULES 140; never follow/like/subscribe). Grade 3 or lower on brand/tools/readability.py (RULES 137). Stakes first, context second (FINDINGS §4). 160–190 words. Decoded opens on the person and the money, never on a date. Use the research file's safe wording only.
 
 ## 3. Voice
 ElevenLabs **Owen** (`83MXTnoLsr3jX4Sl4gL4`, model `eleven_v4`), **one take** (`generations_count: 1`) via the ElevenLabs connector. Download the take to `bounce/clips/<slug>/audio/vo_raw.mp3`, then `py make_video.py voice <slug> --target <s>` (target = words ÷ 3.25, i.e. ~195 wpm; keep the speed-up ≤ 1.15).

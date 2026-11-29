@@ -125,3 +125,6 @@ mix.py bed -24 → -30 LUFS, vocal-band EQ dip, harder ducking, SFX bus -3 dB. E
 | topic | slot | post ids (YT / TT / IG / FB) | status |
 |---|---|---|---|
 | fake prince v3 (Decoded pilot) | 23:00Z Sun 11/29 (6 PM ET) | c9cfab2e / dd9cc238 / 3f9daf6b / d0757208 | APPROVED |
+
+## 2026-11-29: OLD STYLE CANCELLED (owner: "cancel all the old style videos")
+All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: double or nothing, anna delvey, van meegeren, million or 100 a day, victor lustig, pennies to the moon, billionaires split, hitler diaries; + the "fakes" long-form). Already-published posts stay live. Only v3 episodes from here (RULES 140: 3 Shorts/day at 16:00Z · 20:00Z · 00:00Z = 11 AM · 3 PM · 7 PM ET, + 1 long-form/week).
