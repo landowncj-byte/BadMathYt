@@ -1,0 +1,341 @@
+{
+ "id": "DgK1SSavP93",
+ "duration": 36.6,
+ "words_total": 66,
+ "wpm": 109,
+ "first_word_at": 0.0,
+ "first15": "You make every day feel like it's Christmas I don't wanna stop feeling like the first thing on the wish list Right up at the top, I can't deny what",
+ "full": "You make every day feel like it's Christmas I don't wanna stop feeling like the first thing on the wish list Right up at the top, I can't deny what I'm feeling inside Nothing to think about the way you treat me like You make every day feel like it's Christmas Everything that I'm with you Everything that I'm with you Every day, whatever it is",
+ "words": [
+  [
+   0.0,
+   0.88,
+   " You"
+  ],
+  [
+   0.88,
+   1.4,
+   " make"
+  ],
+  [
+   1.4,
+   2.0,
+   " every"
+  ],
+  [
+   2.0,
+   2.34,
+   " day"
+  ],
+  [
+   2.34,
+   2.72,
+   " feel"
+  ],
+  [
+   2.72,
+   3.38,
+   " like"
+  ],
+  [
+   3.38,
+   4.16,
+   " it's"
+  ],
+  [
+   4.16,
+   4.22,
+   " Christmas"
+  ],
+  [
+   4.86,
+   5.28,
+   " I"
+  ],
+  [
+   5.28,
+   5.84,
+   " don't"
+  ],
+  [
+   5.84,
+   6.2,
+   " wanna"
+  ],
+  [
+   6.2,
+   6.62,
+   " stop"
+  ],
+  [
+   6.62,
+   7.62,
+   " feeling"
+  ],
+  [
+   7.62,
+   8.38,
+   " like"
+  ],
+  [
+   8.38,
+   8.62,
+   " the"
+  ],
+  [
+   8.62,
+   8.94,
+   " first"
+  ],
+  [
+   8.94,
+   9.46,
+   " thing"
+  ],
+  [
+   9.46,
+   9.98,
+   " on"
+  ],
+  [
+   9.98,
+   10.4,
+   " the"
+  ],
+  [
+   10.4,
+   10.68,
+   " wish"
+  ],
+  [
+   10.68,
+   11.4,
+   " list"
+  ],
+  [
+   11.84,
+   12.26,
+   " Right"
+  ],
+  [
+   12.26,
+   12.54,
+   " up"
+  ],
+  [
+   12.54,
+   12.72,
+   " at"
+  ],
+  [
+   12.72,
+   12.9,
+   " the"
+  ],
+  [
+   12.9,
+   13.26,
+   " top,"
+  ],
+  [
+   13.28,
+   13.9,
+   " I"
+  ],
+  [
+   13.9,
+   14.72,
+   " can't"
+  ],
+  [
+   14.72,
+   14.72,
+   " deny"
+  ],
+  [
+   14.72,
+   15.02,
+   " what"
+  ],
+  [
+   15.02,
+   15.2,
+   " I'm"
+  ],
+  [
+   15.2,
+   15.56,
+   " feeling"
+  ],
+  [
+   15.56,
+   16.42,
+   " inside"
+  ],
+  [
+   16.72,
+   17.14,
+   " Nothing"
+  ],
+  [
+   17.14,
+   17.46,
+   " to"
+  ],
+  [
+   17.46,
+   17.7,
+   " think"
+  ],
+  [
+   17.7,
+   18.06,
+   " about"
+  ],
+  [
+   18.06,
+   18.32,
+   " the"
+  ],
+  [
+   18.32,
+   18.52,
+   " way"
+  ],
+  [
+   18.52,
+   18.7,
+   " you"
+  ],
+  [
+   18.7,
+   18.9,
+   " treat"
+  ],
+  [
+   18.9,
+   19.16,
+   " me"
+  ],
+  [
+   19.16,
+   19.62,
+   " like"
+  ],
+  [
+   19.62,
+   20.54,
+   " You"
+  ],
+  [
+   20.54,
+   21.02,
+   " make"
+  ],
+  [
+   21.02,
+   21.74,
+   " every"
+  ],
+  [
+   21.74,
+   22.08,
+   " day"
+  ],
+  [
+   22.08,
+   22.5,
+   " feel"
+  ],
+  [
+   22.5,
+   23.12,
+   " like"
+  ],
+  [
+   23.12,
+   23.5,
+   " it's"
+  ],
+  [
+   23.5,
+   24.1,
+   " Christmas"
+  ],
+  [
+   24.1,
+   25.68,
+   " Everything"
+  ],
+  [
+   25.68,
+   26.28,
+   " that"
+  ],
+  [
+   26.28,
+   26.52,
+   " I'm"
+  ],
+  [
+   26.52,
+   26.74,
+   " with"
+  ],
+  [
+   26.74,
+   27.24,
+   " you"
+  ],
+  [
+   31.26,
+   32.12,
+   " Everything"
+  ],
+  [
+   32.12,
+   32.76,
+   " that"
+  ],
+  [
+   32.76,
+   33.06,
+   " I'm"
+  ],
+  [
+   33.06,
+   33.34,
+   " with"
+  ],
+  [
+   33.34,
+   33.88,
+   " you"
+  ],
+  [
+   33.88,
+   34.22,
+   " Every"
+  ],
+  [
+   34.22,
+   34.72,
+   " day,"
+  ],
+  [
+   35.02,
+   35.3,
+   " whatever"
+  ],
+  [
+   35.3,
+   36.12,
+   " it"
+  ],
+  [
+   36.12,
+   36.48,
+   " is"
+  ]
+ ]
+}

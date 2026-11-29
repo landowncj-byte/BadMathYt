@@ -1,0 +1,1011 @@
+{
+ "id": "Dehcp4lCM4Z",
+ "duration": 63.6,
+ "words_total": 200,
+ "wpm": 189,
+ "first_word_at": 0.0,
+ "first15": "When I get questions, there are so often people worrying about things like market concentration, antitrust enforcement, quantitative easing, federal reserve rates, yield curve inversion, foreign exchange rates, shadow banking, M2 money supply growth,",
+ "full": "When I get questions, there are so often people worrying about things like market concentration, antitrust enforcement, quantitative easing, federal reserve rates, yield curve inversion, foreign exchange rates, shadow banking, M2 money supply growth, all these things that you hear these like super scary news headlines and doom and gloom about. But here's what people should be worrying about, making more money, spending less than you make, investing the difference. But the point is, you can like worry about this like macro and I kind of feel like it's like you're going for a run through the desert and you're like, are the tectonic plates shifting and should I be concerned about that? And the answer is like, dude, like worry about running. Like the plates may shift or they may not shift. And yeah, there might be an earthquake but you very rarely have the earth split open and fall into crevasse, but you every single day should be worried about running faster and running further if that's your goal, right? And so don't worry about the tectonic plates shifting so much, you know, vote accordingly with where your loyalties lie or whatever but worry about your own race.",
+ "words": [
+  [
+   0.0,
+   0.2,
+   " When"
+  ],
+  [
+   0.2,
+   0.32,
+   " I"
+  ],
+  [
+   0.32,
+   0.46,
+   " get"
+  ],
+  [
+   0.46,
+   0.98,
+   " questions,"
+  ],
+  [
+   1.42,
+   1.52,
+   " there"
+  ],
+  [
+   1.52,
+   1.64,
+   " are"
+  ],
+  [
+   1.64,
+   1.8,
+   " so"
+  ],
+  [
+   1.8,
+   2.12,
+   " often"
+  ],
+  [
+   2.12,
+   2.48,
+   " people"
+  ],
+  [
+   2.48,
+   2.86,
+   " worrying"
+  ],
+  [
+   2.86,
+   3.12,
+   " about"
+  ],
+  [
+   3.12,
+   3.52,
+   " things"
+  ],
+  [
+   3.52,
+   3.78,
+   " like"
+  ],
+  [
+   3.78,
+   4.2,
+   " market"
+  ],
+  [
+   4.2,
+   4.84,
+   " concentration,"
+  ],
+  [
+   5.28,
+   5.88,
+   " antitrust"
+  ],
+  [
+   5.88,
+   6.54,
+   " enforcement,"
+  ],
+  [
+   6.94,
+   7.4,
+   " quantitative"
+  ],
+  [
+   7.4,
+   8.06,
+   " easing,"
+  ],
+  [
+   8.46,
+   8.7,
+   " federal"
+  ],
+  [
+   8.7,
+   9.12,
+   " reserve"
+  ],
+  [
+   9.12,
+   9.52,
+   " rates,"
+  ],
+  [
+   9.86,
+   10.14,
+   " yield"
+  ],
+  [
+   10.14,
+   10.52,
+   " curve"
+  ],
+  [
+   10.52,
+   10.74,
+   " inversion,"
+  ],
+  [
+   11.32,
+   11.56,
+   " foreign"
+  ],
+  [
+   11.56,
+   11.8,
+   " exchange"
+  ],
+  [
+   11.8,
+   12.24,
+   " rates,"
+  ],
+  [
+   12.58,
+   12.92,
+   " shadow"
+  ],
+  [
+   12.92,
+   13.32,
+   " banking,"
+  ],
+  [
+   13.76,
+   14.1,
+   " M2"
+  ],
+  [
+   14.1,
+   14.36,
+   " money"
+  ],
+  [
+   14.36,
+   14.62,
+   " supply"
+  ],
+  [
+   14.62,
+   15.02,
+   " growth,"
+  ],
+  [
+   15.36,
+   15.6,
+   " all"
+  ],
+  [
+   15.6,
+   15.8,
+   " these"
+  ],
+  [
+   15.8,
+   16.14,
+   " things"
+  ],
+  [
+   16.14,
+   16.32,
+   " that"
+  ],
+  [
+   16.32,
+   16.44,
+   " you"
+  ],
+  [
+   16.44,
+   16.74,
+   " hear"
+  ],
+  [
+   16.74,
+   16.9,
+   " these"
+  ],
+  [
+   16.9,
+   17.06,
+   " like"
+  ],
+  [
+   17.06,
+   17.3,
+   " super"
+  ],
+  [
+   17.3,
+   17.76,
+   " scary"
+  ],
+  [
+   17.76,
+   18.36,
+   " news"
+  ],
+  [
+   18.36,
+   18.82,
+   " headlines"
+  ],
+  [
+   18.82,
+   19.16,
+   " and"
+  ],
+  [
+   19.16,
+   19.62,
+   " doom"
+  ],
+  [
+   19.62,
+   19.78,
+   " and"
+  ],
+  [
+   19.78,
+   20.0,
+   " gloom"
+  ],
+  [
+   20.0,
+   20.24,
+   " about."
+  ],
+  [
+   20.6,
+   20.78,
+   " But"
+  ],
+  [
+   20.78,
+   21.06,
+   " here's"
+  ],
+  [
+   21.06,
+   21.18,
+   " what"
+  ],
+  [
+   21.18,
+   21.4,
+   " people"
+  ],
+  [
+   21.4,
+   21.98,
+   " should"
+  ],
+  [
+   21.98,
+   22.12,
+   " be"
+  ],
+  [
+   22.12,
+   22.32,
+   " worrying"
+  ],
+  [
+   22.32,
+   22.6,
+   " about,"
+  ],
+  [
+   22.92,
+   23.16,
+   " making"
+  ],
+  [
+   23.16,
+   23.42,
+   " more"
+  ],
+  [
+   23.42,
+   23.76,
+   " money,"
+  ],
+  [
+   24.18,
+   24.56,
+   " spending"
+  ],
+  [
+   24.56,
+   24.88,
+   " less"
+  ],
+  [
+   24.88,
+   25.06,
+   " than"
+  ],
+  [
+   25.06,
+   25.2,
+   " you"
+  ],
+  [
+   25.2,
+   25.4,
+   " make,"
+  ],
+  [
+   25.84,
+   26.16,
+   " investing"
+  ],
+  [
+   26.16,
+   26.36,
+   " the"
+  ],
+  [
+   26.36,
+   26.7,
+   " difference."
+  ],
+  [
+   26.96,
+   27.16,
+   " But"
+  ],
+  [
+   27.16,
+   27.24,
+   " the"
+  ],
+  [
+   27.24,
+   27.42,
+   " point"
+  ],
+  [
+   27.42,
+   27.68,
+   " is,"
+  ],
+  [
+   27.98,
+   28.2,
+   " you"
+  ],
+  [
+   28.2,
+   28.34,
+   " can"
+  ],
+  [
+   28.34,
+   28.52,
+   " like"
+  ],
+  [
+   28.52,
+   28.8,
+   " worry"
+  ],
+  [
+   28.8,
+   29.0,
+   " about"
+  ],
+  [
+   29.0,
+   29.18,
+   " this"
+  ],
+  [
+   29.18,
+   29.3,
+   " like"
+  ],
+  [
+   29.3,
+   29.68,
+   " macro"
+  ],
+  [
+   29.68,
+   29.94,
+   " and"
+  ],
+  [
+   29.94,
+   30.22,
+   " I"
+  ],
+  [
+   30.22,
+   30.42,
+   " kind"
+  ],
+  [
+   30.42,
+   30.5,
+   " of"
+  ],
+  [
+   30.5,
+   30.64,
+   " feel"
+  ],
+  [
+   30.64,
+   30.9,
+   " like"
+  ],
+  [
+   30.9,
+   31.2,
+   " it's"
+  ],
+  [
+   31.2,
+   31.48,
+   " like"
+  ],
+  [
+   31.48,
+   31.9,
+   " you're"
+  ],
+  [
+   31.9,
+   32.08,
+   " going"
+  ],
+  [
+   32.08,
+   32.34,
+   " for"
+  ],
+  [
+   32.34,
+   32.52,
+   " a"
+  ],
+  [
+   32.52,
+   32.78,
+   " run"
+  ],
+  [
+   32.78,
+   33.56,
+   " through"
+  ],
+  [
+   33.56,
+   33.7,
+   " the"
+  ],
+  [
+   33.7,
+   33.94,
+   " desert"
+  ],
+  [
+   33.94,
+   34.18,
+   " and"
+  ],
+  [
+   34.18,
+   34.34,
+   " you're"
+  ],
+  [
+   34.34,
+   34.46,
+   " like,"
+  ],
+  [
+   34.46,
+   34.62,
+   " are"
+  ],
+  [
+   34.62,
+   34.76,
+   " the"
+  ],
+  [
+   34.76,
+   35.2,
+   " tectonic"
+  ],
+  [
+   35.2,
+   35.6,
+   " plates"
+  ],
+  [
+   35.6,
+   36.08,
+   " shifting"
+  ],
+  [
+   36.08,
+   36.48,
+   " and"
+  ],
+  [
+   36.48,
+   36.64,
+   " should"
+  ],
+  [
+   36.64,
+   36.74,
+   " I"
+  ],
+  [
+   36.74,
+   36.86,
+   " be"
+  ],
+  [
+   36.86,
+   37.08,
+   " concerned"
+  ],
+  [
+   37.08,
+   37.36,
+   " about"
+  ],
+  [
+   37.36,
+   37.6,
+   " that?"
+  ],
+  [
+   37.7,
+   38.04,
+   " And"
+  ],
+  [
+   38.04,
+   38.14,
+   " the"
+  ],
+  [
+   38.14,
+   38.3,
+   " answer"
+  ],
+  [
+   38.3,
+   38.4,
+   " is"
+  ],
+  [
+   38.4,
+   38.52,
+   " like,"
+  ],
+  [
+   38.52,
+   38.72,
+   " dude,"
+  ],
+  [
+   39.02,
+   39.24,
+   " like"
+  ],
+  [
+   39.24,
+   39.78,
+   " worry"
+  ],
+  [
+   39.78,
+   39.96,
+   " about"
+  ],
+  [
+   39.96,
+   40.24,
+   " running."
+  ],
+  [
+   40.58,
+   41.06,
+   " Like"
+  ],
+  [
+   41.06,
+   41.7,
+   " the"
+  ],
+  [
+   41.7,
+   42.44,
+   " plates"
+  ],
+  [
+   42.44,
+   42.72,
+   " may"
+  ],
+  [
+   42.72,
+   43.08,
+   " shift"
+  ],
+  [
+   43.08,
+   43.22,
+   " or"
+  ],
+  [
+   43.22,
+   43.34,
+   " they"
+  ],
+  [
+   43.34,
+   43.48,
+   " may"
+  ],
+  [
+   43.48,
+   43.7,
+   " not"
+  ],
+  [
+   43.7,
+   44.02,
+   " shift."
+  ],
+  [
+   44.64,
+   44.76,
+   " And"
+  ],
+  [
+   44.76,
+   45.06,
+   " yeah,"
+  ],
+  [
+   45.16,
+   45.72,
+   " there"
+  ],
+  [
+   45.72,
+   45.92,
+   " might"
+  ],
+  [
+   45.92,
+   46.16,
+   " be"
+  ],
+  [
+   46.16,
+   46.44,
+   " an"
+  ],
+  [
+   46.44,
+   46.68,
+   " earthquake"
+  ],
+  [
+   46.68,
+   47.0,
+   " but"
+  ],
+  [
+   47.0,
+   47.92,
+   " you"
+  ],
+  [
+   47.92,
+   48.3,
+   " very"
+  ],
+  [
+   48.3,
+   48.64,
+   " rarely"
+  ],
+  [
+   48.64,
+   48.98,
+   " have"
+  ],
+  [
+   48.98,
+   49.08,
+   " the"
+  ],
+  [
+   49.08,
+   49.28,
+   " earth"
+  ],
+  [
+   49.28,
+   49.52,
+   " split"
+  ],
+  [
+   49.52,
+   49.76,
+   " open"
+  ],
+  [
+   49.76,
+   49.9,
+   " and"
+  ],
+  [
+   49.9,
+   50.08,
+   " fall"
+  ],
+  [
+   50.08,
+   50.22,
+   " into"
+  ],
+  [
+   50.22,
+   50.74,
+   " crevasse,"
+  ],
+  [
+   50.78,
+   50.84,
+   " but"
+  ],
+  [
+   50.84,
+   50.92,
+   " you"
+  ],
+  [
+   50.92,
+   51.2,
+   " every"
+  ],
+  [
+   51.2,
+   51.4,
+   " single"
+  ],
+  [
+   51.4,
+   51.7,
+   " day"
+  ],
+  [
+   51.7,
+   51.92,
+   " should"
+  ],
+  [
+   51.92,
+   52.1,
+   " be"
+  ],
+  [
+   52.1,
+   52.36,
+   " worried"
+  ],
+  [
+   52.36,
+   52.76,
+   " about"
+  ],
+  [
+   52.76,
+   53.08,
+   " running"
+  ],
+  [
+   53.08,
+   53.5,
+   " faster"
+  ],
+  [
+   53.5,
+   53.62,
+   " and"
+  ],
+  [
+   53.62,
+   53.76,
+   " running"
+  ],
+  [
+   53.76,
+   54.04,
+   " further"
+  ],
+  [
+   54.04,
+   54.46,
+   " if"
+  ],
+  [
+   54.46,
+   54.7,
+   " that's"
+  ],
+  [
+   54.7,
+   54.76,
+   " your"
+  ],
+  [
+   54.76,
+   54.92,
+   " goal,"
+  ],
+  [
+   55.0,
+   55.08,
+   " right?"
+  ],
+  [
+   55.18,
+   55.2,
+   " And"
+  ],
+  [
+   55.2,
+   55.36,
+   " so"
+  ],
+  [
+   55.36,
+   55.84,
+   " don't"
+  ],
+  [
+   55.84,
+   55.98,
+   " worry"
+  ],
+  [
+   55.98,
+   56.1,
+   " about"
+  ],
+  [
+   56.1,
+   56.26,
+   " the"
+  ],
+  [
+   56.26,
+   56.56,
+   " tectonic"
+  ],
+  [
+   56.56,
+   56.92,
+   " plates"
+  ],
+  [
+   56.92,
+   57.3,
+   " shifting"
+  ],
+  [
+   57.3,
+   57.58,
+   " so"
+  ],
+  [
+   57.58,
+   57.84,
+   " much,"
+  ],
+  [
+   57.94,
+   57.96,
+   " you"
+  ],
+  [
+   57.96,
+   58.26,
+   " know,"
+  ],
+  [
+   58.38,
+   58.86,
+   " vote"
+  ],
+  [
+   58.86,
+   59.28,
+   " accordingly"
+  ],
+  [
+   59.28,
+   59.72,
+   " with"
+  ],
+  [
+   59.72,
+   60.04,
+   " where"
+  ],
+  [
+   60.04,
+   60.28,
+   " your"
+  ],
+  [
+   60.28,
+   61.12,
+   " loyalties"
+  ],
+  [
+   61.12,
+   61.42,
+   " lie"
+  ],
+  [
+   61.42,
+   61.54,
+   " or"
+  ],
+  [
+   61.54,
+   61.76,
+   " whatever"
+  ],
+  [
+   61.76,
+   62.02,
+   " but"
+  ],
+  [
+   62.02,
+   62.32,
+   " worry"
+  ],
+  [
+   62.32,
+   62.54,
+   " about"
+  ],
+  [
+   62.54,
+   62.98,
+   " your"
+  ],
+  [
+   62.98,
+   63.26,
+   " own"
+  ],
+  [
+   63.26,
+   63.46,
+   " race."
+  ]
+ ]
+}

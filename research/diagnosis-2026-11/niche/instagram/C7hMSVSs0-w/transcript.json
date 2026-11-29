@@ -1,0 +1,1001 @@
+{
+ "id": "C7hMSVSs0-w",
+ "duration": 125.1,
+ "words_total": 198,
+ "wpm": 98,
+ "first_word_at": 0.0,
+ "first15": "Major Charles Ingram has been a contestant twice before. Now he finally gets his chance. Confidently, he takes his place.",
+ "full": "Major Charles Ingram has been a contestant twice before. Now he finally gets his chance. Confidently, he takes his place. But this confidence doesn't last long. Ingram is often unsure of his answers. After just 7 out of 15 questions, he merely has one of his 3 jokers left. But somehow he manages to answer correctly again and again. And then the time has come. Just one more correct answer separates him from 1 million pounds. But seconds later, even though he never heard of a Google, he completely changes his guess. The tension in the studio is almost unbearable. Only two people managed to achieve that before him. An incredible run against all odds. Maybe too incredible. In fact, Major Charles Ingram cheated. He is quite possibly the biggest fraud who has ever been on television. He and his accomplices have been tried and convicted. Their heist has been publicized and fictionalized. Yet to this day they maintain their innocence. 20 years later, there are still a lot of open questions. And behind Ingram's case lurks an even weirder story. One of an underground organization that systematically exploited the show for years. How did they do it?",
+ "words": [
+  [
+   0.0,
+   0.58,
+   " Major"
+  ],
+  [
+   0.58,
+   0.58,
+   " Charles"
+  ],
+  [
+   0.58,
+   1.02,
+   " Ingram"
+  ],
+  [
+   1.02,
+   4.42,
+   " has"
+  ],
+  [
+   4.42,
+   8.2,
+   " been"
+  ],
+  [
+   8.2,
+   8.32,
+   " a"
+  ],
+  [
+   8.32,
+   8.92,
+   " contestant"
+  ],
+  [
+   8.92,
+   9.16,
+   " twice"
+  ],
+  [
+   9.16,
+   9.6,
+   " before."
+  ],
+  [
+   10.14,
+   10.28,
+   " Now"
+  ],
+  [
+   10.28,
+   10.48,
+   " he"
+  ],
+  [
+   10.48,
+   10.88,
+   " finally"
+  ],
+  [
+   10.88,
+   11.18,
+   " gets"
+  ],
+  [
+   11.18,
+   11.4,
+   " his"
+  ],
+  [
+   11.4,
+   11.8,
+   " chance."
+  ],
+  [
+   12.78,
+   13.34,
+   " Confidently,"
+  ],
+  [
+   13.48,
+   13.56,
+   " he"
+  ],
+  [
+   13.56,
+   13.82,
+   " takes"
+  ],
+  [
+   13.82,
+   14.0,
+   " his"
+  ],
+  [
+   14.0,
+   14.28,
+   " place."
+  ],
+  [
+   15.22,
+   15.38,
+   " But"
+  ],
+  [
+   15.38,
+   15.66,
+   " this"
+  ],
+  [
+   15.66,
+   16.08,
+   " confidence"
+  ],
+  [
+   16.08,
+   16.54,
+   " doesn't"
+  ],
+  [
+   16.54,
+   16.82,
+   " last"
+  ],
+  [
+   16.82,
+   17.1,
+   " long."
+  ],
+  [
+   17.64,
+   17.92,
+   " Ingram"
+  ],
+  [
+   17.92,
+   18.1,
+   " is"
+  ],
+  [
+   18.1,
+   18.36,
+   " often"
+  ],
+  [
+   18.36,
+   18.86,
+   " unsure"
+  ],
+  [
+   18.86,
+   19.12,
+   " of"
+  ],
+  [
+   19.12,
+   19.26,
+   " his"
+  ],
+  [
+   19.26,
+   19.74,
+   " answers."
+  ],
+  [
+   20.34,
+   20.58,
+   " After"
+  ],
+  [
+   20.58,
+   20.82,
+   " just"
+  ],
+  [
+   20.82,
+   21.22,
+   " 7"
+  ],
+  [
+   21.22,
+   21.38,
+   " out"
+  ],
+  [
+   21.38,
+   21.46,
+   " of"
+  ],
+  [
+   21.46,
+   21.76,
+   " 15"
+  ],
+  [
+   21.76,
+   22.32,
+   " questions,"
+  ],
+  [
+   22.58,
+   22.66,
+   " he"
+  ],
+  [
+   22.66,
+   22.96,
+   " merely"
+  ],
+  [
+   22.96,
+   23.22,
+   " has"
+  ],
+  [
+   23.22,
+   23.54,
+   " one"
+  ],
+  [
+   23.54,
+   23.68,
+   " of"
+  ],
+  [
+   23.68,
+   23.84,
+   " his"
+  ],
+  [
+   23.84,
+   24.18,
+   " 3"
+  ],
+  [
+   24.18,
+   24.62,
+   " jokers"
+  ],
+  [
+   24.62,
+   24.96,
+   " left."
+  ],
+  [
+   25.48,
+   25.62,
+   " But"
+  ],
+  [
+   25.62,
+   26.2,
+   " somehow"
+  ],
+  [
+   26.2,
+   26.58,
+   " he"
+  ],
+  [
+   26.58,
+   26.94,
+   " manages"
+  ],
+  [
+   26.94,
+   27.18,
+   " to"
+  ],
+  [
+   27.18,
+   27.44,
+   " answer"
+  ],
+  [
+   27.44,
+   28.02,
+   " correctly"
+  ],
+  [
+   28.02,
+   28.8,
+   " again"
+  ],
+  [
+   28.8,
+   29.4,
+   " and"
+  ],
+  [
+   29.4,
+   29.76,
+   " again."
+  ],
+  [
+   31.14,
+   31.86,
+   " And"
+  ],
+  [
+   31.86,
+   32.1,
+   " then"
+  ],
+  [
+   32.1,
+   32.3,
+   " the"
+  ],
+  [
+   32.3,
+   32.6,
+   " time"
+  ],
+  [
+   32.6,
+   32.8,
+   " has"
+  ],
+  [
+   32.8,
+   33.1,
+   " come."
+  ],
+  [
+   33.46,
+   33.62,
+   " Just"
+  ],
+  [
+   33.62,
+   34.06,
+   " one"
+  ],
+  [
+   34.06,
+   34.32,
+   " more"
+  ],
+  [
+   34.32,
+   34.64,
+   " correct"
+  ],
+  [
+   34.64,
+   35.1,
+   " answer"
+  ],
+  [
+   35.1,
+   35.7,
+   " separates"
+  ],
+  [
+   35.7,
+   35.92,
+   " him"
+  ],
+  [
+   35.92,
+   36.12,
+   " from"
+  ],
+  [
+   36.12,
+   36.5,
+   " 1"
+  ],
+  [
+   36.5,
+   36.82,
+   " million"
+  ],
+  [
+   36.82,
+   37.32,
+   " pounds."
+  ],
+  [
+   59.44,
+   60.16,
+   " But"
+  ],
+  [
+   60.16,
+   60.88,
+   " seconds"
+  ],
+  [
+   60.88,
+   61.26,
+   " later,"
+  ],
+  [
+   61.58,
+   61.8,
+   " even"
+  ],
+  [
+   61.8,
+   62.12,
+   " though"
+  ],
+  [
+   62.12,
+   62.38,
+   " he"
+  ],
+  [
+   62.38,
+   62.74,
+   " never"
+  ],
+  [
+   62.74,
+   63.08,
+   " heard"
+  ],
+  [
+   63.08,
+   63.24,
+   " of"
+  ],
+  [
+   63.24,
+   63.38,
+   " a"
+  ],
+  [
+   63.38,
+   63.6,
+   " Google,"
+  ],
+  [
+   64.12,
+   64.24,
+   " he"
+  ],
+  [
+   64.24,
+   64.84,
+   " completely"
+  ],
+  [
+   64.84,
+   65.5,
+   " changes"
+  ],
+  [
+   65.5,
+   65.8,
+   " his"
+  ],
+  [
+   65.8,
+   66.24,
+   " guess."
+  ],
+  [
+   66.74,
+   66.9,
+   " The"
+  ],
+  [
+   66.9,
+   68.86,
+   " tension"
+  ],
+  [
+   68.86,
+   69.06,
+   " in"
+  ],
+  [
+   69.06,
+   69.18,
+   " the"
+  ],
+  [
+   69.18,
+   69.54,
+   " studio"
+  ],
+  [
+   69.54,
+   69.84,
+   " is"
+  ],
+  [
+   69.84,
+   70.16,
+   " almost"
+  ],
+  [
+   70.16,
+   70.98,
+   " unbearable."
+  ],
+  [
+   75.86,
+   76.58,
+   " Only"
+  ],
+  [
+   76.58,
+   76.9,
+   " two"
+  ],
+  [
+   76.9,
+   77.26,
+   " people"
+  ],
+  [
+   77.26,
+   77.72,
+   " managed"
+  ],
+  [
+   77.72,
+   78.04,
+   " to"
+  ],
+  [
+   78.04,
+   78.5,
+   " achieve"
+  ],
+  [
+   78.5,
+   78.7,
+   " that"
+  ],
+  [
+   78.7,
+   78.98,
+   " before"
+  ],
+  [
+   78.98,
+   79.3,
+   " him."
+  ],
+  [
+   79.7,
+   79.84,
+   " An"
+  ],
+  [
+   79.84,
+   80.3,
+   " incredible"
+  ],
+  [
+   80.3,
+   80.74,
+   " run"
+  ],
+  [
+   80.74,
+   81.3,
+   " against"
+  ],
+  [
+   81.3,
+   81.84,
+   " all"
+  ],
+  [
+   81.84,
+   82.24,
+   " odds."
+  ],
+  [
+   82.96,
+   83.3,
+   " Maybe"
+  ],
+  [
+   83.3,
+   84.16,
+   " too"
+  ],
+  [
+   84.16,
+   84.7,
+   " incredible."
+  ],
+  [
+   85.44,
+   85.56,
+   " In"
+  ],
+  [
+   85.56,
+   85.92,
+   " fact,"
+  ],
+  [
+   86.26,
+   86.5,
+   " Major"
+  ],
+  [
+   86.5,
+   86.92,
+   " Charles"
+  ],
+  [
+   86.92,
+   87.38,
+   " Ingram"
+  ],
+  [
+   87.38,
+   88.02,
+   " cheated."
+  ],
+  [
+   88.68,
+   88.78,
+   " He"
+  ],
+  [
+   88.78,
+   88.92,
+   " is"
+  ],
+  [
+   88.92,
+   89.14,
+   " quite"
+  ],
+  [
+   89.14,
+   89.64,
+   " possibly"
+  ],
+  [
+   89.64,
+   89.92,
+   " the"
+  ],
+  [
+   89.92,
+   90.28,
+   " biggest"
+  ],
+  [
+   90.28,
+   90.74,
+   " fraud"
+  ],
+  [
+   90.74,
+   91.04,
+   " who"
+  ],
+  [
+   91.04,
+   91.2,
+   " has"
+  ],
+  [
+   91.2,
+   91.5,
+   " ever"
+  ],
+  [
+   91.5,
+   91.78,
+   " been"
+  ],
+  [
+   91.78,
+   91.96,
+   " on"
+  ],
+  [
+   91.96,
+   92.36,
+   " television."
+  ],
+  [
+   93.18,
+   93.4,
+   " He"
+  ],
+  [
+   93.4,
+   93.64,
+   " and"
+  ],
+  [
+   93.64,
+   93.82,
+   " his"
+  ],
+  [
+   93.82,
+   94.44,
+   " accomplices"
+  ],
+  [
+   94.44,
+   94.72,
+   " have"
+  ],
+  [
+   94.72,
+   94.92,
+   " been"
+  ],
+  [
+   94.92,
+   95.24,
+   " tried"
+  ],
+  [
+   95.24,
+   95.48,
+   " and"
+  ],
+  [
+   95.48,
+   95.98,
+   " convicted."
+  ],
+  [
+   96.4,
+   96.54,
+   " Their"
+  ],
+  [
+   96.54,
+   96.88,
+   " heist"
+  ],
+  [
+   96.88,
+   97.06,
+   " has"
+  ],
+  [
+   97.06,
+   97.26,
+   " been"
+  ],
+  [
+   97.26,
+   98.04,
+   " publicized"
+  ],
+  [
+   98.04,
+   98.28,
+   " and"
+  ],
+  [
+   98.28,
+   99.2,
+   " fictionalized."
+  ],
+  [
+   99.46,
+   99.66,
+   " Yet"
+  ],
+  [
+   99.66,
+   100.1,
+   " to"
+  ],
+  [
+   100.1,
+   100.36,
+   " this"
+  ],
+  [
+   100.36,
+   100.64,
+   " day"
+  ],
+  [
+   100.64,
+   100.82,
+   " they"
+  ],
+  [
+   100.82,
+   101.46,
+   " maintain"
+  ],
+  [
+   101.46,
+   101.78,
+   " their"
+  ],
+  [
+   101.78,
+   102.32,
+   " innocence."
+  ],
+  [
+   104.94,
+   105.58,
+   " 20"
+  ],
+  [
+   105.58,
+   105.9,
+   " years"
+  ],
+  [
+   105.9,
+   106.3,
+   " later,"
+  ],
+  [
+   106.42,
+   106.54,
+   " there"
+  ],
+  [
+   106.54,
+   106.7,
+   " are"
+  ],
+  [
+   106.7,
+   107.0,
+   " still"
+  ],
+  [
+   107.0,
+   107.32,
+   " a"
+  ],
+  [
+   107.32,
+   107.66,
+   " lot"
+  ],
+  [
+   107.66,
+   108.0,
+   " of"
+  ],
+  [
+   108.0,
+   108.34,
+   " open"
+  ],
+  [
+   108.34,
+   108.8,
+   " questions."
+  ],
+  [
+   109.26,
+   109.44,
+   " And"
+  ],
+  [
+   109.44,
+   109.82,
+   " behind"
+  ],
+  [
+   109.82,
+   110.5,
+   " Ingram's"
+  ],
+  [
+   110.5,
+   110.84,
+   " case"
+  ],
+  [
+   110.84,
+   111.32,
+   " lurks"
+  ],
+  [
+   111.32,
+   111.44,
+   " an"
+  ],
+  [
+   111.44,
+   111.72,
+   " even"
+  ],
+  [
+   111.72,
+   112.24,
+   " weirder"
+  ],
+  [
+   112.24,
+   112.62,
+   " story."
+  ],
+  [
+   113.12,
+   113.34,
+   " One"
+  ],
+  [
+   113.34,
+   113.68,
+   " of"
+  ],
+  [
+   113.68,
+   113.86,
+   " an"
+  ],
+  [
+   113.86,
+   114.22,
+   " underground"
+  ],
+  [
+   114.22,
+   115.12,
+   " organization"
+  ],
+  [
+   115.12,
+   115.44,
+   " that"
+  ],
+  [
+   115.44,
+   116.32,
+   " systematically"
+  ],
+  [
+   116.32,
+   117.12,
+   " exploited"
+  ],
+  [
+   117.12,
+   117.44,
+   " the"
+  ],
+  [
+   117.44,
+   117.8,
+   " show"
+  ],
+  [
+   117.8,
+   118.28,
+   " for"
+  ],
+  [
+   118.28,
+   118.64,
+   " years."
+  ],
+  [
+   119.34,
+   119.66,
+   " How"
+  ],
+  [
+   119.66,
+   120.14,
+   " did"
+  ],
+  [
+   120.14,
+   120.34,
+   " they"
+  ],
+  [
+   120.34,
+   120.54,
+   " do"
+  ],
+  [
+   120.54,
+   120.7,
+   " it?"
+  ]
+ ]
+}

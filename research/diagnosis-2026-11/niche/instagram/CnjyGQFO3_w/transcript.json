@@ -1,0 +1,891 @@
+{
+ "id": "CnjyGQFO3_w",
+ "duration": 60.8,
+ "words_total": 176,
+ "wpm": 175,
+ "first_word_at": 0.0,
+ "first15": "was the Japan property bubble of the 1980s, the craziest economic bubble we've seen. In the 1980s, with Japan undergoing impressive industrial and economic reform and their position as a global power perceived to be much greater than it really was,",
+ "full": "was the Japan property bubble of the 1980s, the craziest economic bubble we've seen. In the 1980s, with Japan undergoing impressive industrial and economic reform and their position as a global power perceived to be much greater than it really was, the Japanese real estate market ballooned into a bubble of historic proportions. This was largely fueled by financial liberation in the country that allowed companies to invest heavily into Japanese real estate. As for the consequences that followed, for starters, the Imperial Palace of the Emperor was worth more than all of the real estate in California at the time. And despite Japan as a country being roughly the size of California, all the real estate in Japan was worth more than four times the real estate of the entire US. At the end of the 80s, the bubble popped and led to a violent recession that translated into a decade of economic turmoil in what is commonly coined the lost decade, because young adults who inherited this economy saw little to no economic prosperity.",
+ "words": [
+  [
+   0.0,
+   0.16,
+   " was"
+  ],
+  [
+   0.16,
+   0.34,
+   " the"
+  ],
+  [
+   0.34,
+   0.72,
+   " Japan"
+  ],
+  [
+   0.72,
+   1.14,
+   " property"
+  ],
+  [
+   1.14,
+   1.48,
+   " bubble"
+  ],
+  [
+   1.48,
+   1.74,
+   " of"
+  ],
+  [
+   1.74,
+   1.86,
+   " the"
+  ],
+  [
+   1.86,
+   2.76,
+   " 1980s,"
+  ],
+  [
+   2.88,
+   3.04,
+   " the"
+  ],
+  [
+   3.04,
+   3.48,
+   " craziest"
+  ],
+  [
+   3.48,
+   4.06,
+   " economic"
+  ],
+  [
+   4.06,
+   4.5,
+   " bubble"
+  ],
+  [
+   4.5,
+   4.8,
+   " we've"
+  ],
+  [
+   4.8,
+   5.04,
+   " seen."
+  ],
+  [
+   5.18,
+   5.28,
+   " In"
+  ],
+  [
+   5.28,
+   5.4,
+   " the"
+  ],
+  [
+   5.4,
+   6.34,
+   " 1980s,"
+  ],
+  [
+   6.34,
+   6.48,
+   " with"
+  ],
+  [
+   6.48,
+   6.84,
+   " Japan"
+  ],
+  [
+   6.84,
+   7.38,
+   " undergoing"
+  ],
+  [
+   7.38,
+   7.92,
+   " impressive"
+  ],
+  [
+   7.92,
+   8.58,
+   " industrial"
+  ],
+  [
+   8.58,
+   8.84,
+   " and"
+  ],
+  [
+   8.84,
+   9.2,
+   " economic"
+  ],
+  [
+   9.2,
+   9.8,
+   " reform"
+  ],
+  [
+   9.8,
+   10.28,
+   " and"
+  ],
+  [
+   10.28,
+   10.48,
+   " their"
+  ],
+  [
+   10.48,
+   10.88,
+   " position"
+  ],
+  [
+   10.88,
+   11.1,
+   " as"
+  ],
+  [
+   11.1,
+   11.2,
+   " a"
+  ],
+  [
+   11.2,
+   11.4,
+   " global"
+  ],
+  [
+   11.4,
+   11.8,
+   " power"
+  ],
+  [
+   11.8,
+   12.22,
+   " perceived"
+  ],
+  [
+   12.22,
+   12.7,
+   " to"
+  ],
+  [
+   12.7,
+   12.9,
+   " be"
+  ],
+  [
+   12.9,
+   13.16,
+   " much"
+  ],
+  [
+   13.16,
+   13.5,
+   " greater"
+  ],
+  [
+   13.5,
+   13.7,
+   " than"
+  ],
+  [
+   13.7,
+   13.82,
+   " it"
+  ],
+  [
+   13.82,
+   14.1,
+   " really"
+  ],
+  [
+   14.1,
+   14.42,
+   " was,"
+  ],
+  [
+   15.02,
+   15.12,
+   " the"
+  ],
+  [
+   15.12,
+   15.44,
+   " Japanese"
+  ],
+  [
+   15.44,
+   15.78,
+   " real"
+  ],
+  [
+   15.78,
+   16.0,
+   " estate"
+  ],
+  [
+   16.0,
+   16.44,
+   " market"
+  ],
+  [
+   16.44,
+   17.08,
+   " ballooned"
+  ],
+  [
+   17.08,
+   17.26,
+   " into"
+  ],
+  [
+   17.26,
+   17.42,
+   " a"
+  ],
+  [
+   17.42,
+   17.62,
+   " bubble"
+  ],
+  [
+   17.62,
+   18.08,
+   " of"
+  ],
+  [
+   18.08,
+   18.58,
+   " historic"
+  ],
+  [
+   18.58,
+   19.28,
+   " proportions."
+  ],
+  [
+   19.98,
+   20.32,
+   " This"
+  ],
+  [
+   20.32,
+   20.46,
+   " was"
+  ],
+  [
+   20.46,
+   20.9,
+   " largely"
+  ],
+  [
+   20.9,
+   21.28,
+   " fueled"
+  ],
+  [
+   21.28,
+   21.54,
+   " by"
+  ],
+  [
+   21.54,
+   22.02,
+   " financial"
+  ],
+  [
+   22.02,
+   22.42,
+   " liberation"
+  ],
+  [
+   22.42,
+   22.86,
+   " in"
+  ],
+  [
+   22.86,
+   22.96,
+   " the"
+  ],
+  [
+   22.96,
+   23.28,
+   " country"
+  ],
+  [
+   23.28,
+   23.72,
+   " that"
+  ],
+  [
+   23.72,
+   23.98,
+   " allowed"
+  ],
+  [
+   23.98,
+   24.46,
+   " companies"
+  ],
+  [
+   24.46,
+   24.7,
+   " to"
+  ],
+  [
+   24.7,
+   25.04,
+   " invest"
+  ],
+  [
+   25.04,
+   25.4,
+   " heavily"
+  ],
+  [
+   25.4,
+   25.64,
+   " into"
+  ],
+  [
+   25.64,
+   26.04,
+   " Japanese"
+  ],
+  [
+   26.04,
+   26.38,
+   " real"
+  ],
+  [
+   26.38,
+   26.7,
+   " estate."
+  ],
+  [
+   27.02,
+   27.48,
+   " As"
+  ],
+  [
+   27.48,
+   27.66,
+   " for"
+  ],
+  [
+   27.66,
+   27.76,
+   " the"
+  ],
+  [
+   27.76,
+   28.24,
+   " consequences"
+  ],
+  [
+   28.24,
+   28.6,
+   " that"
+  ],
+  [
+   28.6,
+   28.9,
+   " followed,"
+  ],
+  [
+   28.9,
+   29.52,
+   " for"
+  ],
+  [
+   29.52,
+   29.92,
+   " starters,"
+  ],
+  [
+   30.18,
+   30.28,
+   " the"
+  ],
+  [
+   30.28,
+   30.74,
+   " Imperial"
+  ],
+  [
+   30.74,
+   31.22,
+   " Palace"
+  ],
+  [
+   31.22,
+   31.46,
+   " of"
+  ],
+  [
+   31.46,
+   31.6,
+   " the"
+  ],
+  [
+   31.6,
+   31.82,
+   " Emperor"
+  ],
+  [
+   31.82,
+   32.08,
+   " was"
+  ],
+  [
+   32.08,
+   32.4,
+   " worth"
+  ],
+  [
+   32.4,
+   32.8,
+   " more"
+  ],
+  [
+   32.8,
+   32.98,
+   " than"
+  ],
+  [
+   32.98,
+   33.34,
+   " all"
+  ],
+  [
+   33.34,
+   33.46,
+   " of"
+  ],
+  [
+   33.46,
+   33.58,
+   " the"
+  ],
+  [
+   33.58,
+   33.86,
+   " real"
+  ],
+  [
+   33.86,
+   34.1,
+   " estate"
+  ],
+  [
+   34.1,
+   34.32,
+   " in"
+  ],
+  [
+   34.32,
+   34.82,
+   " California"
+  ],
+  [
+   34.82,
+   35.18,
+   " at"
+  ],
+  [
+   35.18,
+   35.34,
+   " the"
+  ],
+  [
+   35.34,
+   35.72,
+   " time."
+  ],
+  [
+   36.06,
+   36.56,
+   " And"
+  ],
+  [
+   36.56,
+   36.92,
+   " despite"
+  ],
+  [
+   36.92,
+   37.4,
+   " Japan"
+  ],
+  [
+   37.4,
+   37.66,
+   " as"
+  ],
+  [
+   37.66,
+   37.76,
+   " a"
+  ],
+  [
+   37.76,
+   38.04,
+   " country"
+  ],
+  [
+   38.04,
+   38.38,
+   " being"
+  ],
+  [
+   38.38,
+   38.7,
+   " roughly"
+  ],
+  [
+   38.7,
+   38.88,
+   " the"
+  ],
+  [
+   38.88,
+   39.14,
+   " size"
+  ],
+  [
+   39.14,
+   39.26,
+   " of"
+  ],
+  [
+   39.26,
+   39.76,
+   " California,"
+  ],
+  [
+   40.3,
+   40.52,
+   " all"
+  ],
+  [
+   40.52,
+   40.72,
+   " the"
+  ],
+  [
+   40.72,
+   40.94,
+   " real"
+  ],
+  [
+   40.94,
+   41.22,
+   " estate"
+  ],
+  [
+   41.22,
+   41.44,
+   " in"
+  ],
+  [
+   41.44,
+   41.8,
+   " Japan"
+  ],
+  [
+   41.8,
+   42.28,
+   " was"
+  ],
+  [
+   42.28,
+   42.56,
+   " worth"
+  ],
+  [
+   42.56,
+   42.78,
+   " more"
+  ],
+  [
+   42.78,
+   42.92,
+   " than"
+  ],
+  [
+   42.92,
+   43.24,
+   " four"
+  ],
+  [
+   43.24,
+   43.62,
+   " times"
+  ],
+  [
+   43.62,
+   43.84,
+   " the"
+  ],
+  [
+   43.84,
+   44.02,
+   " real"
+  ],
+  [
+   44.02,
+   44.3,
+   " estate"
+  ],
+  [
+   44.3,
+   44.74,
+   " of"
+  ],
+  [
+   44.74,
+   44.9,
+   " the"
+  ],
+  [
+   44.9,
+   45.36,
+   " entire"
+  ],
+  [
+   45.36,
+   45.8,
+   " US."
+  ],
+  [
+   46.18,
+   46.36,
+   " At"
+  ],
+  [
+   46.36,
+   46.5,
+   " the"
+  ],
+  [
+   46.5,
+   46.8,
+   " end"
+  ],
+  [
+   46.8,
+   46.94,
+   " of"
+  ],
+  [
+   46.94,
+   47.06,
+   " the"
+  ],
+  [
+   47.06,
+   47.6,
+   " 80s,"
+  ],
+  [
+   47.76,
+   47.9,
+   " the"
+  ],
+  [
+   47.9,
+   48.08,
+   " bubble"
+  ],
+  [
+   48.08,
+   48.48,
+   " popped"
+  ],
+  [
+   48.48,
+   48.84,
+   " and"
+  ],
+  [
+   48.84,
+   49.08,
+   " led"
+  ],
+  [
+   49.08,
+   49.3,
+   " to"
+  ],
+  [
+   49.3,
+   49.42,
+   " a"
+  ],
+  [
+   49.42,
+   49.72,
+   " violent"
+  ],
+  [
+   49.72,
+   50.24,
+   " recession"
+  ],
+  [
+   50.24,
+   50.7,
+   " that"
+  ],
+  [
+   50.7,
+   51.2,
+   " translated"
+  ],
+  [
+   51.2,
+   51.66,
+   " into"
+  ],
+  [
+   51.66,
+   51.8,
+   " a"
+  ],
+  [
+   51.8,
+   52.1,
+   " decade"
+  ],
+  [
+   52.1,
+   52.34,
+   " of"
+  ],
+  [
+   52.34,
+   52.7,
+   " economic"
+  ],
+  [
+   52.7,
+   53.22,
+   " turmoil"
+  ],
+  [
+   53.22,
+   53.76,
+   " in"
+  ],
+  [
+   53.76,
+   53.98,
+   " what"
+  ],
+  [
+   53.98,
+   54.14,
+   " is"
+  ],
+  [
+   54.14,
+   54.46,
+   " commonly"
+  ],
+  [
+   54.46,
+   54.92,
+   " coined"
+  ],
+  [
+   54.92,
+   55.24,
+   " the"
+  ],
+  [
+   55.24,
+   55.54,
+   " lost"
+  ],
+  [
+   55.54,
+   55.96,
+   " decade,"
+  ],
+  [
+   56.2,
+   56.56,
+   " because"
+  ],
+  [
+   56.56,
+   56.84,
+   " young"
+  ],
+  [
+   56.84,
+   57.28,
+   " adults"
+  ],
+  [
+   57.28,
+   57.46,
+   " who"
+  ],
+  [
+   57.46,
+   57.78,
+   " inherited"
+  ],
+  [
+   57.78,
+   58.1,
+   " this"
+  ],
+  [
+   58.1,
+   58.46,
+   " economy"
+  ],
+  [
+   58.46,
+   58.9,
+   " saw"
+  ],
+  [
+   58.9,
+   59.14,
+   " little"
+  ],
+  [
+   59.14,
+   59.34,
+   " to"
+  ],
+  [
+   59.34,
+   59.58,
+   " no"
+  ],
+  [
+   59.58,
+   59.98,
+   " economic"
+  ],
+  [
+   59.98,
+   60.38,
+   " prosperity."
+  ]
+ ]
+}

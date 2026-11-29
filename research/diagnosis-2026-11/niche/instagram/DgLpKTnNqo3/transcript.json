@@ -1,0 +1,206 @@
+{
+ "id": "DgLpKTnNqo3",
+ "duration": 7.9,
+ "words_total": 39,
+ "wpm": 298,
+ "first_word_at": 0.0,
+ "first15": "A little skateboard, please. When the pimp's in the crib, mom. Drop it like it's hot. Drop it like it's hot. Drop it like it's hot. When the pigs try to get it, she. Walk it like it's hot.",
+ "full": "A little skateboard, please. When the pimp's in the crib, mom. Drop it like it's hot. Drop it like it's hot. Drop it like it's hot. When the pigs try to get it, she. Walk it like it's hot.",
+ "words": [
+  [
+   0.0,
+   0.1,
+   " A"
+  ],
+  [
+   0.1,
+   0.2,
+   " little"
+  ],
+  [
+   0.2,
+   0.62,
+   " skateboard,"
+  ],
+  [
+   0.96,
+   1.08,
+   " please."
+  ],
+  [
+   1.2,
+   1.32,
+   " When"
+  ],
+  [
+   1.32,
+   1.48,
+   " the"
+  ],
+  [
+   1.48,
+   1.84,
+   " pimp's"
+  ],
+  [
+   1.84,
+   1.92,
+   " in"
+  ],
+  [
+   1.92,
+   1.98,
+   " the"
+  ],
+  [
+   1.98,
+   2.24,
+   " crib,"
+  ],
+  [
+   2.36,
+   2.5,
+   " mom."
+  ],
+  [
+   2.66,
+   2.76,
+   " Drop"
+  ],
+  [
+   2.76,
+   2.94,
+   " it"
+  ],
+  [
+   2.94,
+   3.08,
+   " like"
+  ],
+  [
+   3.08,
+   3.3,
+   " it's"
+  ],
+  [
+   3.3,
+   3.46,
+   " hot."
+  ],
+  [
+   3.68,
+   3.92,
+   " Drop"
+  ],
+  [
+   3.92,
+   4.12,
+   " it"
+  ],
+  [
+   4.12,
+   4.24,
+   " like"
+  ],
+  [
+   4.24,
+   4.48,
+   " it's"
+  ],
+  [
+   4.48,
+   4.58,
+   " hot."
+  ],
+  [
+   4.88,
+   5.06,
+   " Drop"
+  ],
+  [
+   5.06,
+   5.24,
+   " it"
+  ],
+  [
+   5.24,
+   5.4,
+   " like"
+  ],
+  [
+   5.4,
+   5.62,
+   " it's"
+  ],
+  [
+   5.62,
+   5.76,
+   " hot."
+  ],
+  [
+   5.88,
+   5.98,
+   " When"
+  ],
+  [
+   5.98,
+   6.08,
+   " the"
+  ],
+  [
+   6.08,
+   6.28,
+   " pigs"
+  ],
+  [
+   6.28,
+   6.52,
+   " try"
+  ],
+  [
+   6.52,
+   6.68,
+   " to"
+  ],
+  [
+   6.68,
+   6.82,
+   " get"
+  ],
+  [
+   6.82,
+   6.98,
+   " it,"
+  ],
+  [
+   7.04,
+   7.1,
+   " she."
+  ],
+  [
+   7.26,
+   7.42,
+   " Walk"
+  ],
+  [
+   7.42,
+   7.54,
+   " it"
+  ],
+  [
+   7.54,
+   7.68,
+   " like"
+  ],
+  [
+   7.68,
+   7.86,
+   " it's"
+  ],
+  [
+   7.86,
+   7.86,
+   " hot."
+  ]
+ ]
+}

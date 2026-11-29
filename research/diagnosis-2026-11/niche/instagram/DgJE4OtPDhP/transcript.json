@@ -1,0 +1,1341 @@
+{
+ "id": "DgJE4OtPDhP",
+ "duration": 78.2,
+ "words_total": 266,
+ "wpm": 205,
+ "first_word_at": 0.0,
+ "first15": "if you, like me, are still absolutely reeling from the chokehold this movie has on you, might I introduce you to Sam Bankman Freed? This is Sam Bankman Freed, SPF as he was known in the crypto community, because he founded FTX, a huge cryptocurrency exchange",
+ "full": "if you, like me, are still absolutely reeling from the chokehold this movie has on you, might I introduce you to Sam Bankman Freed? This is Sam Bankman Freed, SPF as he was known in the crypto community, because he founded FTX, a huge cryptocurrency exchange company. The problem was that he defrauded investors out of $8 billion. But he didn't do it alone, because much like Elizabeth Holmes, he had both his life and romantic partner alongside of him, Caroline Ellison. And their relationship is at the core of Netflix's new show called The Altruists. And if you're like, didn't Julia Garner already play a con? Yes, she did, which is how you know it's gonna be good. The fascinating part about this show to me is that it's really showing the intricacies of not just the financial side of it, which I love as a financial expert, but also these two. And they're a crazy, crazy, crazy relationship. And between all the relationship drama, we have to remember that real money was hanging in the balance here. This was a $8 billion fraud. Ultimately, at the heart of the show is two people who believed they were doing the right thing. They called it a fact to have altruism. They were going to make as much money as possible, and then in theory, use that money to pour into communities that needed it. The problem is the whole thing was a fraud. And so now in the future, when people ask me, should I invest in crypto, Tori? I'm just gonna send them this.",
+ "words": [
+  [
+   0.0,
+   0.16,
+   " if"
+  ],
+  [
+   0.16,
+   0.3,
+   " you,"
+  ],
+  [
+   0.42,
+   0.56,
+   " like"
+  ],
+  [
+   0.56,
+   0.74,
+   " me,"
+  ],
+  [
+   0.84,
+   0.92,
+   " are"
+  ],
+  [
+   0.92,
+   1.14,
+   " still"
+  ],
+  [
+   1.14,
+   1.92,
+   " absolutely"
+  ],
+  [
+   1.92,
+   2.7,
+   " reeling"
+  ],
+  [
+   2.7,
+   2.94,
+   " from"
+  ],
+  [
+   2.94,
+   3.08,
+   " the"
+  ],
+  [
+   3.08,
+   3.5,
+   " chokehold"
+  ],
+  [
+   3.5,
+   3.66,
+   " this"
+  ],
+  [
+   3.66,
+   3.84,
+   " movie"
+  ],
+  [
+   3.84,
+   4.12,
+   " has"
+  ],
+  [
+   4.12,
+   4.3,
+   " on"
+  ],
+  [
+   4.3,
+   4.5,
+   " you,"
+  ],
+  [
+   4.96,
+   5.3,
+   " might"
+  ],
+  [
+   5.3,
+   5.58,
+   " I"
+  ],
+  [
+   5.58,
+   5.92,
+   " introduce"
+  ],
+  [
+   5.92,
+   6.26,
+   " you"
+  ],
+  [
+   6.26,
+   6.48,
+   " to"
+  ],
+  [
+   6.48,
+   6.7,
+   " Sam"
+  ],
+  [
+   6.7,
+   7.06,
+   " Bankman"
+  ],
+  [
+   7.06,
+   7.36,
+   " Freed?"
+  ],
+  [
+   7.48,
+   7.74,
+   " This"
+  ],
+  [
+   7.74,
+   7.86,
+   " is"
+  ],
+  [
+   7.86,
+   8.0,
+   " Sam"
+  ],
+  [
+   8.0,
+   8.28,
+   " Bankman"
+  ],
+  [
+   8.28,
+   8.68,
+   " Freed,"
+  ],
+  [
+   8.82,
+   9.5,
+   " SPF"
+  ],
+  [
+   9.5,
+   9.68,
+   " as"
+  ],
+  [
+   9.68,
+   9.82,
+   " he"
+  ],
+  [
+   9.82,
+   9.96,
+   " was"
+  ],
+  [
+   9.96,
+   10.2,
+   " known"
+  ],
+  [
+   10.2,
+   10.52,
+   " in"
+  ],
+  [
+   10.52,
+   10.68,
+   " the"
+  ],
+  [
+   10.68,
+   11.02,
+   " crypto"
+  ],
+  [
+   11.02,
+   11.48,
+   " community,"
+  ],
+  [
+   11.8,
+   12.08,
+   " because"
+  ],
+  [
+   12.08,
+   12.34,
+   " he"
+  ],
+  [
+   12.34,
+   12.88,
+   " founded"
+  ],
+  [
+   12.88,
+   13.72,
+   " FTX,"
+  ],
+  [
+   13.76,
+   13.9,
+   " a"
+  ],
+  [
+   13.9,
+   14.26,
+   " huge"
+  ],
+  [
+   14.26,
+   14.8,
+   " cryptocurrency"
+  ],
+  [
+   14.8,
+   15.52,
+   " exchange"
+  ],
+  [
+   15.52,
+   16.0,
+   " company."
+  ],
+  [
+   16.46,
+   16.56,
+   " The"
+  ],
+  [
+   16.56,
+   16.78,
+   " problem"
+  ],
+  [
+   16.78,
+   17.06,
+   " was"
+  ],
+  [
+   17.06,
+   17.3,
+   " that"
+  ],
+  [
+   17.3,
+   17.42,
+   " he"
+  ],
+  [
+   17.42,
+   17.82,
+   " defrauded"
+  ],
+  [
+   17.82,
+   18.4,
+   " investors"
+  ],
+  [
+   18.4,
+   18.64,
+   " out"
+  ],
+  [
+   18.64,
+   18.76,
+   " of"
+  ],
+  [
+   18.76,
+   18.96,
+   " $8"
+  ],
+  [
+   18.96,
+   19.44,
+   " billion."
+  ],
+  [
+   20.34,
+   20.64,
+   " But"
+  ],
+  [
+   20.64,
+   20.76,
+   " he"
+  ],
+  [
+   20.76,
+   20.94,
+   " didn't"
+  ],
+  [
+   20.94,
+   21.1,
+   " do"
+  ],
+  [
+   21.1,
+   21.18,
+   " it"
+  ],
+  [
+   21.18,
+   21.52,
+   " alone,"
+  ],
+  [
+   21.52,
+   21.88,
+   " because"
+  ],
+  [
+   21.88,
+   22.14,
+   " much"
+  ],
+  [
+   22.14,
+   22.38,
+   " like"
+  ],
+  [
+   22.38,
+   22.66,
+   " Elizabeth"
+  ],
+  [
+   22.66,
+   23.2,
+   " Holmes,"
+  ],
+  [
+   23.34,
+   23.4,
+   " he"
+  ],
+  [
+   23.4,
+   23.54,
+   " had"
+  ],
+  [
+   23.54,
+   23.68,
+   " both"
+  ],
+  [
+   23.68,
+   23.86,
+   " his"
+  ],
+  [
+   23.86,
+   24.14,
+   " life"
+  ],
+  [
+   24.14,
+   24.46,
+   " and"
+  ],
+  [
+   24.46,
+   24.8,
+   " romantic"
+  ],
+  [
+   24.8,
+   25.22,
+   " partner"
+  ],
+  [
+   25.22,
+   25.54,
+   " alongside"
+  ],
+  [
+   25.54,
+   25.84,
+   " of"
+  ],
+  [
+   25.84,
+   25.98,
+   " him,"
+  ],
+  [
+   26.14,
+   26.32,
+   " Caroline"
+  ],
+  [
+   26.32,
+   26.82,
+   " Ellison."
+  ],
+  [
+   27.16,
+   27.3,
+   " And"
+  ],
+  [
+   27.3,
+   27.4,
+   " their"
+  ],
+  [
+   27.4,
+   27.92,
+   " relationship"
+  ],
+  [
+   27.92,
+   28.32,
+   " is"
+  ],
+  [
+   28.32,
+   28.44,
+   " at"
+  ],
+  [
+   28.44,
+   28.52,
+   " the"
+  ],
+  [
+   28.52,
+   28.8,
+   " core"
+  ],
+  [
+   28.8,
+   29.04,
+   " of"
+  ],
+  [
+   29.04,
+   29.52,
+   " Netflix's"
+  ],
+  [
+   29.52,
+   29.64,
+   " new"
+  ],
+  [
+   29.64,
+   29.86,
+   " show"
+  ],
+  [
+   29.86,
+   30.04,
+   " called"
+  ],
+  [
+   30.04,
+   30.2,
+   " The"
+  ],
+  [
+   30.2,
+   30.66,
+   " Altruists."
+  ],
+  [
+   30.8,
+   30.88,
+   " And"
+  ],
+  [
+   30.88,
+   30.98,
+   " if"
+  ],
+  [
+   30.98,
+   31.12,
+   " you're"
+  ],
+  [
+   31.12,
+   31.34,
+   " like,"
+  ],
+  [
+   31.46,
+   31.9,
+   " didn't"
+  ],
+  [
+   31.9,
+   32.1,
+   " Julia"
+  ],
+  [
+   32.1,
+   32.46,
+   " Garner"
+  ],
+  [
+   32.46,
+   32.88,
+   " already"
+  ],
+  [
+   32.88,
+   33.08,
+   " play"
+  ],
+  [
+   33.08,
+   33.24,
+   " a"
+  ],
+  [
+   33.24,
+   33.38,
+   " con?"
+  ],
+  [
+   33.5,
+   33.64,
+   " Yes,"
+  ],
+  [
+   33.9,
+   34.2,
+   " she"
+  ],
+  [
+   34.2,
+   34.4,
+   " did,"
+  ],
+  [
+   34.58,
+   34.72,
+   " which"
+  ],
+  [
+   34.72,
+   34.8,
+   " is"
+  ],
+  [
+   34.8,
+   34.92,
+   " how"
+  ],
+  [
+   34.92,
+   35.04,
+   " you"
+  ],
+  [
+   35.04,
+   35.14,
+   " know"
+  ],
+  [
+   35.14,
+   35.26,
+   " it's"
+  ],
+  [
+   35.26,
+   35.38,
+   " gonna"
+  ],
+  [
+   35.38,
+   35.5,
+   " be"
+  ],
+  [
+   35.5,
+   35.7,
+   " good."
+  ],
+  [
+   36.06,
+   36.16,
+   " The"
+  ],
+  [
+   36.16,
+   36.42,
+   " fascinating"
+  ],
+  [
+   36.42,
+   36.62,
+   " part"
+  ],
+  [
+   36.62,
+   36.78,
+   " about"
+  ],
+  [
+   36.78,
+   36.94,
+   " this"
+  ],
+  [
+   36.94,
+   37.14,
+   " show"
+  ],
+  [
+   37.14,
+   37.32,
+   " to"
+  ],
+  [
+   37.32,
+   37.5,
+   " me"
+  ],
+  [
+   37.5,
+   37.74,
+   " is"
+  ],
+  [
+   37.74,
+   37.9,
+   " that"
+  ],
+  [
+   37.9,
+   38.14,
+   " it's"
+  ],
+  [
+   38.14,
+   38.46,
+   " really"
+  ],
+  [
+   38.46,
+   38.78,
+   " showing"
+  ],
+  [
+   38.78,
+   38.98,
+   " the"
+  ],
+  [
+   38.98,
+   39.58,
+   " intricacies"
+  ],
+  [
+   39.58,
+   39.9,
+   " of"
+  ],
+  [
+   39.9,
+   40.14,
+   " not"
+  ],
+  [
+   40.14,
+   40.66,
+   " just"
+  ],
+  [
+   40.66,
+   41.26,
+   " the"
+  ],
+  [
+   41.26,
+   41.72,
+   " financial"
+  ],
+  [
+   41.72,
+   42.16,
+   " side"
+  ],
+  [
+   42.16,
+   42.32,
+   " of"
+  ],
+  [
+   42.32,
+   42.5,
+   " it,"
+  ],
+  [
+   42.6,
+   42.94,
+   " which"
+  ],
+  [
+   42.94,
+   43.22,
+   " I"
+  ],
+  [
+   43.22,
+   43.38,
+   " love"
+  ],
+  [
+   43.38,
+   43.52,
+   " as"
+  ],
+  [
+   43.52,
+   43.58,
+   " a"
+  ],
+  [
+   43.58,
+   43.78,
+   " financial"
+  ],
+  [
+   43.78,
+   44.22,
+   " expert,"
+  ],
+  [
+   44.36,
+   44.44,
+   " but"
+  ],
+  [
+   44.44,
+   44.84,
+   " also"
+  ],
+  [
+   44.84,
+   45.94,
+   " these"
+  ],
+  [
+   45.94,
+   46.3,
+   " two."
+  ],
+  [
+   46.92,
+   47.32,
+   " And"
+  ],
+  [
+   47.32,
+   47.56,
+   " they're"
+  ],
+  [
+   47.56,
+   47.68,
+   " a"
+  ],
+  [
+   47.68,
+   48.24,
+   " crazy,"
+  ],
+  [
+   48.3,
+   48.74,
+   " crazy,"
+  ],
+  [
+   48.74,
+   49.08,
+   " crazy"
+  ],
+  [
+   49.08,
+   49.7,
+   " relationship."
+  ],
+  [
+   50.1,
+   50.26,
+   " And"
+  ],
+  [
+   50.26,
+   50.52,
+   " between"
+  ],
+  [
+   50.52,
+   50.78,
+   " all"
+  ],
+  [
+   50.78,
+   50.86,
+   " the"
+  ],
+  [
+   50.86,
+   51.24,
+   " relationship"
+  ],
+  [
+   51.24,
+   51.58,
+   " drama,"
+  ],
+  [
+   51.58,
+   51.82,
+   " we"
+  ],
+  [
+   51.82,
+   51.94,
+   " have"
+  ],
+  [
+   51.94,
+   52.02,
+   " to"
+  ],
+  [
+   52.02,
+   52.32,
+   " remember"
+  ],
+  [
+   52.32,
+   52.76,
+   " that"
+  ],
+  [
+   52.76,
+   53.2,
+   " real"
+  ],
+  [
+   53.2,
+   53.46,
+   " money"
+  ],
+  [
+   53.46,
+   53.66,
+   " was"
+  ],
+  [
+   53.66,
+   53.84,
+   " hanging"
+  ],
+  [
+   53.84,
+   54.02,
+   " in"
+  ],
+  [
+   54.02,
+   54.1,
+   " the"
+  ],
+  [
+   54.1,
+   54.4,
+   " balance"
+  ],
+  [
+   54.4,
+   54.64,
+   " here."
+  ],
+  [
+   54.88,
+   55.04,
+   " This"
+  ],
+  [
+   55.04,
+   55.24,
+   " was"
+  ],
+  [
+   55.24,
+   55.4,
+   " a"
+  ],
+  [
+   55.4,
+   55.8,
+   " $8"
+  ],
+  [
+   55.8,
+   56.3,
+   " billion"
+  ],
+  [
+   56.3,
+   57.24,
+   " fraud."
+  ],
+  [
+   57.24,
+   57.84,
+   " Ultimately,"
+  ],
+  [
+   58.06,
+   58.1,
+   " at"
+  ],
+  [
+   58.1,
+   58.18,
+   " the"
+  ],
+  [
+   58.18,
+   58.34,
+   " heart"
+  ],
+  [
+   58.34,
+   58.48,
+   " of"
+  ],
+  [
+   58.48,
+   58.6,
+   " the"
+  ],
+  [
+   58.6,
+   58.88,
+   " show"
+  ],
+  [
+   58.88,
+   59.16,
+   " is"
+  ],
+  [
+   59.16,
+   59.44,
+   " two"
+  ],
+  [
+   59.44,
+   59.8,
+   " people"
+  ],
+  [
+   59.8,
+   60.42,
+   " who"
+  ],
+  [
+   60.42,
+   60.8,
+   " believed"
+  ],
+  [
+   60.8,
+   61.06,
+   " they"
+  ],
+  [
+   61.06,
+   61.2,
+   " were"
+  ],
+  [
+   61.2,
+   61.46,
+   " doing"
+  ],
+  [
+   61.46,
+   61.7,
+   " the"
+  ],
+  [
+   61.7,
+   61.86,
+   " right"
+  ],
+  [
+   61.86,
+   62.2,
+   " thing."
+  ],
+  [
+   62.5,
+   62.6,
+   " They"
+  ],
+  [
+   62.6,
+   62.76,
+   " called"
+  ],
+  [
+   62.76,
+   62.86,
+   " it"
+  ],
+  [
+   62.86,
+   62.92,
+   " a"
+  ],
+  [
+   62.92,
+   63.06,
+   " fact"
+  ],
+  [
+   63.06,
+   63.18,
+   " to"
+  ],
+  [
+   63.18,
+   63.24,
+   " have"
+  ],
+  [
+   63.24,
+   63.78,
+   " altruism."
+  ],
+  [
+   63.9,
+   63.96,
+   " They"
+  ],
+  [
+   63.96,
+   64.12,
+   " were"
+  ],
+  [
+   64.12,
+   64.38,
+   " going"
+  ],
+  [
+   64.38,
+   64.66,
+   " to"
+  ],
+  [
+   64.66,
+   64.92,
+   " make"
+  ],
+  [
+   64.92,
+   65.06,
+   " as"
+  ],
+  [
+   65.06,
+   65.22,
+   " much"
+  ],
+  [
+   65.22,
+   65.4,
+   " money"
+  ],
+  [
+   65.4,
+   65.54,
+   " as"
+  ],
+  [
+   65.54,
+   65.92,
+   " possible,"
+  ],
+  [
+   66.08,
+   66.2,
+   " and"
+  ],
+  [
+   66.2,
+   66.32,
+   " then"
+  ],
+  [
+   66.32,
+   66.44,
+   " in"
+  ],
+  [
+   66.44,
+   66.68,
+   " theory,"
+  ],
+  [
+   66.78,
+   66.96,
+   " use"
+  ],
+  [
+   66.96,
+   67.22,
+   " that"
+  ],
+  [
+   67.22,
+   67.5,
+   " money"
+  ],
+  [
+   68.04,
+   68.22,
+   " to"
+  ],
+  [
+   68.22,
+   68.62,
+   " pour"
+  ],
+  [
+   68.62,
+   68.86,
+   " into"
+  ],
+  [
+   68.86,
+   69.26,
+   " communities"
+  ],
+  [
+   69.26,
+   69.56,
+   " that"
+  ],
+  [
+   69.56,
+   69.78,
+   " needed"
+  ],
+  [
+   69.78,
+   70.02,
+   " it."
+  ],
+  [
+   70.64,
+   70.76,
+   " The"
+  ],
+  [
+   70.76,
+   71.02,
+   " problem"
+  ],
+  [
+   71.02,
+   71.4,
+   " is"
+  ],
+  [
+   71.4,
+   72.06,
+   " the"
+  ],
+  [
+   72.06,
+   72.22,
+   " whole"
+  ],
+  [
+   72.22,
+   72.36,
+   " thing"
+  ],
+  [
+   72.36,
+   72.5,
+   " was"
+  ],
+  [
+   72.5,
+   72.58,
+   " a"
+  ],
+  [
+   72.58,
+   72.82,
+   " fraud."
+  ],
+  [
+   73.26,
+   73.3,
+   " And"
+  ],
+  [
+   73.3,
+   73.46,
+   " so"
+  ],
+  [
+   73.46,
+   73.64,
+   " now"
+  ],
+  [
+   73.64,
+   73.78,
+   " in"
+  ],
+  [
+   73.78,
+   73.86,
+   " the"
+  ],
+  [
+   73.86,
+   74.08,
+   " future,"
+  ],
+  [
+   74.12,
+   74.26,
+   " when"
+  ],
+  [
+   74.26,
+   74.44,
+   " people"
+  ],
+  [
+   74.44,
+   74.68,
+   " ask"
+  ],
+  [
+   74.68,
+   74.86,
+   " me,"
+  ],
+  [
+   74.94,
+   75.02,
+   " should"
+  ],
+  [
+   75.02,
+   75.16,
+   " I"
+  ],
+  [
+   75.16,
+   75.34,
+   " invest"
+  ],
+  [
+   75.34,
+   75.44,
+   " in"
+  ],
+  [
+   75.44,
+   75.68,
+   " crypto,"
+  ],
+  [
+   75.86,
+   76.14,
+   " Tori?"
+  ],
+  [
+   76.84,
+   77.2,
+   " I'm"
+  ],
+  [
+   77.2,
+   77.34,
+   " just"
+  ],
+  [
+   77.34,
+   77.44,
+   " gonna"
+  ],
+  [
+   77.44,
+   77.66,
+   " send"
+  ],
+  [
+   77.66,
+   77.82,
+   " them"
+  ],
+  [
+   77.82,
+   78.0,
+   " this."
+  ]
+ ]
+}

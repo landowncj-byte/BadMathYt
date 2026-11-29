@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "C:\Users\cjlan\AppData\Local\Temp\claude\7dc8c0bb730888ed\45b7956d-c9b9-49f5-adaa-b77b63da83d5\scratchpad\tr.py", line 2, in <module>
+    from faster_whisper import WhisperModel
+  File "C:\Users\cjlan\repos\BadMathYt\.venv\Lib\site-packages\faster_whisper\__init__.py", line 2, in <module>
+    from faster_whisper.transcribe import BatchedInferencePipeline, WhisperModel
+  File "C:\Users\cjlan\repos\BadMathYt\.venv\Lib\site-packages\faster_whisper\transcribe.py", line 13, in <module>
+    import ctranslate2
+  File "C:\Users\cjlan\repos\BadMathYt\.venv\Lib\site-packages\ctranslate2\__init__.py", line 59, in <module>
+    from ctranslate2.extensions import register_extensions
+  File "C:\Users\cjlan\repos\BadMathYt\.venv\Lib\site-packages\ctranslate2\extensions.py", line 1, in <module>
+    import asyncio
+  File "C:\Users\cjlan\AppData\Local\Programs\Python\Python312\Lib\asyncio\__init__.py", line 8, in <module>
+    from .base_events import *
+  File "C:\Users\cjlan\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 23, in <module>
+    import socket
+  File "C:\Users\cjlan\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 55, in <module>
+    import os, sys, io, selectors
+  File "C:\Users\cjlan\AppData\Local\Programs\Python\Python312\Lib\selectors.py", line 12, in <module>
+    import select
+  File "C:\Users\cjlan\AppData\Local\Temp\claude\7dc8c0bb730888ed\45b7956d-c9b9-49f5-adaa-b77b63da83d5\scratchpad\select.py", line 2, in <module>
+    rows=json.load(open('rows.json'))
+                   ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'rows.json'
