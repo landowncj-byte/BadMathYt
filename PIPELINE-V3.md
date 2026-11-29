@@ -56,3 +56,7 @@ ElevenLabs **Owen** (`83MXTnoLsr3jX4Sl4gL4`, model `eleven_v4`), **one take** (`
 - Final: `py make_video.py final <slug>` (EEVEE 1080x1920; the owner dropped ray tracing 2026-11-29, `BM_CYCLES=1` stays available), then `compose.py`.
 - Copy the deliverable to `videos/<date>-<slug>/video.mp4` (+ `socials.md`, `credits.md`); videos > 100 MB never go in git.
 - Post with PostFast (PRODUCTION.md flow): upload → `create_posts` SCHEDULED for all 4 accounts with per-platform text, AI labels off, first comment → `approve_posts`. Log in SCHEDULE-NEW.md and MUSIC-LOG.md; add the topic to ideas.md.
+
+
+## Cast + set sheet (RULES 138)
+Before staging, write CAST-SETS.md in the clip folder: every person and place the script names, how they must look, and the character/set used. Build or re-dress anything that doesn't fit (uniforms, robes, grey hair for grandparents, rich places for rich people, real people's real hair/glasses). Check them in `py tools/cast_picture.py <names>` before the preview.
