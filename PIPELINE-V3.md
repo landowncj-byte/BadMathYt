@@ -60,3 +60,13 @@ ElevenLabs **Owen** (`83MXTnoLsr3jX4Sl4gL4`, model `eleven_v4`), **one take** (`
 
 ## Cast + set sheet (RULES 138)
 Before staging, write CAST-SETS.md in the clip folder: every person and place the script names, how they must look, and the character/set used. Build or re-dress anything that doesn't fit (uniforms, robes, grey hair for grandparents, rich places for rich people, real people's real hair/glasses). Check them in `py tools/cast_picture.py <names>` before the preview.
+
+
+## Mute + listen tests (RULES 142-143, permanent)
+- **Before voicing:** read the script as a listener only. Every "it", "that", comparison and number must make sense by ear alone ("eight times the field's money", not "eight times the field"; "if the field were all fives", not "in fives"). Anything that needs the picture to make sense gets rewritten.
+- **After the final render:** `py brand/tools/mute_board.py <FINAL.mp4> <board.jpg>` → a reviewer who has NOT read the script retells the story from pictures alone; `py brand/tools/audio_board.py <clip> <listen.txt>` → a reviewer who has NOT seen the video retells it from sound alone. Fix every gap (one-scene re-renders with `story_render.py --segs`, sound-layer edits in gfx/sfx_cues.py), then schedule.
+- Ambience: one steady bed per place; never switch beds inside the same place; name the files for what they sound like (stadium_crowd, not concert_crowd, at a stadium).
+
+
+## Lighting + colour per scene (RULES 145)
+Beat key `"look"` overrides the set's lighting: `day`, `golden` (golden hour, honey sky), `dusk` (sunset pink/purple), `night`, `neon` (magenta/cyan night, heavy bloom), `hall_night` (indoors after dark), `room`, `interior`, `hall`. Episode key `"grade"`: `vivid` / `warm` / `noir`. Plan contrast on purpose: hope/greed in warm golden light, the fall in cold night or prison light. Every episode has a "# RULES 145 upgrade" block in make_plan.py: looks per beat, extra extras, extra hero props.
