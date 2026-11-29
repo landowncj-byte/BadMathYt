@@ -49,3 +49,5 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | 2026-12-06-commute-year | ambient_bed_3 |
 | 2026-12-06-tipping-40-years | quirky_bed_2 |
 | Fri 12/4 heists long-form | heist_bed_2, mystery_bed_3, orchestral_bed_3, synth_bed_2, quirky_bed_1, acoustic_bed_3 (per chapter) |
+| fake_prince (Town Story Engine pilot) | noir_bed_2 |
+| fake prince v3 | noir_bed_2 (CC0) |

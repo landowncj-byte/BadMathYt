@@ -120,3 +120,8 @@ mix.py bed -24 → -30 LUFS, vocal-band EQ dip, harder ducking, SFX bus -3 dB. E
 | LONG-FORM fakes (quieter music, same picture) | YT Tue 12/1 22:00Z | 2928feb0-3e65-4b21-abb5-4bd47b931579 | APPROVED (old 216392a3 deleted 2026-11-29) |
 
 ## 2026-11-29: PRODUCTION HALTED (RULES 117). 37 posts stay scheduled through Tue 12/1; nothing new is added. See PLAN-RESET.md.
+
+## 2026-11-29: PIPELINE V3 (RULES 131) — acted Town Story Engine episodes, 1 Decoded + 1 What If per day
+| topic | slot | post ids (YT / TT / IG / FB) | status |
+|---|---|---|---|
+| fake prince v3 (Decoded pilot) | 23:00Z Sun 11/29 (6 PM ET) | c9cfab2e / dd9cc238 / 3f9daf6b / d0757208 | APPROVED |

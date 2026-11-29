@@ -73,3 +73,5 @@ research/diagnosis-2026-11/reels/*/audio.wav
 research/diagnosis-2026-11/niche/**/*.mp4
 research/diagnosis-2026-11/niche/**/*.wav
 research/diagnosis-2026-11/niche/youtube/*/sb_*
+research/reference-creator/*/video.mp4
+research/reference-creator/frames/

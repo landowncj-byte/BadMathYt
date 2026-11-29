@@ -8,7 +8,7 @@
 4. @badmath.tv (Instagram/TikTok allow dots; YouTube may not)
 5. @badmathdecoded
 
-**Profile picture:** `brand/pfp-ink.png` (1080×1080, the storyteller's coin face on Ink with a red bowtie). Alt: `pfp-red.png`. Both are centered for circle crops (see the `-circle-preview.png` files).
+**Profile picture (v3, owner request 2026-11-29):** `brand/pfp-v3-front.png` or `brand/pfp-v3-angle.png` — the Roblox mascot (`mascot` in the Town Story Engine: classic yellow head, navy suit, smug face) in front of a wall of $100 stacks; render scene `inbox/town-story-engine/bounce/scenes/pfp.py`. Previous: `brand/pfp-ink.png` (1080×1080, the storyteller's coin face on Ink with a red bowtie). Alt: `pfp-red.png`. Both are centered for circle crops (see the `-circle-preview.png` files).
 
 **Bio** (no links, under 80 chars):
 - "The math behind money's wildest what-ifs and biggest cons. 🪙"
