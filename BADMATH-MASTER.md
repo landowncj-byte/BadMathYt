@@ -371,3 +371,31 @@ Audio assets used so far (MUSIC-LOG.md): fake prince `noir_bed_2`; toy plane `my
 **First thing to do in a new session:** read this file, open `RULES.md` and `SCHEDULE-NEW.md`, run `list_accounts` and `list_posts` on PostFast to see what is already scheduled, open the toy_plane `make_plan.py`, then send the owner a one-paragraph plain-words update and start on the six restaged episodes with parallel agents.
 151. LOOK IT UP BEFORE YOU BUILD IT (owner 2026-11-29: "if you ever want to create something and you're not really sure how it looks … just do a Google search, look at it, get a couple references, and then make it … You're free to look around."). Before modelling a new set, prop or outfit you are NOT sure how it looks (owner: "only look things up if you don't already know what it looks like"), search the web for 2–3 reference images of the real thing (and of the real place / person's look, for Decoded), look at them, and match shape, proportions, colours and details. Note the reference links in the asset's code comment. Everything except the characters' blocky Roblox bodies is built with high fidelity and detail (rounded edges, real materials, small details); character outfits and accessories are detailed too.
 152. CADENCE UPDATE (owner 2026-11-29: "get everything you need to get done until next sunday … 3 shorts everyday 2 longforms a week go"). 3 Shorts every day (11 AM, 3 PM, 7 PM ET) + 2 long-forms every week, always scheduled at least through the coming Sunday. Supersedes the 1-long-form part of RULES 140.
+153. EVERY VIDEO HAS MATCHING BACKGROUND MUSIC (owner 2026-11-29: "Make sure every single video has background music … matching background music to the theme of the video"). Each episode gets its own bed chosen by mood (Decoded crime: noir / mystery / heist / tense; history: orchestral; sports or workout: upbeat; tech: synth / electronic; holiday: Christmas; quirky money What Ifs: game show / quirky / funk / lo-fi), CC0 or open-licence only, logged in MUSIC-LOG.md, placed at clips/<slug>/audio/music.mp3 and mixed at 18.5 dB under the voice (audible; listen.py BALANCE ≥ 10 dB). The finals queue refuses any episode without a music file, and nothing is scheduled without music heard in the final.
+154. NO MOTION GRAPHICS: THE SCENES TELL THE WHOLE STORY (owner 2026-11-29: "For the rest of the content, just skip the motion graphics … I want the scene to mainly tell the whole story … Go fully just detailed scenes, fully hyper detailed scenes."). No overlay graphics layer (no counters, cards, stamps, pills or comment bubbles on top of the video). Every number, name, label and stamp the viewer needs lives IN the 3D world: giant signs, boards, price tags, papers, screens, banners, stamped props (RULES 146). The Decoded real photo appears in-world (a framed photo, a newspaper front page, a TV screen or a mugshot board with the licensed image as its texture). The comment question is asked by the narrator and shown in-world (a character holding a big sign, a chalkboard). Sound effects and music stay. Supersedes the graphics parts of earlier rules.
+
+---
+## CURRENT STATE — 2026-11-30 ~02:00 UTC (resume from here)
+
+**Cadence goal:** 3 Shorts/day (16:00Z, 20:00Z, 00:00Z = 11 AM / 3 PM / 7 PM ET) + 2 long-forms/week, scheduled through Sun Dec 6 (RULES 152).
+
+**Already scheduled on PostFast:** Fake Prince (published 11/29), Pearlman toy plane 11/30 00:00Z, Field vs Court 11/30 02:00Z (YT/TT/FB/IG).
+
+**Render line (bash /c/Users/cjlan/repos/render_queue2.sh <clips…>, outputs bounce/clips/<c>/FINAL.mp4, log ../<c>_final.log):**
+- Running: pay_in_quarters, fort_knox_books, epa_fake_spy, eric_conn, twelve_days, fat_leonard, house_fridge, gift_card_drawer, gym_not_going, ohtani_wait_deal, trevi_coins.
+- Queued after that: whitney_hero, then nikola_truck + alaska_two_cents.
+- HD ≈ 2 s/frame ≈ 40 min/episode. If a render crawls, kill orphan Blender processes (memory: render-orphans).
+- The current run was started before RULES 154. Its FINAL.mp4 files may contain the old graphics overlay. Re-make them without graphics: `py bounce/tools/compose_nogfx.py bounce/clips/<c> bounce/clips/<c>/final_eevee.mp4 bounce/clips/<c>/FINAL.mp4` (seconds, no re-render).
+
+**Being built by agents (they finish with a staged clip, 0 check problems, socials.md):** alves_reis, bakker_hotel, aa_battery_house.
+
+**Not started yet:**
+- helmsley_little_people and shkreli_pill: voiced, timed and with music. Photos are in gfx/img/. Build them like house_fridge/alaska_two_cents, with NO graphics and the photo in-world.
+- The 2nd long-form of the week. The first is planned in research/longform-2026-12-06/PLAN.md.
+
+**Must do before scheduling each episode:**
+1. **No-graphics pass (RULES 154):** episodes staged before rule 154 (the 6 restaged ones, house_fridge, gift_card_drawer, gym_not_going, ohtani_wait_deal, trevi_coins, whitney_hero, nikola_truck) may have had numbers only in gfx/episode.js. Move every such number or name into in-world signs (plan "signs", style board/wall). The Decoded real photo goes in-world as a sign with "image" (style tv/paper/frame: see nikola_truck beat 3). Re-render only the changed segments with `py bounce/tools/story_render.py clips/<c> --res 1080x1920 --samples 64 --quality final --segs a,b`, then re-run the queue's compose step.
+2. **QA:** safe_check, mute_board + blind reviewer, audio_board + blind listener, listen.py (music audible, ≥10 dB under voice).
+3. **Schedule:** upload to uguu.se → PostFast upload_from_url → create_posts (YT own call; TT/IG/FB REEL, AI flags false) → approve. Account IDs are in section 4. The socials text is in videos/<date-slug>/socials.md.
+
+**Slot plan (fill in posting order):** Mon 11/30 PIQ, Fort Knox, EPA spy → Tue Eric Conn, Twelve Days, Fat Leonard → Wed fridge, gift card, gym → Thu Ohtani, Trevi, Whitney → Fri Nikola, Alaska, Reis → Sat Bakker, batteries, Helmsley → Sun Shkreli + 2 more.

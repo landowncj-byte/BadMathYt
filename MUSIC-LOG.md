@@ -59,3 +59,16 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | twelve days (v3) | christmas_bed_1 = "Xmas Jam 2" by NERDtasticBEATS (CC0, Freesound 666572) |
 | eric conn (v3) | noir_bed_2 (CC0) |
 | fat leonard (v3) | heist_bed_3 (CC0) |
+| house in the fridge (v3) | gameshow_bed_2 = "Pizzicato strings - bright, fun, boppy" by jstarrcreative (CC0, Freesound 742677): playful race-the-clock What If |
+| gift card drawer (v3) | lofi_bed_1 = "Lofi Jazz Organ Loop 95 BPM" by holizna (CC0, Freesound 629154): coffee-shop jazz for a coffee-shop What If |
+| ohtani_wait_deal (v3) | upbeat_bed_1 (CC0): bright stadium-energy What If about a sports mega-deal |
+| trevi_coins (v3) | jazz_bed_1 (CC0): light cafe jazz for a Rome fountain What If |
+| whitney_hero (v3) | noir_bed_1 (CC0): 1930s noir for a Wall Street fall Decoded |
+| alaska_two_cents (v3) | orchestral_bed_1 (CC0): big historic orchestral for the Alaska purchase |
+| bakker_hotel (v3) | tense_bed_2 (CC0): tension for the televangelist overselling Decoded |
+| helmsley_little_people (v3) | orchestral_bed_2 (CC0): grand "queen" orchestral for the Helmsley Decoded |
+| nikola_truck (v3) | synth_bed_1 (CC0): cold tech-thriller synth for a fake electric truck Decoded |
+| aa_battery_house (v3) | electronic_bed_2 (CC0): buzzing electric beat for a battery-power What If |
+| alves_reis (v3) | mystery_bed_1 (CC0): sneaky mystery for the real-money forgery Decoded |
+| gym_not_going (v3) | upbeat_bed_2 (CC0): workout-energy beat for the gym What If |
+| shkreli_pill (v3) | hiphop_bed_1 (CC0): hip-hop (the one-copy rap album) for the Shkreli Decoded |
