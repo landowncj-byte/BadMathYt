@@ -1,0 +1,1 @@
+Format: SensBloxx-style trap-choice What If (RULES 167-177). Script: research/sensbloxx-2026-11-30/SCRIPTS.md section 0 sample (a) + BROKENOMICS sign-off. Facts: research/whatif-2026-11-30/COMPETITORS.md #2 (calc.py).
