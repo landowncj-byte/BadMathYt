@@ -46,3 +46,10 @@ Characters: make them with new_character.py. Never re-run another clip's costume
 Never touch core/anim.py, tools/plan_story.py, camera/shots.py, render/blender_render.py, render/sets.py, render/wind_grass.py, render/detail_pass.py or other clips.
 
 Report in under 120 words: the check result, the shot count and anything unresolved.
+
+## REBUILD mode (rule 165 rewrites, 2026-11-30)
+If the clip folder already has make_plan.py and SHOTLIST.md from an earlier version, this is a REBUILD:
+- The new script.txt / timings.json replace the old ones. Old word indexes ("wN") are now WRONG.
+- Keep and reuse the clip's existing props, sets, characters and sfx sounds. Rewrite SHOTLIST.md and make_plan.py for the new words with a clear visual storyline: each spine step (hook question, setup, escalating numbers, twist, payoff, viewer choice) gets an unmistakable picture, and every number is an in-world sign.
+- Rewrite gfx/sfx_cues.py CUES for the new words; copy the new timings.json into gfx/.
+- Delete segs/*/frames before the look test.
