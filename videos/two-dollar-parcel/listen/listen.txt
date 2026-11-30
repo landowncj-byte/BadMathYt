@@ -1,0 +1,14 @@
+LOUDNESS  -13.8 LUFS (target -14)   true peak -1.5 dBTP (max -1)
+PACE      175 words in 57.4 s = 183 wpm (findings target 190-210)
+BALANCE   voice -17.1 dB, gaps (music+sfx) -28.4 dB -> music 11.2 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     92% of the script heard as written (7 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'one ninety nine'                        heard: '1 99'
+          replace  script: 'one dollar ninety nine'                 heard: '1 99'
+          replace  script: 'twelve dollars'                         heard: '12'
+          replace  script: 'a hundred'                              heard: '100'
+          replace  script: 'twelve thousand dollars'                heard: '12 000'
+          replace  script: 'twelve dollars'                         heard: '12'
+          replace  script: 'brokenomics'                            heard: 'brokonomics'
+HEARD     Would you pay $1 .99 for a package that doesn't exist? Dennis Crumb did. A text said, your parcel is stuck. Pay $1 .99. Cheap, right? So Dennis paid. Then the text said, pay again. So he paid again. Then $12 to open the box. Then $100 to release the truck. Then a delivery lady called and said, Dennis, your package is lonely. Dennis sent the whole Crumb family savings, every damn penny, $12 ,000. Finally, a giant box arrived at his door. Inside was a smaller box. Inside that was a note. Pay $12 to open this box. Dennis stole a truck, drove it through the bank lobby, and yelled, give me my two bucks with interest. The teller handed him a lollipop. And here's the kicker. The scammers were a goldfish and a parrot named Todd. Real fake package texts stole hundreds of millions of dollars from people. Never pay a text. Has a fake package text ever got you? Tell me in the comments. Brokonomics.
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\two-dollar-parcel\listen\spectrogram.png  (57.5 s)
