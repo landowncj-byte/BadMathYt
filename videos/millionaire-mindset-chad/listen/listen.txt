@@ -1,0 +1,17 @@
+LOUDNESS  -13.9 LUFS (target -14)   true peak -1.7 dBTP (max -1)
+PACE      165 words in 54.6 s = 181 wpm (findings target 190-210)
+BALANCE   voice -16.8 dB, gaps (music+sfx) -28.6 dB -> music 11.8 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     92% of the script heard as written (10 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'a hundred dollars'                      heard: '100'
+          replace  script: 'ten thousand'                           heard: '10 000'
+          replace  script: 'ten thousand'                           heard: '10 000'
+          replace  script: 'a hundred dollars'                      heard: '100'
+          replace  script: 'one'                                    heard: '1'
+          delete   script: 'dollars'                                heard: ''
+          replace  script: 'a'                                      heard: '1'
+          delete   script: 'dollars'                                heard: ''
+          replace  script: 'a'                                      heard: '1'
+          delete   script: 'dollars'                                heard: ''
+HEARD     Would you pay $100 to learn how to get rich? 10 ,000 people did! Meet Chad Moneybags standing in a mansion selling his course. Chapter one, buy my course. Chapter two, tell your friends to buy my course. That's it. So 10 ,000 fans times $100 is $1 million. Damn, easy money. Chad spent every cent on a bigger, shinier Ferrari. And here's the kicker. The mansion was borrowed for one hour a day. The first Ferrari was rented too. Live on stream, the repo men walked in and took the Ferrari. Then the couch, then Chad's hair. It was a wig! $1 million of sales and Chad owned nothing but soup! The judge yelled, you sold $1 million of nothing! Chad said, it's an investment. In what? In me. Real gurus often earn more selling courses than doing what they teach. Check receipts, not rented cars. Would you buy Chad's course? Tell me in the comments. Brokenomics!
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\millionaire-mindset-chad\listen\spectrogram.png  (55.0 s)
