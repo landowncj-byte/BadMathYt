@@ -15,7 +15,7 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 **Wave 1: one video every day, 7 PM ET (00:00Z next day)**
 | Day | UTC | Video (clip) | Status |
 |---|---|---|---|
-| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (PILOT 90 s) | voiced; building |
+| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | voiced; building |
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | voiced; building |
 | Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
@@ -31,6 +31,8 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 Spares if one fails checks: #27 nickels vs dimes jar, #12 $50K vs $1 per hair, #20 $50K vs $1, $2, $3… for a year. Skip brand-name ideas (#15 Minecraft, #16 Robux). Re-verify each idea's numbers with research/whatif-2026-11-30/calc.py before writing.
 
 Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Waves (above) set the order; the cadence grows wave by wave; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
+
+Credits (owner 2026-11-30: "we have limited credits and we got to make these stretch"): no separate pilot or approval rounds; every clip is a real post. Builders get one preview pass + one fix pass, re-rendering only changed segments. The main session checks one contact sheet per video. Subagents on Sonnet/Haiku only.
 
 Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on this PC, one at a time; builds take 30-60 min of agent time. 3 a day fits if the render queue never sits idle. Keep at most 3 agents (agent-budget memory); one writes scripts ahead, two build. All subagents run on Sonnet (building, scripts, review) or Haiku (mechanical jobs); never the main model (owner 2026-11-30: lower credit usage, same quality). The main session judges quality itself.
 
