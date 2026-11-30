@@ -31,7 +31,7 @@ Slots are 11 AM / 3 PM / 7 PM ET = 16:00Z / 20:00Z / 00:00Z (next day). One vide
 | 17 | Sun 12/6 7 PM | 12-07 00:00 | world_penny_live | #22 $50M vs a penny from everyone on Earth |
 Spares if one fails checks: #27 nickels vs dimes jar, #12 $50K vs $1 per hair, #20 $50K vs $1, $2, $3… for a year. Skip brand-name ideas (#15 Minecraft, #16 Robux). Re-verify each idea's numbers with research/whatif-2026-11-30/calc.py before writing.
 
-Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Default 3 a day; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
+Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Start at 1 a day until the pilot passes the live checks (DETAILS.md: SensBloxx posts every ~2.6 days and quality beats volume), then ramp to 2-3 a day as the pipeline proves it can hold the bar; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
 
 Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on this PC, one at a time; builds take 30-60 min of agent time. 3 a day fits if the render queue never sits idle. Keep at most 3 agents (agent-budget memory); one writes scripts ahead, two build. All subagents run on Sonnet (building, scripts, review) or Haiku (mechanical jobs); never the main model (owner 2026-11-30: lower credit usage, same quality). The main session judges quality itself.
 
@@ -58,6 +58,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-11-30 20:15Z: plan written. Running: engine pilot-minimum build, Tally build, SensBloxx script analysis. Render worker stopped. Nothing scheduled except Fort Knox (published/11-30 20:00Z).
 - 2026-11-30 20:55Z: Tally built (cast key `tally`, face `greedy`; brand/mascot/TALLY.md + sheets sent to owner). Scheduled task badmath-autopilot created (hourly). Still running: engine pilot-minimum build, script analysis.
 - 2026-11-30 ~22:00Z: SCRIPTS.md done (SensBloxx writing formula). Pilot script research/live-2026-12/everest_vs_giraffe_live voiced (Titan, 89.4 s, music in). Running: engine pilot-minimum build (restarted), faces/details audit DETAILS.md (restarted), scripts 2-5 (field_vs_court_live, billion_pennies_live, pool_vs_minivan_live, penny_per_second_live). Owner: no other-model tools; keep going as is.
+- 2026-11-30 ~22:40Z: DETAILS.md done (faces + unnoticed details + 40-row gap table); RULES 178 holds the targets; master loudness now -11 LUFS (compose_nogfx). Titles from now: 3-5 words, Title Case, rule/warning style, no emoji. Running: engine live build (got the new camera-motion/caption/act targets), 16 new face decals (Sonnet). Scripts 2-5 voicing: see research/live-2026-12/PENDING_VOICES.md.
 - Next action: when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
