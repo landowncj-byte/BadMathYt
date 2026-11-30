@@ -65,6 +65,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - Next action: when the pilot build reports: final render, QA, schedule. Meanwhile start builds of field_vs_court_live / billion_pennies_live (Sonnet, copy the pilot's patterns).
 - 2026-12-01 ~00:30Z: everest_vs_giraffe_live built (Sonnet), preview checked by main session (good), final render started; title NEVER PICK THE MOUNTAIN. All 6 Wave-1 scripts voiced. field_vs_court_live building.
 - Next action: when ship_next finishes: QA contact sheet, schedule Tue 12/1 7 PM ET (2026-12-02T00:00Z). Then start builds billion_pennies_live, pool_vs_minivan_live (one at a time, Sonnet).
+- 2026-11-30 23:30Z: session restarted; worker/shipper had died. everest_vs_giraffe_live segs 0-20 final frames kept; resuming segs 21-27 directly with story_render --segs (log repos/egl_resume.log). After it finishes: compose_nogfx → FINAL.mp4, cp to final_eevee, add to render_done.txt, run ship_next.sh, QA, schedule 12/2 00:00Z. Then restart render_daemon.sh for field_vs_court_live. billion_pennies_live builder resumed.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
