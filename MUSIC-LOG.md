@@ -74,3 +74,9 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | shkreli_pill (v3) | hiphop_bed_1 (CC0): hip-hop (the one-copy rap album) for the Shkreli Decoded |
 | costco_hot_dog (v3) | quirky_bed_1 (CC0): matched mood |
 | penny_costs_more (v3) | funk_bed_2 (CC0): matched mood |
+| two_dollar_parcel (v3, Titan) | tense_bed_1 (CC0) |
+| mayor_scratchers (v3, Titan) | gameshow_bed_1 (CC0) |
+| hot_dog_forever (v3, Titan) | funk_bed_1 (CC0) |
+| penny_heist (v3, Titan) | heist_bed_2 (CC0) |
+| doorbuster (v3, Titan) | caper_loop_2 (CC0) |
+| pie_club (v3, Titan) | acoustic_bed_1 (CC0) |
