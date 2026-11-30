@@ -1,0 +1,14 @@
+LOUDNESS  -13.9 LUFS (target -14)   true peak -2.1 dBTP (max -1)
+PACE      175 words in 56.0 s = 187 wpm (findings target 190-210)
+BALANCE   voice -16.4 dB, gaps (music+sfx) -28.1 dB -> music 11.7 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     92% of the script heard as written (7 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'ten thousand dollars'                   heard: '10 000'
+          replace  script: 'three point seven'                      heard: '3 7'
+          replace  script: 'thirty seven thousand dollars'          heard: '37 000'
+          replace  script: 'ten'                                    heard: '10'
+          replace  script: 'in'                                     heard: 'and'
+          replace  script: 'a hundred dollars'                      heard: '100'
+          replace  script: 'ten thousand'                           heard: '10 000'
+HEARD     Is a million pennies worth a million dollars? Old Pete thought so, not quite. A million pennies is $10 ,000, that's all. So when the news said the country stopped making pennies, Pete yelled, I'm rich, they're rare. They are not rare. About three billion were made in one year. And here's the kicker. Each penny costs about 3 .7 cents to make. So Pete's pile cost nearly $37 ,000 to build and it's worth 10, hell of a deal. Pete cried into a pillow full of coins. Then he planned a heist. He snuck into the factory yard, hugged the last penny machine and said, baby, come home with me. The guard walked in and walked right back out. Boom, a chase and a pickup full of coins. The judge fined him $100. Pete paid in pennies, 10 ,000 of them and the judge counted for four days. Real pennies lose money to make. What would you do with a million pennies? Tell me in the comments. Brokenomics.
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\penny-hoarder-heist\listen\spectrogram.png  (56.4 s)

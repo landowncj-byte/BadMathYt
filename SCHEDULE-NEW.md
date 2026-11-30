@@ -153,3 +153,4 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 | 2026-12-02 00:00Z | mayor_scratchers (rebuild) | YT 65a57162-2b87-47b9-bbd8-6623f230b45f · TT 3affcd87-6fc3-4f1c-a09a-888c5a19bfce · FB 75c557d4-29c8-4862-bdaa-24996551684a |
 | 2026-12-02 16:00Z | hot_dog_forever (rebuild) | YT b028c9a5-51be-4d6d-a89f-34b6492a8933 · TT 41b86634-7077-4200-85cd-d7021c98a3d2 · FB a183eb89-e5bc-4a67-9ae5-691b50a234e4 |
 | 2026-12-02 20:00Z | two_dollar_parcel (rebuild) | YT c1d3ba18-de6f-457f-948e-4613a20e09d7 · TT d90603be-a051-4695-ba0a-c1291c283e44 · FB 8dd15ab1-4eba-4c2a-8d91-9370f4963d4b |
+| 2026-12-03 00:00Z | penny_heist (rebuild) | YT 174c7eb5-a6b4-4fc4-84af-ff89353e75a7 · TT d488383f-cf27-4045-b33f-82bfd7839e24 · FB 94054f60-5769-441d-82ab-afb95e181faf |
