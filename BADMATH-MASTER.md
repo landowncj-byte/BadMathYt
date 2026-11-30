@@ -379,7 +379,7 @@ Audio assets used so far (MUSIC-LOG.md): fake prince `noir_bed_2`; toy plane `my
 
 **Cadence goal:** 3 Shorts/day (16:00Z, 20:00Z, 00:00Z = 11 AM / 3 PM / 7 PM ET) + 2 long-forms/week, scheduled through Sun Dec 6 (RULES 152).
 
-**Already scheduled on PostFast:** Fake Prince (published 11/29), Pearlman toy plane 11/30 00:00Z, Field vs Court 11/30 02:00Z (YT/TT/FB/IG).
+**Already scheduled on PostFast:** Fake Prince (published 11/29), Pearlman 11/30 00:00Z, Field vs Court 11/30 02:00Z, Pay in Quarters 11/30 16:00Z (all 4 platforms; IDs in SCHEDULE-NEW.md).
 
 **Render line (bash /c/Users/cjlan/repos/render_queue2.sh <clips…>, outputs bounce/clips/<c>/FINAL.mp4, log ../<c>_final.log):**
 - Running: pay_in_quarters, fort_knox_books, epa_fake_spy, eric_conn, twelve_days, fat_leonard, house_fridge, gift_card_drawer, gym_not_going, ohtani_wait_deal, trevi_coins.
@@ -399,3 +399,4 @@ Audio assets used so far (MUSIC-LOG.md): fake prince `noir_bed_2`; toy plane `my
 3. **Schedule:** upload to uguu.se → PostFast upload_from_url → create_posts (YT own call; TT/IG/FB REEL, AI flags false) → approve. Account IDs are in section 4. The socials text is in videos/<date-slug>/socials.md.
 
 **Slot plan (fill in posting order):** Mon 11/30 PIQ, Fort Knox, EPA spy → Tue Eric Conn, Twelve Days, Fat Leonard → Wed fridge, gift card, gym → Thu Ohtani, Trevi, Whitney → Fri Nikola, Alaska, Reis → Sat Bakker, batteries, Helmsley → Sun Shkreli + 2 more.
+155. RIDE WHAT'S ALREADY WORKING (owner 2026-11-29: "every single time it comes to time for video creation, I want you to look at … the same topics in our niche … random money topics or what ifs or anything money adjacent … find what's trending … a popular question being asked … put your own small little twist on it … We want to do what's already working and just put our twist on it."). Before every new batch of scripts, research what is trending right now: top-performing recent Shorts/TikToks/Reels in money, What If, personal finance and money true-crime; questions people are asking (search suggestions, Reddit, comment sections, news); viral formats. For each pick, mirror the proven topic, question, hook and structure closely, then add ONE Bad Math twist (a surprising comparison, a scale gag, a reveal). Write our own words: never copy another creator's script, footage or audio verbatim (reused-content and copyright strikes kill reach), and every fact is re-verified (RULES 138). Log the source video or post (link, views) next to each idea in ideas-v3.md.

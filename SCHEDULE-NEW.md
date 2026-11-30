@@ -134,3 +134,5 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 |---|---|---|---|
 | toy plane airline (Pearlman, Decoded, the standard) | 00:00Z Mon 11/30 (7 PM ET Sun) — moved up so Sun has 3 posts; remixed with louder bed (RULES 141) | 9a3a945e / 6a6e7bf4 / 1664eb30 / 51ea6f53 | APPROVED |
 | field vs court (What If) | 02:00Z Mon 11/30 (9 PM ET Sun) | 4c3cccb9 / b192c16b / dbd8c9dc / 22dbbaac | APPROVED |
+
+| 2026-11-30 16:00Z | Pay in Quarters (HD, no-graphics, RULES 148-154) | YT 6b3fd4f2-87cc-4890-80ca-80c5546f662d · TT 78899501-6944-4b33-98d3-7f2874f6db75 · IG e122bf85-a6fb-4dac-9298-201a77337aff · FB d9d9aacb-57b6-4495-908b-57fd834a164e | approved |
