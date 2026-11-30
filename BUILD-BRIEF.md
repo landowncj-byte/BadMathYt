@@ -5,7 +5,7 @@ Engine: C:\Users\cjlan\repos\BadMathYt\inbox\town-story-engine. It's local only:
 Your clip folder is `bounce/clips/<clip>/`. It already has script.txt (clean words), script_voice.txt, timings.json, audio/vo_raw.mp3 (Titan) and audio/music.mp3. The planned beats and sets are in C:\Users\cjlan\repos\BadMathYt\research\2026-12-08\<story>\scenes.md.
 
 ## Mandatory standards
-Read C:\Users\cjlan\repos\BadMathYt\RULES.md rules 135–161 and follow them:
+Read C:\Users\cjlan\repos\BadMathYt\RULES.md rules 135–163 and follow them:
 - FICTION with invented names only, no real people. The money is the heart of the story. What Ifs use real numbers with sources.
 - Unhinged, funny acting: huge reactions and faces.
 - Every clause is acted out on screen.
@@ -34,7 +34,7 @@ Characters: make them with new_character.py. Never re-run another clip's costume
 ## Steps
 1. Write SHOTLIST.md.
 2. Write make_plan.py, then run `py make_plan.py` and `py make_video.py check <clip>`. The check must report 0 problems.
-3. Sound: gfx/sfx_cues.py with meme sounds from brand/sfx-library/memes (huh, bruh, oof, wow, metal_pipe, dun_dun_dun, sad_violin, augh, fbi_open_up), plus impacts and money sounds, each on the word it reacts to.
+3. Sound: gfx/sfx_cues.py with meme sounds from brand/sfx-library/memes (huh, bruh, oof, wow, metal_pipe, dun_dun_dun, sad_violin, augh, fbi_open_up), plus impacts and money sounds, each on the word it reacts to, landing on a music beat where possible (rule 162: read audio/beats.json).
    - Template: copy gfx/sfx_cues.py and gfx/compose.py from bounce/clips/mock15/gfx/.
    - Replace the CUES list, keep AMB = [], and copy timings.json into gfx/.
    - Run `py sfx_cues.py`.
