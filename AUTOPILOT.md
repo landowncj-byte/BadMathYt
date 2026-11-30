@@ -8,30 +8,29 @@ Any session (this one, or a scheduled `badmath-autopilot` run) picks up from **�
 A trap-choice money "What If" starring **Tally** (orange hoodie, coin backpack), built in the engine's new **live style** (characters acting, moving cameras, 3-4 s takes, cuts on the word), written in the SensBloxx script style (SCRIPTS.md formula), voiced by Titan (eleven_v4, voice f5KRUAmxOzuhrrp8V3zv, `generations_count: 1`), with in-world signs, a countdown clock, one-word captions, music ≥ 10 dB under the voice. Pilot = 90 s. Every video after = about 2 minutes. No "tell me in the comments"; end on the question + "BROKENOMICS!" + a warm callback.
 
 ## 2. Posting schedule (YouTube, TikTok, Facebook; Instagram too once it shows in PostFast list_accounts)
-Slots are 11 AM / 3 PM / 7 PM ET = 16:00Z / 20:00Z / 00:00Z (next day). One video per slot, in this order. If a video isn't finished and checked 30 minutes before its slot, the slot is skipped and the order slides (never post an unchecked or old-style video; quality beats the slot).
+Owner, 2026-11-30: "make sure there's at least one thing being posted every day. So focus on getting one all the way up till Sunday, then building the second ones, then building the third ones, then doing the long form. So we always have something being posted."
 
-| # | Slot (ET) | UTC | Video (clip name) | Idea (research/whatif-2026-11-30/COMPETITORS.md) |
-|---|---|---|---|---|
-| 1 | Tue 12/1 11 AM | 12-01 16:00 | **PILOT 90 s** everest_vs_giraffe_live | #2 Everest of pennies vs giraffe of $100s |
-| 2 | Tue 12/1 7 PM | 12-02 00:00 | field_vs_court_live | our best: field of $1s vs court of $100s (2-min remake) |
-| 3 | Wed 12/2 11 AM | 12-02 16:00 | billion_pennies_live | #25 a billion pennies vs $100 million |
-| 4 | Wed 12/2 3 PM | 12-02 20:00 | pool_vs_minivan_live | #8 pool of $1s vs minivan of $100s |
-| 5 | Wed 12/2 7 PM | 12-03 00:00 | penny_per_second_live | #9 $1M vs a penny for every second you've been alive |
-| 6 | Thu 12/3 11 AM | 12-03 16:00 | earth_vs_empire_live | #1 $1s around the Earth vs $100s as tall as the Empire State |
-| 7 | Thu 12/3 3 PM | 12-03 20:00 | quarters_vs_hundreds_live | #7 50 lb of quarters vs 1 lb of $100s |
-| 8 | Thu 12/3 7 PM | 12-04 00:00 | ants_vs_billionaires_live | #23 every billionaire vs a penny per ant |
-| 9 | Fri 12/4 11 AM | 12-04 16:00 | eiffel_vs_suitcase_live | #24 Eiffel Tower of $1s vs a carry-on of $100s |
-| 10 | Fri 12/4 3 PM | 12-04 20:00 | bed_vs_sock_live | #28 king bed of $1s vs a sock of $100s |
-| 11 | Fri 12/4 7 PM | 12-05 00:00 | moon_vs_steps_live | #10 $1 per mile to the Moon vs $1 per step in your life |
-| 12 | Sat 12/5 11 AM | 12-05 16:00 | sticker_trap_live | #18 two 50%-off stickers vs one 80%-off |
-| 13 | Sat 12/5 3 PM | 12-05 20:00 | heartbeat_vs_million_live | #30 $1M vs $1 per heartbeat this year |
-| 14 | Sat 12/5 7 PM | 12-06 00:00 | liberty_vs_grocery_bag_live | #5 Statue of Liberty of $1s vs a grocery bag of $100s |
-| 15 | Sun 12/6 11 AM | 12-06 16:00 | dump_truck_vs_lunchbox_live | #6 dump truck of pennies vs a lunchbox of $100s |
-| 16 | Sun 12/6 3 PM | 12-06 20:00 | mansion_vs_minute_live | #21 $5M mansion vs $1 every minute for 10 years |
-| 17 | Sun 12/6 7 PM | 12-07 00:00 | world_penny_live | #22 $50M vs a penny from everyone on Earth |
+Build in WAVES, never out of order: finish (build → render → QA → schedule) the whole of Wave 1 before starting Wave 2, and Wave 2 before Wave 3; long-forms come last. Slots: 7 PM / 11 AM / 3 PM ET = 00:00Z (next day) / 16:00Z / 20:00Z. If a video can't make its slot, the next finished video of the SAME wave slides in; a day is never left empty while any finished, checked video exists.
+
+**Wave 1: one video every day, 7 PM ET (00:00Z next day)**
+| Day | UTC | Video (clip) | Status |
+|---|---|---|---|
+| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (PILOT 90 s) | voiced; building |
+| Wed 12/2 | 12-03 00:00 | field_vs_court_live | voiced; building |
+| Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
+| Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
+| Sat 12/5 | 12-06 00:00 | penny_per_second_live | voiced |
+| Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | script needed (COMPETITORS #1) |
+
+**Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6:** quarters_vs_hundreds_live (#7), eiffel_vs_suitcase_live (#24), bed_vs_sock_live (#28), moon_vs_steps_live (#10), ants_vs_billionaires_live (#23).
+
+**Wave 3: a third daily video, 3 PM ET (20:00Z), Thu 12/3 → Sun 12/6:** sticker_trap_live (#18), heartbeat_vs_million_live (#30), liberty_vs_grocery_bag_live (#5), dump_truck_vs_lunchbox_live (#6).
+
+**Wave 4: long-forms (YouTube only)** after Wave 3 is scheduled: compilations or extended cuts of the week's best What Ifs (plan them when Wave 3 is done).
+
 Spares if one fails checks: #27 nickels vs dimes jar, #12 $50K vs $1 per hair, #20 $50K vs $1, $2, $3… for a year. Skip brand-name ideas (#15 Minecraft, #16 Robux). Re-verify each idea's numbers with research/whatif-2026-11-30/calc.py before writing.
 
-Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Start at 1 a day until the pilot passes the live checks (DETAILS.md: SensBloxx posts every ~2.6 days and quality beats volume), then ramp to 2-3 a day as the pipeline proves it can hold the bar; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
+Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Waves (above) set the order; the cadence grows wave by wave; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
 
 Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on this PC, one at a time; builds take 30-60 min of agent time. 3 a day fits if the render queue never sits idle. Keep at most 3 agents (agent-budget memory); one writes scripts ahead, two build. All subagents run on Sonnet (building, scripts, review) or Haiku (mechanical jobs); never the main model (owner 2026-11-30: lower credit usage, same quality). The main session judges quality itself.
 
