@@ -448,3 +448,4 @@ Audio assets used so far (MUSIC-LOG.md): fake prince `noir_bed_2`; toy plane `my
 - Rebuilt + queued: prince_of_snackistan, goldfish_coin, millionaire_chad. Building: mayor_scratchers, two_dollar_parcel, hot_dog_forever.
 - Free post slots start 12/1 00:00Z (16/20/00Z daily). Instagram disconnected.
 - Next free slot: 2026-12-01 16:00Z
+- Next free slot: 2026-12-01 20:00Z

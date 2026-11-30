@@ -1,0 +1,14 @@
+LOUDNESS  -14.1 LUFS (target -14)   true peak -1.8 dBTP (max -1)
+PACE      162 words in 53.6 s = 181 wpm (findings target 190-210)
+BALANCE   voice -17.2 dB, gaps (music+sfx) -27.5 dB -> music 10.3 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     94% of the script heard as written (7 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'gerrycoin'                              heard: 'jerry coin'
+          replace  script: 'one dollar'                             heard: '1'
+          replace  script: 'ten dollars'                            heard: '10'
+          replace  script: 'one hundred dollars'                    heard: '100'
+          replace  script: 'gerry'                                  heard: 'jerry'
+          replace  script: 'gerry'                                  heard: 'jerry'
+          replace  script: 'gerrycoin'                              heard: 'jerry coin'
+HEARD     Would you buy a coin invented by a fish? A whole town did! Barry Bloop made Jerry coin, named after his goldfish, and promised it would make everyone rich. How? Vibes! So the town bought in. The price hit $1, then $10, then $100. The mayor sold her car and her fancy hat to buy more. Her hat! Now watch. At the top, Barry sold every coin he had. The price dropped to zero. Zero! The whole town screamed that Barry was a jerk. Hell, a total crook! And here's the kicker. Barry never owned the secret wallet. Jerry did! The goldfish made every single dollar! The town made Jerry the bank manager because he was the only one who ever made money. Barry got outsmarted by a fish. Real meme coins crash like this all the time, and most buyers lose. Never buy what you can't explain. Would you have bought Jerry coin? Tell me in the comments. Brokenomics!
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\goldfish-coin\listen\spectrogram.png  (54.0 s)
