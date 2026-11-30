@@ -211,3 +211,6 @@ All are blocky generic characters with a name sign; the person is never shown as
 - NFL/NBA parody numbers (Booker, SGA) and Cyber Monday actuals are not in the ideas because I could not verify them.
 - Powerball EV in idea 6 uses an estimated cash-value ratio from Mega Millions; replace with the real figure.
 - Nothing was built or voiced; research only.
+
+## Owner-requested cameo (2026-12-01)
+- **Jensen Huang (NVIDIA CEO) → "Jensen Huge"**: blocky cartoon in his signature black leather jacket, black tee, short grey-black hair, glasses; holds a giant glowing green computer chip. Use in a What If built on a sourced NVIDIA money number (e.g. NVIDIA's market value, a chip's price, his reported net worth: verify the current figure with two dated sources before writing; numbers move daily). Keep it about the money math; no invented claims. Pun avoids any ethnicity-based wordplay.
