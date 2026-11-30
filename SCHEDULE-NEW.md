@@ -156,3 +156,4 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 | 2026-12-03 00:00Z | penny_heist (rebuild) | YT 174c7eb5-a6b4-4fc4-84af-ff89353e75a7 · TT d488383f-cf27-4045-b33f-82bfd7839e24 · FB 94054f60-5769-441d-82ab-afb95e181faf |
 
 **2026-11-30 17:15Z — owner: "Cancel everything that's not a what if."** Deleted the 21 rebuilt fiction posts above (Prince, Goldfish, Chad, Mayor, Hot Dog, Two Dollar Parcel, Penny Heist). Only Fort Knox (What If, 11/30 20:00Z) remains scheduled. Slots from 12/1 00:00Z are free for What Ifs.
+| 2026-12-02 00:00Z | everest_vs_giraffe_live (LIVE, Tally, "Never Pick The Mountain") | YT 101e4bf8-82f8-4bd0-9ed8-c65a014db046 · TT 9799f794-34d7-457e-beae-6658df89b381 · IG 97146b6d→f44b6207-a32a-45bc-8a6f-4e7959abb158 · FB 9310dd01-fdbd-47b8-b62f-f41cae7c761f | approved |

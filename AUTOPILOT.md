@@ -15,7 +15,7 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 **Wave 1: one video every day, 7 PM ET (00:00Z next day)**
 | Day | UTC | Video (clip) | Status |
 |---|---|---|---|
-| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | built + preview checked; FINAL RENDERING (worker + shipper running) |
+| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | SCHEDULED + approved, all 4 platforms (IG reconnected: 97146b6d-2088-4d6b-8134-f4fecc70743d) |
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | voiced; building |
 | Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
@@ -66,6 +66,8 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~00:30Z: everest_vs_giraffe_live built (Sonnet), preview checked by main session (good), final render started; title NEVER PICK THE MOUNTAIN. All 6 Wave-1 scripts voiced. field_vs_court_live building.
 - Next action: when ship_next finishes: QA contact sheet, schedule Tue 12/1 7 PM ET (2026-12-02T00:00Z). Then start builds billion_pennies_live, pool_vs_minivan_live (one at a time, Sonnet).
 - 2026-11-30 23:30Z: session restarted; worker/shipper had died. everest_vs_giraffe_live segs 0-20 final frames kept; resuming segs 21-27 directly with story_render --segs (log repos/egl_resume.log). After it finishes: compose_nogfx → FINAL.mp4, cp to final_eevee, add to render_done.txt, run ship_next.sh, QA, schedule 12/2 00:00Z. Then restart render_daemon.sh for field_vs_court_live. billion_pennies_live builder resumed.
+- 2026-12-01 ~00:20Z: Tuesday's video scheduled (YT/TT/IG/FB 12-02 00:00Z). Uploads: litterbox returns 500 for big files; compress to ~80 MB (crf 21) and use uguu. Instagram is CONNECTED again (id 97146b6d-2088-4d6b-8134-f4fecc70743d): include it. billion_pennies_live built but check shows 42 problems (static/edge/back/tiny): needs a fix pass before render.
+- Next action: restart render_daemon for field_vs_court_live; fix pass on billion_pennies_live.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
