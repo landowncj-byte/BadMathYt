@@ -1,0 +1,78 @@
+# What If template: rebuild Field vs Court, new topic (RULES 167-168)
+
+Owner, 2026-11-30: "that pace, the camera angles, the scenes, the placement of the characters, analyze literally every single thing and recreate that, just with a different topic." Retention held above 50% until about 45 s. The only weak part was the ending CTA, where most viewers dropped.
+
+The source to copy is `inbox/town-story-engine/bounce/clips/field_vs_court/` (make_plan.py, gfx/sfx_cues.py, gfx/episode.js). Every new What If starts as a copy of its make_plan.py. Swap the places, props, numbers and words; keep the beat skeleton, shot grammar, blocking and pace.
+
+## 1. The numbers to hit
+| | Field vs Court | Target |
+|---|---|---|
+| Length | 51.0 s, 161 words (3.2 words/s) | 42-48 s, 135-150 words. Cut the tail, not the middle. |
+| Beats | 15 | 14-15 |
+| Shots | 28, **1.82 s average**, from 1.7 s to 7.2 s per beat | 26-30. Fast beats get 1 shot; beats with a reveal get 2-3. |
+| Places | 2: one famous place per option, alternating (field, court, field, field, field, court, court, court, field, court, field, field, field, court, court) | 2 places that ARE the two options, cutting back and forth |
+| Cast | 2, the same all the way: **kid "you"** (jax, blue hoodie) + **top-hat host** (mayor) | the same two characters in every What If (series consistency) |
+| Sound | ~20 hits, every one on a spoken word; gameshow music bed | ~20 hits; a catchy game-show / quirky bed; music ≥ 10 dB under the voice |
+
+## 2. The beat skeleton (copy it 1:1)
+| # | Time | Line in FvC | Job | Set | Shots (size, angle, height) | Action / blocking |
+|---|---|---|---|---|---|---|
+| 0 | 0.0-6.1 | "Someone offers you a football field of $1s, or a basketball court of $100s." | HOOK: both options in one sentence | Place A | medium two-shot az 0 → close on kid az 15 **ground hero** → close on host az -15 | A cash pile SLAMS down at 0.45 s (boom). Host "ta-da" grin; kid shock on "you"; host points across to option A. Kid left (x -2.5), host right (x +3), both facing camera, turned 20°. |
+| 1 | 6.1-8.7 | "You have 24 seconds to pick. Easy, right?" | urgency + the "obvious" bait | Place B | **wide high** two-shot → medium kid az 15 → close kid ground hero | Host points at B; kid "think" pose, sus face, then grin + hands on hips on "easy". Clock starts. |
+| 2 | 8.7-13.3 | "The field is 12x bigger. That's a lot of grass covered in cash." | why A LOOKS obvious | Place A | **wide high aerial** az 0 → wide high az 35 → medium high | Aerial over the WHOLE place carpeted edge to edge. Kid lies down in the cash, joy face (a "money angel"). |
+| 3 | 13.3-16.7 | "But every bill is the same size, a hundred or a one." | THE FLIP FACT (at ~13 s) | Place A | medium az 15 → close az -10 | Kid holds up both bills side by side (two_bills prop), sus face. One clear prop = the whole idea. |
+| 4 | 16.7-23.9 | "A field takes about half a million bills: about $518,000." | math for A | Place A | medium on host + money-counting machine az 10 → close kid ground hero | Host feeds a counting machine on the field; counted pile beside it; kid both arms up, joy. The number goes up on a BIG BOARD. |
+| 5 | 23.9-26.8 | "Now the court. It only takes 42,000 bills." | B looks small | Place B | medium follow (kid walks in) → wide high az 30 | Kid walks onto B, sus face. |
+| 6 | 26.8-30.1 | "But they're hundreds. That's $4.2 million." | math for B | Place B | low shot on three money towers (size 0.3, height 3) → close kid ground hero az 10 | Three $100 towers; kid shock. The big board shows B's total. |
+| 7 | 30.1-31.8 | "More than 8 times the field." | THE PAYOFF | Place B | medium two-shot, high | Kid JUMPS, joy; host shocked in the back (z -30). A giant "8x MORE" stamp. |
+| 8 | 31.8-35.2 | "And here's the kicker. The field's money weighs over half a ton." | physical twist, part 1 | Place A | medium kid az 15 → medium on pile + kid az -20 | Pile on a big scale; the readout says "1,141 LB"; kid strains, worried, then shock. |
+| 9 | 35.2-39.0 | "The court's? About 90 lb. Carry it out in two bags." | physical twist, part 2 | Place B | close kid ground hero → medium two-shot follow | Kid and host each hold a duffel and walk off the court; kid grins. |
+| 10 | 39.0-40.7 | "So when does the field win?" | re-ask (3rd turn) | Place A | medium az 20 side | Kid thinks, sus face. |
+| 11 | 40.7-42.6 | "In fives, it still loses." | A tries again, still loses | Place A | medium two-shot | Kid facepalm, sad; host shrugs. Board: "$5s: $2,587,890, the court still wins". |
+| 12 | 42.6-46.2 | "In tens, it finally wins, at $5.2 million." | A's break-even | Place A | medium az -15 → close ground hero | Kid jumps, joy. Board: "$10s: $5,175,780, now the field wins!" |
+| 13 | 46.2-48.3 | "Anything smaller than a ten, take the court." | the verdict | Place B | medium az 10 side | Kid holds the duffel, points at B, smug. |
+| 14 | 48.3-51.0 | "So, field or court? Tell me in the comments." | CTA, **where viewers dropped** | Place B | medium two-shot | Both look at the camera; the comment bubble. **Replaced: see §5.** |
+
+The spine in one line: the choice → "Easy, right?" → why A looks obvious → ONE flip fact → A's math → B's math → payoff multiple → a physical twist (weight/space/time) on both sides → "so when does A win?" → still loses, finally wins → verdict → the question.
+
+## 3. Camera grammar (shot recipes in `make_plan.py` terms)
+- `S(at, on, size, az, ...)`. Helper: `HERO = dict(height="ground", fov=75)`.
+- **Ground hero close-up** (`"close"`, az ±10-15, `side=±0.17`, `**HERO`) on every big reaction. It is the most-used shot, about 7 times.
+- **High wide aerial** (`"wide", height="high"`) whenever scale matters. It shows the WHOLE place carpeted in money, about 5 times, and only on place shots.
+- **Medium two-shot** (az 0) for the host/kid exchanges at the start and end of the video.
+- **Prop shot** (`["prop:x"], 0.3, height=3.0` or `[HOST, "prop:counter"]`) when a number is being proven.
+- **Follow** (`follow=True`) on walks (into place B, walking out with the bags).
+- Angles stay small (az -20 to +35); there are no back-of-head shots. Each beat with two or more shots moves wide → medium → close, or medium → close.
+- Shots change on spoken words (`"w4"` = word 4), so every cut lands on a key word, snapped to the music beat (RULES 162).
+
+## 4. Places, props and blocking
+- Each option IS a famous place, built for real and carpeted edge to edge with the money prop. FvC used a grid of `dollar_carpet` / `hundred_carpet` tiles every 20 m across the whole field/court, and that carpet is in EVERY beat set there. Also add the place's sky/stands frame (`frames=[FIELD_AIR]`) for the aerial.
+- Blocking: kid left (x -1.5 to -3), host right (x +3 to +5); the host is often behind at z -20/-30°, reacting. Solo beats put the kid at the centre (0, 1). Both always face the camera.
+- One proof prop per math beat: a counting machine, money towers, a scale with a readout, duffel bags, two bills held up.
+- Faces change on the key word: shock / sus / grin / joy / worried / smug / sad. Poses: ta-da, think, hips, both_arms_up, facepalm, shrug, point, jump, lie.
+- **No overlays (RULES 154).** Everything FvC had as overlays now lives in the world:
+  - The "WHAT IF" title becomes a banner/ribbon board at the place.
+  - The 24-second TIME TO PICK clock becomes a real **shot clock / scoreboard** prop counting down from the "24 seconds" line.
+  - Big money counters become **jumbotron / scoreboard** signs next to each option.
+  - The "8x MORE" stamp becomes a giant stamp sign that slams in.
+  - Weight cards become **scale readouts**.
+  - The fives/tens comparison board becomes a jumbotron board.
+- HD look (RULES 148): sunny, bright, crowded stands, wind in the grass, bloom, DOF on the hero close-ups.
+
+## 5. The ending fix (where viewers dropped)
+In FvC the last 5 s were a slow verdict, then "So, field or court? Tell me in the comments." on a static two-shot. That is where viewers left. New rule:
+- The verdict and the question merge into ONE fast line (≤ 2 s): "Under a ten? Take the court. Field or court?" Never say "tell me in the comments"; the first comment and the caption ask it instead.
+- The final shot is a fast hero close-up of the kid turning to camera, with both places' boards visible. Then "BROKENOMICS!" (≤ 0.8 s, RULES 160), then cut straight back to the hook's look (the same place and framing as shot 0), so the loop replays seamlessly.
+- The video ends within 1 s of the question. No outro, no lingering two-shot, no CTA bubble.
+- Total target is 42-48 s, which removes the 5-7 s tail that lost people.
+
+## 6. Script rules (on top of RULES 165-167)
+- Use exactly two options in one hook sentence, with both named and both money amounts or denominations stated.
+- Use "Easy, right?" (or a twin) by 9 s; the flip fact by 13-14 s; the payoff multiple by about 30 s; the physical twist by about 32-38 s; "So when does [A] win?" by about 39 s.
+- Re-ask the choice about 3 times (6 s, 39 s, end).
+- Say every number by ear ("five hundred eighteen thousand dollars"), rounded, and show its exact twin on a board.
+- Voice: Titan, one consistent confident energy, no whispering; the `[shouting]` tag only on the payoff multiple. No strong swears in the first 7 s or in titles.
+- Keep the sentences kid-simple (grade 3-4).
+
+## 7. Ship check
+A contact sheet next to FvC (`videos/2026-11-30-field-vs-court/video.mp4`) with fps=0.7, tile 7x5. Same density of money on screen, same mix of aerials and hero close-ups, same two characters, boards readable, an ending under 2 s after the question.
