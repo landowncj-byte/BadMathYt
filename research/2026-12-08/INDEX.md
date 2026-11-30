@@ -1,0 +1,21 @@
+# Bad Math batch 2026-12-08 (RULES 155-157 style, 12 fiction + 7 what-if)
+
+- two-dollar-parcel | fiction | A man pays a $1.99 'redelivery fee' and ends up driving a stolen truck through a bank lobby.
+- goldfish-coin | fiction | A town pours its savings into a goldfish's meme coin and the fish ends up running the bank.
+- mayor-buys-every-scratcher | fiction | The mayor spends the town budget on every scratch-off ticket in the county and wins a coupon for soup.
+- hot-dog-forever | fiction | A stand owner swears hot dogs cost one dollar fifty forever, then sells his boat, couch and mustache comb to keep the promise.
+- penny-hoarder-heist | fiction | A hoarder with a million pennies learns they cost more to make than they're worth and tries to steal the last penny machine.
+- doorbuster-stampede | fiction | A store promises a free pickup truck to the first customer, and the whole town fights over a cardboard cutout.
+- grandma-pie-club | fiction | Grandma Pearl's pie club pays old members with new members' money until the pies run out.
+- cupid-capital | fiction | A sweet-talking online 'sweetheart' keeps asking a lonely baker for money, so the baker sets a trap with a very big cake.
+- save-the-goose | fiction | A fake charity raises a million dollars to save a goose, and the crook spends it on a Ferrari and a yacht party.
+- millionaire-mindset-chad | fiction | A guru sells a hundred-dollar course on getting rich, rents everything he owns, and gets repossessed live on stream.
+- prince-of-snackistan | fiction | A fake prince emails a janitor about fifty million dollars and the janitor out-scams him with a mop.
+- selling-the-statue | fiction | A smooth crook sells the big green lady on Liberty Island to three buyers in one day.
+- cyber-week-per-second | what-if | Cyber Week's forecast spend is about $110K every second, almost two years of pay per tick, for a shopper named Brenda.
+- penny-million | what-if | Making a million dollars of pennies costs $3.69 million, so Pete's penny pile loses money before it is even counted.
+- hot-dog-every-second | what-if | One giant store sells almost eight hot dog combos every second, a frozen $1.50 price adding up to $367 million.
+- every-ticket-bet | what-if | A man named Rex wants to buy every Mega Millions combination, and it costs $1.45 billion for a cash prize of $282 million.
+- fake-deal-staircase | what-if | A robot vacuum climbs the price stairs, then falls for a 30%-off 'sale' that still costs 51 pounds more than spring.
+- slugger-bathroom-break | what-if | A star ballplayer on a $765M headline deal earns about $1.62 a second, so a five-minute bathroom break is worth $485.
+- text-scam-every-minute | what-if | Text scams stole about $470M in a year, roughly $894 every minute, so a pretend scammer named Gloria could buy a motorbike in eight minutes.
