@@ -14,15 +14,15 @@ One line per clip: new hook | twist. What If numbers unchanged from the sources.
 - selling_statue | hook: How much would you pay for the Statue of Liberty? | twist: Eddie sells the statue three times, then the boat and the oar he doesn't own.
 - cupid_capital | hook: How much would you pay for true love? | twist: Chad is really Candy in a bathrobe running forty chats, and Lulu's cake has a cop inside.
 - save_the_goose | hook: Would you give $1,000 to save a sick goose? | twist: Georgina is healthy, wears a tiny crown and eats caviar on the million dollars.
-- cyber_week | hook: How much money gets spent every second of Cyber Week? | twist: A year of your pay is spent in about half a second.
-- fake_deal | hook: Can thirty percent off cost you more? | twist: Thirty percent off the inflated price is 51 pounds more than the spring price.
-- declined_glow_up | hook: Can seventeen cents turn into a taco empire? | twist: The declined guy builds a gold taco trailer and the taco lady quits to work for him.
-- count_a_billion | hook: Who counts a billion dollars faster, ones or hundreds? | twist: Tim needs 32 years, Tina needs 116 days.
-- vending_machine | hook: What if a $40 broken vending machine paid you $52,000? | twist: Brent never emptied the coin box in 31 years, so Dot cracks it open.
-- trio_swan | hook: Should Hank spend $90,000 on a giant swan? | twist: The swan costs 225 times everything Hank owns, and the raccoon calls it a lifestyle.
-- yes_but_penthouse | hook: Would you rent a penthouse for $200 a month? | twist: Every perk has a catch, and rent balloons to $2,700.
-- duck_doc | hook: Would you put your retirement into 4,000 rubber ducks? | twist: A hotel needs one duck per guest and pays $8 each, an $8,000 profit.
-- heist_ranking | hook: Which bill is lightest for a $1 million getaway? | twist: A million in hundreds weighs 22 pounds, a million in ones over 2,000.
-- broke_billionaire | hook: Would you marry a billionaire who owns everything you can see? | twist: Both billionaires are broke, and the real owner sends a $100,000 bill.
-- quarter_pool | hook: What if you filled a swimming pool with quarters? | twist: Perfectly packed it is $966 million, about 15,000 years of pay.
-- tiny_debts | hook: Which tiny debt would you kill first? | twist: The smallest debt, a $14 pizza, is the one that breaks him.
+- cyber_week | hook: How much money gets spent every second of Cyber Week? | twist: Brenda's toaster sells out; her stopwatch reads half a second, the time the country spends a year of your pay | planted: Brenda's stopwatch -> it shows half a second
+- fake_deal | hook: Can thirty percent off cost you more? | twist: thirty percent off the inflated price is 51 pounds more than the spring price | planted: Jen's spring price photo -> she waves it at the clerk and buys a 9 pound broom
+- declined_glow_up | hook: Can seventeen cents turn into a taco empire? | twist: restaurant rent is $5,000, so Ricky buys a $1,000 trailer; the taco lady quits to work for him | planted: 'I can't give you a free one' -> Ricky gives her a free taco
+- count_a_billion | hook: Who counts a billion dollars faster, ones or hundreds? | twist: Tim needs 32 years, Tina 116 days, but the winner must carry the pile home | planted: carry-it-home rule -> Tina rents a forklift
+- vending_machine | hook: What if a $40 broken vending machine paid you $52,000? | twist: Dot hears jingling, stops fixing and cracks the coin box | planted: Brent says he never opened the coin box in 31 years -> waterfall of quarters
+- trio_swan | hook: Should Hank spend $90,000 on a giant swan? | twist: the swan costs 225 times everything Hank owns, so he rents it out | planted: Raccoon Hank says people pay for sunsets -> he charges extra for sunsets
+- yes_but_penthouse | hook: Would you rent a penthouse for $200 a month? | twist: soup, rope and photo fees balloon rent to $2,700 | planted: Sal says the lobby is free -> Sal charges Marcus for the lobby
+- duck_doc | hook: Would you put your retirement into 4,000 rubber ducks? | twist: Candace of the Splash Hotel needs 4,000 ducks at $8 each, an $8,000 profit | planted: Splash Hotel pool party flyer used as a coaster -> the buyer is Splash Hotel
+- heist_ranking | hook: Which bill is lightest for a $1 million getaway? | twist: Roxy's scooter holds 50 pounds; a million in hundreds weighs 22 pounds, Dave's ones need a forklift | planted: scooter's 50-pound limit -> fifties and hundreds fit, ones don't
+- broke_billionaire | hook: Would you marry a billionaire who owns everything you can see? | twist: both billionaires are broke and the real owner sends a $100,000 bill | planted: mop hidden in the bouquet -> Vivienne mops the castle to pay it off
+- quarter_pool | hook: What if you filled a swimming pool with quarters? | twist: perfectly packed it is $966 million, but gaps cut it near $600 million and the coins weigh 22,000 tons | planted: Rocco's bike helmet -> it saves him on the headfirst dive
+- tiny_debts | hook: Which tiny debt would you kill first? | twist: Walter plans to kill the biggest debt, but the $14 pizza debt to Moe breaks him | planted: Moe frowning beside Walter -> Walter pays the pizza first and Moe smiles
