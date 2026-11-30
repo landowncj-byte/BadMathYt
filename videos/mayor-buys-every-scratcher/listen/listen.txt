@@ -1,0 +1,14 @@
+LOUDNESS  -14.1 LUFS (target -14)   true peak -1.5 dBTP (max -1)
+PACE      172 words in 56.7 s = 182 wpm (findings target 190-210)
+BALANCE   voice -18.3 dB, gaps (music+sfx) -28.5 dB -> music 10.2 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     91% of the script heard as written (7 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'four hundred thousand dollars'          heard: '400 000'
+          replace  script: 'four hundred thousand dollars'          heard: '400 000'
+          replace  script: 'one thousand'                           heard: '1 000'
+          replace  script: 'ten thousand'                           heard: '10 000'
+          delete   script: 'damn'                                   heard: ''
+          replace  script: 'four hundred thousand dollars'          heard: '400 000'
+          replace  script: 'a'                                      heard: 'the'
+HEARD     What would you do with $400 ,000 of town money? Mayor Plunk bought every scratch ticket in the county. The clerk said, sir, that's $400 ,000. Plunk said, it's an investment. Sure it is. Tickets pay back less than they cost, so a smart mayor expects to lose. Plunk expected to win. He scratched all night, first with a coin, then a spoon, then his own teeth. Ticket one, nothing. Ticket 1 ,000, nothing. Ticket 10 ,000, still nothing. And here's the kicker. The one big prize he finally scratched was a coupon for soup. $400 ,000 bought one small soup. At the press conference, he yelled, the town has no roads, but it has tickets. Nobody clapped. They threw the tickets back at him. Plunk now eats his soup on the courthouse roof, and even the soup is cold. Real scratch tickets pay back less than you spend, on average. What would you do with the town budget? Tell me in the comments. Brokenomics.
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\mayor-buys-every-scratcher\listen\spectrogram.png  (57.1 s)

@@ -150,3 +150,4 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 | 2026-12-01 00:00Z | prince_of_snackistan (rebuild) | YT 4b851acf-3bd2-4609-8ad2-d97511926a81 · TT 1c1db950-b05b-46f3-8ae3-38675ecafe74 · FB 58206b7b-c60a-418d-9c92-cf852be6e080 |
 | 2026-12-01 16:00Z | goldfish_coin (rebuild) | YT 5b04c40d-ddbc-457e-8d55-17a9d4d8f6d8 · TT 2b4df6a8-b352-4d8d-b91d-124e4aabc83d · FB 48830c77-afc6-456e-90b1-e1b61da39878 |
 | 2026-12-01 20:00Z | millionaire_chad (rebuild) | YT ed76a085-f02f-44cd-bbff-7712ef15e1ef · TT 07f3bfb4-d25f-48a1-956a-a774551fd8b2 · FB 50904181-7d54-410d-833b-a8f5324cef54 |
+| 2026-12-02 00:00Z | mayor_scratchers (rebuild) | YT 65a57162-2b87-47b9-bbd8-6623f230b45f · TT 3affcd87-6fc3-4f1c-a09a-888c5a19bfce · FB 75c557d4-29c8-4862-bdaa-24996551684a |
