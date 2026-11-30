@@ -1,0 +1,19 @@
+LOUDNESS  -14.1 LUFS (target -14)   true peak -1.6 dBTP (max -1)
+PACE      165 words in 53.0 s = 187 wpm (findings target 190-210)
+BALANCE   voice -17.6 dB, gaps (music+sfx) -29.0 dB -> music 11.4 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     86% of the script heard as written (12 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'five hundred dollars'                   heard: '500'
+          replace  script: 'fifty'                                  heard: '50'
+          replace  script: 'five hundred'                           heard: '500'
+          replace  script: 'fifty'                                  heard: '50'
+          replace  script: 'a hundred thousand'                     heard: '100 000'
+          replace  script: 'a thousand'                             heard: '1 000'
+          replace  script: 'two thousand'                           heard: '2 000'
+          replace  script: 'three thousand five hundred'            heard: '3 500'
+          replace  script: 'mop heads'                              heard: 'mopheads'
+          replace  script: 'a hundred'                              heard: '100'
+          replace  script: 'five hundred bucks'                     heard: '500'
+          replace  script: 'fifty thousand dollars'                 heard: '50 000'
+HEARD     Would you pay $500 to get $50 million back? Larry the janitor did. A prince emailed him. Send $500 for the paper fee, and I'll wire $50 million. That's 100 ,000 times your money! So Larry flew across the world. Now, the prince was a guy in a fake crown eating chips. He opened his golden briefcase. Gold chocolate coins. Chocolate! Then came more fees. $1 ,000 for the royal stamp, $2 ,000 for the golden pen. Damn, that's $3 ,500 gone. And here's the kicker. Larry opened his own briefcase. Mopheads. He sold the prince 100 mops at $500 each. That's $50 ,000, and Larry took it all! Then he ran across the desert to a taxi, rich with one hell of a story. Real fee scams cost people millions every year. A stranger who wants money first is lying. Would you have paid the paper fee? Tell me in the comments. Brokenomics!
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\prince-of-snackistan\listen\spectrogram.png  (53.3 s)
