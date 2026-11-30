@@ -449,3 +449,4 @@ Audio assets used so far (MUSIC-LOG.md): fake prince `noir_bed_2`; toy plane `my
 - Free post slots start 12/1 00:00Z (16/20/00Z daily). Instagram disconnected.
 - Next free slot: 2026-12-01 16:00Z
 - Next free slot: 2026-12-01 20:00Z
+- All 24 rebuilds staged and in render_list.txt (2026-11-30 14:20Z). Renders ~40 min each; ship_next + schedule each into next free slot.
