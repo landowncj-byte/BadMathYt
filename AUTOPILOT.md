@@ -22,9 +22,9 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 | Sat 12/5 | 12-06 00:00 | penny_per_second_live | voiced |
 | Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | voiced |
 
-**Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6:** quarters_vs_hundreds_live (#7), eiffel_vs_suitcase_live (#24), bed_vs_sock_live (#28), moon_vs_steps_live (#10), ants_vs_billionaires_live (#23).
+**Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6 — TREND ideas first (rules 179-180), from research/trends-2026-12-01/IDEAS.md in its ranked order:** tall_dollars_lose (#1 Black Friday $13.1B, ISS vs Everest stacks), cash_beats_big_number (#2 Mega Millions cash vs annuity; time it before the draw news fades), higher_price_smaller_pile (#3 tour tickets, cameos The Week-Ender + Bad Bunnie), more_coins_less_money (#4 gas price jug), carry_limit (#5 MrBreast prize parody). Before writing each: second-source every SNIPPET number (IDEAS.md marks READ/SNIPPET); drop an idea whose numbers can't be confirmed and take the next one. Add 1-3 cameos from the IDEAS.md roster.
 
-**Wave 3: a third daily video, 3 PM ET (20:00Z), Thu 12/3 → Sun 12/6:** sticker_trap_live (#18), heartbeat_vs_million_live (#30), liberty_vs_grocery_bag_live (#5), dump_truck_vs_lunchbox_live (#6).
+**Wave 3: a third daily video, 3 PM ET (20:00Z), Thu 12/3 → Sun 12/6:** the next trend ideas from IDEAS.md (#6-#12), then the evergreen list below if trends run out: quarters_vs_hundreds_live (#7), eiffel_vs_suitcase_live (#24), bed_vs_sock_live (#28), moon_vs_steps_live (#10).
 
 **Wave 4: long-forms (YouTube only)** after Wave 3 is scheduled: compilations or extended cuts of the week's best What Ifs (plan them when Wave 3 is done).
 
