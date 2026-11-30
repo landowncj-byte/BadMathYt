@@ -53,3 +53,9 @@ First Bad Math posts go out tonight (YouTube FTX 20:00 ET, lottery 22:00 ET; Tik
 - Best: fake prince IG 1,454 impr / 32 s / 24% skip / 29 likes; two buttons IG 1,253 / 18 s; weight-vs-height YT 996 / 38 s; penny doubled TT 25 s avg, 16% full watch.
 - Owner halted production the same day (RULES 117).
 - Comment sweep 14:30 UTC: 4 unread TikTok conversations, all our own first comments. No replies, flags or topic requests. (The sweeps of 11/26–11/29 did not run: weekly usage limit.)
+
+### Comment sweep 2026-11-30 16:46 UTC (cloud session; owner chose "cloud replies")
+- TikTok, football field vs basketball court: 4 viewer comments, 4 replies sent (@pumpkinscalling "court", @silasdlhobbs "court", @deanasauras "But 517 bigger than 4 ( satire )", @904_hay_11 "i'm taking both…").
+- Instagram, same video: @h4yd3nbl1ss "Thanks I'll remember this when I have to make that choice". Reply FAILED: `inbox.accountNotFound` (comment arrived on Instagram account id e82d5470…, not the badmath.tv id 1beb5c7d…). Not answered.
+- No flags, removals or topic requests. All conversations marked read.
+- Old pre-halt queue: nothing left to pause. The 21 scheduled posts are all the other session's new videos; untouched.
