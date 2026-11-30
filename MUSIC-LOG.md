@@ -87,3 +87,13 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | fake_deal (v3, Titan) | quirky_bed_2 (CC0) |
 | pie_club (v3, Titan) | funk_bed_2 (CC0, swapped to a catchier beat, rule 162) |
 | two_dollar_parcel (v3, Titan) | heist_bed_1 (CC0, swapped to a catchier beat, rule 162) |
+| vending_machine (v3, Titan) | caper_loop_1 (CC0) |
+| trio_swan (v3, Titan) | quirky_bed_1 (CC0) |
+| duck_doc (v3, Titan) | lofi_bed_1 (CC0) |
+| declined_glow_up (v3, Titan) | hiphop_bed_1 (CC0) |
+| yes_but_penthouse (v3, Titan) | funk_bed_1 (CC0) |
+| broke_billionaire (v3, Titan) | synth_bed_1 (CC0) |
+| tiny_debts (v3, Titan) | gameshow_bed_2 (CC0) |
+| count_a_billion (v3, Titan) | upbeat_bed_1 (CC0) |
+| quarter_pool (v3, Titan) | electronic_bed_3 (CC0) |
+| heist_ranking (v3, Titan) | heist_bed_3 (CC0) |
