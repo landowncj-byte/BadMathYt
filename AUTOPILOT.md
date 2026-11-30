@@ -33,7 +33,7 @@ Spares if one fails checks: #27 nickels vs dimes jar, #12 $50K vs $1 per hair, #
 
 Frequency (owner 2026-11-30: "If you have to change posting frequency, just get it done. Just figure it out."): the session decides. Default 3 a day; if renders or builds can't keep up, drop to 2 a day (11 AM + 7 PM ET) or 1, keep the order, and note it in §5. Never fill a slot with an unchecked or old-style video.
 
-Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on this PC, one at a time; builds take 30-60 min of agent time. 3 a day fits if the render queue never sits idle. Keep at most 3 agents (agent-budget memory); one writes scripts ahead, two build.
+Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on this PC, one at a time; builds take 30-60 min of agent time. 3 a day fits if the render queue never sits idle. Keep at most 3 agents (agent-budget memory); one writes scripts ahead, two build. All subagents run on Sonnet (building, scripts, review) or Haiku (mechanical jobs); never the main model (owner 2026-11-30: lower credit usage, same quality). The main session judges quality itself.
 
 ## 3. Today (Mon 11/30), in order
 1. Engine pilot-minimum build finishes (agent; proof clip research/sensbloxx-2026-11-30/live_test.mp4). Look at its contact sheet. If the live style works, continue; if not, fix the worst problem first (one more agent pass).
