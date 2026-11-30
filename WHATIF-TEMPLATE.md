@@ -85,3 +85,10 @@ Write the loop map on the shot list before building: `STAKES: … / CLOCK: start
 
 ## 7. Ship check
 A contact sheet next to FvC (`videos/2026-11-30-field-vs-court/video.mp4`) with fps=0.7, tile 7x5. Same density of money on screen, same mix of aerials and hero close-ups, same two characters, boards readable, an ending under 2 s after the question.
+
+## 8. Satisfying visuals and eye control (RULES 170)
+- **Stacks build one by one.** Build a stack as N bill/coin props (or one prop with an animated grow), each dropping in with a staggered `path` ([t, x, y, z, ...] keyframes like FvC's cash drop) and a tiny bounce. Fast at first, then accelerate on the music beat, then a final *thunk* when it reaches the top, with a sound tick per item early on (thinned out as it speeds up). Hold the shot until it finishes (3-5 s is fine).
+- **Carpets roll out.** The money carpet spreads across the place tile by tile in a wave (stagger each tile's drop by its distance from the start corner) while the camera cranes up to show the whole place.
+- **Scale reveals** are a slow eased pull-out / crane-up (use a long glide and a `high` / aerial end framing) to the WHOLE place or landmark, with the money glowing (emission on the bill material, a soft green for $1s, gold/green for $100s) so it reads at phone size.
+- **Highlight what matters:** emission/glow and a key light on the focus object (the stack, the scale readout, the board number); the rest darker. DOF stays on (auto by shot size) and the focus is on the subject; the background is blurred. One focal point per shot.
+- Write `SATISFY:` on each beat in SHOTLIST.md (what the satisfying motion is), and check it on the contact sheet.
