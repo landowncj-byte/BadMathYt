@@ -39,3 +39,8 @@ Safe: "A big study looked at real gym members." · "each person lost about six h
 
 ## Score
 Hook 2 · Acted 1 (gym, punch card, calendar — fewer giant props) · True 2 · Fresh 2 · Twist 2 · Peg 2 (New Year's resolutions) = **11/12**
+
+
+## Fact check 2026-11-29
+All numbers OK against the AER abstract (7,752 members, three US health clubs): monthly-fee members paying over $70 attend 4.3 times a month; pay more than $17 per expected visit vs $10 per visit on a 10-visit pass; forgo about $600; monthly-contract members are 17% more likely to stay enrolled beyond one year (versus annual-contract members). "Went less than they thought" matches the paper's overconfidence finding. No script change.
+Source: https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694 (abstract only; full paper not opened).

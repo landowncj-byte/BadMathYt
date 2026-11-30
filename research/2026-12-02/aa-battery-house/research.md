@@ -40,3 +40,13 @@ Safe: "even at its best" (we use the generous number, so the real pile is bigger
 
 ## Score
 Hook 2 · Acted 2 · True 1 (energy per AA is an assumption; price volatile) · Fresh 2 · Twist 2 · Peg 1 (holiday toys eat batteries — "send to the parent buying batteries") = **10/12**
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| Power bill about $2,000 | OK. EIA 2022: 10,791 kWh per customer; Sept 2026 price 18.17 c/kWh gives $1,961. EIA 2024 is about 865 kWh/month (10,380/yr): still "about two thousand". | https://www.eia.gov/tools/faqs/faq.php?id=97&t=3 ; https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a |
+| "Even at its best, one AA holds a tiny bit" | CHANGED to "Even a fresh one holds just a tiny bit". Energizer E91: 1.5 V, 23.0 g, about 2,900 mAh at 25 mA (roughly 3.6-4.3 Wh at best). The 3 Wh used is below best case and above heavy-drain reality, so it is a middle assumption. At 4 Wh it would be about 2.7M AAs and $675K; at house-size drain it is far more. "About three and a half million" and "almost nine hundred thousand" kept as a middle estimate. | https://data.energizer.com (E91 datasheet; weight read directly, capacity charts not machine-readable) |
+| About a quarter each | Not verified live; earlier research cites 21.6-31 c for big 48-packs in 2026 (deal sites, not re-opened). "About" kept. | n/a |
+| 400 an hour, about 10,000 a day, 3.5M a year, $899K, 459x cheaper | OK as arithmetic from 3 Wh | arithmetic |
+| 180,000 lb; heavier than two big rigs | OK (3.597M x 23 g = 182,391 lb; 80,000 lb legal limit each) | https://ops.fhwa.dot.gov/freight/sw/overview/index.htm |

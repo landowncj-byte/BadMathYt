@@ -35,3 +35,15 @@ Safe: "almost every person who lives there" (PFD needs a full year of residency;
 
 ## Score
 Hook 2 · Acted 2 · True 2 · Fresh 2 · Twist 2 · Peg 1 (PFD in October; share to Alaskans) = **11/12**
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| $7 million (actual $7.2M); under two cents an acre | OK | https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska |
+| About $166M in today's money | OK (Minneapolis Fed CPI: 1867 = 42 (estimate), 2025 = 967.5; 7.2M x 967.5 / 42 = $165.9M) | https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800- |
+| 2026 PFD | 2026 is $1,000 dividend plus $200 energy relief = $1,200 (PFD site and Alaska news). Not yet in the PFD payment table. Script uses 2025 ("one recent year": $1,000; 618,863 paid; $619.6M), still true, so no swap. | https://pfd.alaska.gov/division-info/summary-of-dividend-applications-payments ; https://pfd.alaska.gov/ |
+| About $620M; almost four times in today's money | OK (3.74x) | PFD table + arithmetic |
+| "almost every person who lives there" | CHANGED to "most people who live there" (618,863 paid; not everyone qualifies) | PFD table |
+| Acre a bit smaller than a football field | OK (43,560 sq ft vs 48,000-57,600) | standard definitions (not re-opened) |
+| Oil money funds it | OK in general terms (Permanent Fund built from oil revenue) | pfd.alaska.gov |

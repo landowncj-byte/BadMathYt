@@ -30,3 +30,14 @@ Safe: "One big coffee chain" (narration; research names Starbucks, no logo on sc
 
 ## Score
 Hook 2 · Acted 2 · True 2 · Fresh 2 · Twist 2 · Peg 2 (December gift-card season) = **12/12**
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| Almost half have an unused card; about $27B | 43% and $27B confirmed (Bankrate/YouGov, Aug 2024, n = 2,373). 43% is not "almost half", so CHANGED to "about four in ten". No 2025 or 2026 edition found. | https://www.bankrate.com/credit-cards/news/gift-cards-survey/ (from search results; page not opened) |
+| "almost two billion dollars on its cards" | CHANGED. Starbucks FY2025 10-K: $1,751.7M, but that combines stored value cards AND Stars loyalty. Script now "over one and a half billion dollars in cards and rewards". | https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf |
+| About $220M never spent in one year | OK (breakage $200.4M company-operated + $22.0M licensed = $222.4M, FY2025; text read locally) | same 10-K, Stored Value Cards note |
+| Counted as sales; no fees or expiry | OK (breakage recognised as store revenue; US cards have no expiry or service fees) | same |
+| About $600K a day | OK (222.4M / 365 = $609K) | arithmetic |
+| Newer FY2026 10-K | Not found (FY ended 27 Sept 2026; only the earnings release is out). "In one year" stays true. Recheck before voicing if possible. | https://investor.starbucks.com |

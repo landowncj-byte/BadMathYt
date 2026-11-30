@@ -58,3 +58,17 @@ Hook 2 · Acted 2 · True 2 · Fresh 2 · Twist 2 (lifetime stay → lifetime se
 
 ## Sources
 Wikipedia https://en.wikipedia.org/wiki/Jim_Bakker ; USPIS https://www.uspis.gov/history-spotlight/heritage-usa-fraud ; EBSCO https://www.ebsco.com/research-starters/law/bakker-sentenced-fraud-and-conspiracy ; encyclopedia.com https://www.encyclopedia.com/law/law-magazines/jim-bakker-trial-1989 (snippet) ; NYT 1989-10-25 https://www.nytimes.com/1989/10/25/us/bakker-sentenced-to-45-years-for-fraud-in-his-tv-ministry.html (cited by Wiki, not opened) ; Photo https://commons.wikimedia.org/wiki/File:Rev._Jim_Bakker_of_Charlotte_(1975).jpg
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| $1,000; three free nights a year for life | OK (USPIS: four days and three nights) | https://www.uspis.gov/history-spotlight/heritage-usa-fraud |
+| Cap of 25,000 | OK | USPIS ; https://www.ebsco.com/research-starters/law/bakker-sentenced-fraud-and-conspiracy |
+| About 65,000 sold for one hotel | OK as "about". EBSCO: Grand Hotel oversold by 40,000 on top of the 25,000 cap (internal records, 31 May 1987) = 65,000; encyclopedia.com says 43,000 oversold (68,000). USPIS's 159,903 is across ALL offers, so 65,000 is the Grand only. | EBSCO ; https://www.encyclopedia.com/law/law-magazines/jim-bakker-trial-1989 |
+| About 500 rooms, half for fans; about 30,000 fit | OK (504 rooms, up to half = 252; 252 x 365 / 3 = 30,660) | EBSCO + arithmetic |
+| "Fans called his show to buy in" | CHANGED to "watched his show and bought in". No source describes call-in sales. | n/a |
+| More than $150 million | OK ($158M alleged by prosecutors for 1984-87; USPIS says over $400M across all offers) | encyclopedia.com ; USPIS |
+| Guilty on all 24 counts; 45 years | OK (5 Oct and 24 Oct 1989) | USPIS ; https://en.wikipedia.org/wiki/Jim_Bakker |
+| New judge cut it to eight years | OK (4th Cir. voided sentence 1991; resentenced to 8 years in 1992) | Wikipedia ; encyclopedia.com |
+| Photo is public domain | CONFIRMED for the US only. Commons tag is PD-US-no-notice (published in the US 9 Sept 1975, Stanly News and Press, no copyright notice). Page warns it may still be copyrighted in Canada, China, Germany, Mexico, Switzerland and others. The reason is "no notice", not age. | https://commons.wikimedia.org/wiki/File:Rev._Jim_Bakker_of_Charlotte_(1975).jpg |

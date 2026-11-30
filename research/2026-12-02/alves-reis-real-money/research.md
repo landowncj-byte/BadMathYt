@@ -54,3 +54,15 @@ Hook 2 · Acted 2 · True 1 (one main secondary source; conversion from memory) 
 
 ## Sources
 Wikipedia https://en.wikipedia.org/wiki/Alves_dos_Reis ; Bull 1997 (BHS) https://www.bhsportugal.org/library/articles/alves-reis-and-the-portuguese-bank-note-scandal-of-1925 ; Armstrong-Fleming 2007 https://www.bhsportugal.org/library/articles/the-portuguese-banknote-case ; PMG https://www.pmgnotes.com/news/article/7138/The-Portuguese-Bank-Note-Crisis-of-1925/ ; amusingplanet https://www.amusingplanet.com/2023/08/the-portuguese-bank-note-scandal-of-1925.html ; LSE wp https://www.lse.ac.uk/asset-library/information/wp8204.pdf (not opened) ; Photo https://commons.wikimedia.org/wiki/File:Alves_dos_Reis.png
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| Fake "top school in England" paper | OK (forged Oxford "Polytechnic School of Engineering" diploma) | https://en.wikipedia.org/wiki/Alves_dos_Reis ; https://www.damninteresting.com/devouring-the-heart-of-portugal/ |
+| Fake letters to the bank's own London printer; real plates, paper, ink | OK (Waterlow & Sons, official plates) | https://www.bhsportugal.org/library/articles/the-portuguese-banknote-case |
+| "almost five million dollars ... printed" | CHANGED. Print totals conflict: 200,000 notes = 100M escudos (Wikipedia, amusingplanet) vs about 580,000 notes = 290M escudos (Damn Interesting). Only the 1,007,963 pounds that reached circulation by end 1925 is sourced (Wikipedia). At 1925 sterling of about $4.76-4.86 that is $4.8-4.9M. No source gives a dollar figure itself, so "almost five million" is an estimate. Script now says he "slipped almost five million dollars ... into his country". | https://en.wikipedia.org/wiki/Alves_dos_Reis ; https://www.nber.org/chapters/c5944.pdf (rate context) |
+| Opened his own bank | OK (Banco de Angola e Metropole, June 1925) | Wikipedia |
+| Two bills with the same number exposed it | OK (duplicate serials found at Porto, Dec 1925) | Wikipedia |
+| Twenty years | OK (May 1930) | https://www.pmgnotes.com/news/article/7138/The-Portuguese-Bank-Note-Crisis-of-1925/ |
+| Photo is public domain | NOT FULLY CONFIRMED. Commons: author unknown, c. 1925, PD in country of origin plus CC PD Mark; page says a US PD tag is still needed and warns Mexico (100 yr) and Jamaica (95 yr) terms may apply. Probably US-PD if published before 1931 (not verified). Low risk but unconfirmed; the Bank of Portugal note image is the safer alternative. | https://commons.wikimedia.org/wiki/File:Alves_dos_Reis.png |

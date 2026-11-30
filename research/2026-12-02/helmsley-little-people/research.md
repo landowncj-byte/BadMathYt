@@ -49,3 +49,17 @@ Hook 2 · Acted 2 · True 1 (amount conflicts; small photo) · Fresh 2 · Twist 
 
 ## Sources
 Wikipedia https://en.wikipedia.org/wiki/Leona_Helmsley ; history.com https://www.history.com/this-day-in-history/december-12/the-queen-of-mean-is-sentenced-to-the-slammer ; encyclopedia.com https://www.encyclopedia.com/law/law-magazines/us-v-helmsley-1989 ; CS Monitor 1989-09-01 https://www.csmonitor.com/1989/0901/aleon.html (snippet) ; EBSCO https://www.ebsco.com/research-starters/law/hotel-tycoon-leona-helmsley-enters-prison-tax-evasion (snippet) ; NY Sun obituary https://www.nysun.com/article/obituaries-leona-helmsley-manhattan-real-estates-wicked (snippet) ; Photo https://commons.wikimedia.org/wiki/File:Leona_Helmsley.jpg
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| "over a billion dollars" | CHANGED to "Leona Helmsley and her husband had over a billion dollars" (the figure is the couple's net worth) | https://en.wikipedia.org/wiki/Leona_Helmsley |
+| Mansion with pool and marble dance floor | OK ("marble dance floor", "custom-built swimming pool") | https://www.encyclopedia.com/law/law-magazines/us-v-helmsley-1989 |
+| Millions of house bills sent to hotels | OK as "millions" (amounts differ by source) | encyclopedia.com |
+| Maid's quote | OK (housekeeper Elizabeth Baum's testimony; Helmsley denied it) | Wikipedia |
+| Contractors gave bills to a newspaper | OK (New York Post) | Wikipedia |
+| Four years and over $7M fine | OK (12 Dec 1989: 4 years, 750 hours service, $7.1M) | https://www.history.com/this-day-in-history/december-12/the-queen-of-mean-is-sentenced-to-the-slammer |
+| Out in under two years | OK (18-21 months served, from April 1992) | encyclopedia.com ; Wikipedia |
+| $12M to dog Trouble, cut to $2M | OK (Judge Renee Roth, 2008) | Wikipedia |
+Mug-shot photo (US federal work) not re-checked on Commons.

@@ -50,3 +50,17 @@ Hook 2 · Acted 2 · True 2 · Fresh 2 (famous name, but the "not the pill" angl
 
 ## Sources
 Wikipedia https://en.wikipedia.org/wiki/Martin_Shkreli ; NPR 2018 https://www.npr.org/sections/thetwo-way/2018/03/09/592368883/martin-shkreli-sentenced-to-seven-years-for-securities-fraud ; DOJ EDNY https://www.justice.gov/usao-edny/pr/former-hedge-fund-manager-convicted-multi-million-dollar-fraud-scheme and https://www.justice.gov/usao-edny/pr/martin-shkreli-sentenced-seven-years-imprisonment-multi-million-dollar-fraud-scheme (titles/snippets) ; NPR trial https://www.npr.org/sections/thetwo-way/2017/07/31/540605220/jury-begins-deliberations-in-shkreli-trial ; Fortune https://fortune.com/2017/08/05/why-martin-shkreli-is-guilty-when-investors-didnt-lose/ ; Photo https://commons.wikimedia.org/wiki/File:Mr._Shkreli_(cropped).jpg
+
+
+## Fact check 2026-11-29
+| Claim | Verdict | Source |
+|---|---|---|
+| $13.50 to $750, Sept 2015, "overnight" | OK | https://fortune.com/2015/09/21/turing-pharmaceuticals-drug-prices-daraprim/ |
+| Paid $2M for the album | OK as reported (Bloomberg Businessweek, Dec 2015; Fortune and NPR say "reported $2 million"; not officially confirmed) | https://fortune.com/2015/12/09/martin-shkreli-2-million-wu-tang-album/ |
+| Order of events | CHANGED. The album purchase (2015) came before the Feb 2016 hearing, so "Then he paid" became "Earlier, he paid". | beats 2 and 4 above |
+| Seven years | OK (9 Mar 2018, Judge Matsumoto; convicted Aug 2017 on 3 of 8 counts) | https://www.npr.org/sections/thetwo-way/2018/03/09/592368883/martin-shkreli-sentenced-to-seven-years-for-securities-fraud |
+| Lied to fund investors | OK (false performance updates, MSMB) | DOJ EDNY release (search summary) |
+| Government sold album for $4M | CHANGED to "a reported four million dollars". PleasrDAO and NYT say $4M; an April 2021 court filing and a later DOJ disclosure (via Bloomberg/Black Enterprise) point to about $2.2M. Unresolved. | https://www.thewrap.com/wu-tang-album-martin-shkreli-4-million-dollars-crypto-group-pleasrdao/ ; https://www.blackenterprise.com/doj-wu-tang-clan-2-million/ |
+| Lifetime ban; "pay back sixty four million" | CHANGED to "pay back up to". Judge Cote, Jan 2022 (injunction 4 Feb 2022): lifetime ban, up to $64.6M, with up to $40M subject to setoff. Upheld by 2d Cir., Jan 2024. | https://www.ftc.gov/news-events/news/press-releases/2022/01/statement-chair-lina-m-khan-ruling-judge-denise-l-cote-federal-trade-commission-et-al-v-vyera |
+| Peg: Oct 2026 filing | CONFIRMED real: FTC and states asked the court on 13 Oct 2026 to hold him in contempt for allegedly breaking the ban (allegation, not a finding). | https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-ask-federal-court-hold-martin-shkreli-contempt-allegedly-violating-lifetime |
+| "+35.77%" fund claim | Not found in DOJ/NPR text; not voiced. | n/a |
