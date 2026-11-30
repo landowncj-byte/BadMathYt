@@ -80,3 +80,10 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | penny_heist (v3, Titan) | heist_bed_2 (CC0) |
 | doorbuster (v3, Titan) | caper_loop_2 (CC0) |
 | pie_club (v3, Titan) | acoustic_bed_1 (CC0) |
+| cupid_capital (v3, Titan) | lofi_bed_2 (CC0) |
+| save_the_goose (v3, Titan) | funk_bed_3 (CC0) |
+| selling_statue (v3, Titan) | jazz_bed_2 (CC0) |
+| cyber_week (v3, Titan) | electronic_bed_1 (CC0) |
+| fake_deal (v3, Titan) | quirky_bed_2 (CC0) |
+| pie_club (v3, Titan) | funk_bed_2 (CC0, swapped to a catchier beat, rule 162) |
+| two_dollar_parcel (v3, Titan) | heist_bed_1 (CC0, swapped to a catchier beat, rule 162) |
