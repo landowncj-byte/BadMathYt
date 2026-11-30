@@ -72,3 +72,5 @@ Rule: pick a bed not used by the previous 3 posted topics; log it in the table a
 | alves_reis (v3) | mystery_bed_1 (CC0): sneaky mystery for the real-money forgery Decoded |
 | gym_not_going (v3) | upbeat_bed_2 (CC0): workout-energy beat for the gym What If |
 | shkreli_pill (v3) | hiphop_bed_1 (CC0): hip-hop (the one-copy rap album) for the Shkreli Decoded |
+| costco_hot_dog (v3) | quirky_bed_1 (CC0): matched mood |
+| penny_costs_more (v3) | funk_bed_2 (CC0): matched mood |
