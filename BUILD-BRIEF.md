@@ -53,3 +53,6 @@ If the clip folder already has make_plan.py and SHOTLIST.md from an earlier vers
 - Keep and reuse the clip's existing props, sets, characters and sfx sounds. Rewrite SHOTLIST.md and make_plan.py for the new words with a clear visual storyline: each spine step (hook question, setup, escalating numbers, twist, payoff, viewer choice) gets an unmistakable picture, and every number is an in-world sign.
 - Rewrite gfx/sfx_cues.py CUES for the new words; copy the new timings.json into gfx/.
 - Delete segs/*/frames before the look test.
+
+## WHAT IF mode (RULES 167-168, 2026-11-30) — the default for all new episodes
+Read WHATIF-TEMPLATE.md first. Start by copying clips/field_vs_court/make_plan.py into the new clip and keep its 15-beat skeleton, shot recipes (S(...), HERO), blocking, cast (kid "jax" + host "mayor") and pace; swap only the two places, the money props, the numbers (as in-world boards/scoreboards/scale readouts, never overlays) and the words. Build the shot clock and jumbotron/scoreboard boards in-world. Ending: question line ≤ 2 s, then BROKENOMICS!, then a last shot matching shot 0 (loop). Copy gfx/sfx_cues.py from field_vs_court and re-cue its ~20 hits to the new words. Finish with a contact sheet next to FvC's.
