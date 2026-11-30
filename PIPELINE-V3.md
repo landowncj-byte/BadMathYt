@@ -1,3 +1,5 @@
+> **Partly outdated as of 2026-11-30: RULES.md (167-175) and WHATIF-TEMPLATE.md are the current system.**
+
 # Bad Math pipeline v3: acted 3D episodes (from 2026-11-29)
 
 The owner approved this recipe on the Fake Prince pilot ("now that you have created it and it looks good… you got the system pretty down"). It replaces the engine-v2 canvas Shorts for new posts. Rules it rests on: RULES 117–130 and `research/diagnosis-2026-11/FINDINGS.md`. Everything is made and shipped **on the owner's PC**; the Town Story Engine lives at `inbox/town-story-engine` (git-ignored, never pushed).

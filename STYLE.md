@@ -1,3 +1,5 @@
+> **Partly outdated as of 2026-11-30: RULES.md (167-175) and WHATIF-TEMPLATE.md are the current system.**
+
 # STYLE.md — Bad Math (paste-anywhere brief)
 
 Any chat or agent writing for this channel follows this file. Channel facts live in `CHANNEL.md`.

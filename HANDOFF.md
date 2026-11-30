@@ -1,3 +1,5 @@
+> **Partly outdated as of 2026-11-30: RULES.md (167-175) and WHATIF-TEMPLATE.md are the current system.**
+
 # HANDOFF — Bad Math (read this first in any new session)
 
 > **READ FIRST, EVERY SESSION AND EVERY NIGHTLY BUILD (user rule 2026-11-25: "remember every correction and rule"):**

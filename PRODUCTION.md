@@ -1,3 +1,5 @@
+> **Partly outdated as of 2026-11-30: RULES.md (167-175) and WHATIF-TEMPLATE.md are the current system.**
+
 # Daily production runbook — Bad Math
 
 > **Gate (mandatory):** read `RULES.md` first. Write every script with `brand/skills/` per STYLE §22, run `brand/tools/script_gate.py` before voice (FAIL = rewrite), and check the VIDEO GATE in RULES.md before queuing. Do not send scripts to the owner.
