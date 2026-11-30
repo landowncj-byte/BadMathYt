@@ -1,1 +1,0 @@
-Pending Titan take: earth_vs_empire_live flow 0yRGpNKGS5AEXnhLzn1d gen iSVrS1RHjgq1C9goJVwL (fetch with creative_get_generations, then R=live-2026-12 WPS=3.4 bash C:/Users/cjlan/repos/voice_setup.sh earth_vs_empire_live <url>; add music).

@@ -15,12 +15,12 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 **Wave 1: one video every day, 7 PM ET (00:00Z next day)**
 | Day | UTC | Video (clip) | Status |
 |---|---|---|---|
-| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | voiced; building |
+| Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | built + preview checked; FINAL RENDERING (worker + shipper running) |
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | voiced; building |
 | Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
 | Sat 12/5 | 12-06 00:00 | penny_per_second_live | voiced |
-| Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | script needed (COMPETITORS #1) |
+| Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | voiced |
 
 **Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6:** quarters_vs_hundreds_live (#7), eiffel_vs_suitcase_live (#24), bed_vs_sock_live (#28), moon_vs_steps_live (#10), ants_vs_billionaires_live (#23).
 
@@ -63,6 +63,8 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-11-30 ~23:00Z: 16 new faces done (deadpan, look_left/right/up/down, listen, content, skeptic, hollow, noface, googly, laugh, gag, awe, squeeze, smirk_side; brand/mascot/faces_all.png). Scripts 2-5 voiced + music: field_vs_court_live 122.9 s, billion_pennies_live 116.2 s, pool_vs_minivan_live 114.4 s, penny_per_second_live 111.8 s. Pilot voiced 89.4 s. All waiting on the engine live build.
 - 2026-11-30 ~23:30Z: ENGINE LIVE STYLE DONE (pilot minimum): STORY_PIPELINE.md 'Live style'; live_test passes; ~0.7 s/frame at final quality; old clips unchanged. Pilot build agent (Sonnet) running on everest_vs_giraffe_live.
 - Next action: when the pilot build reports: final render, QA, schedule. Meanwhile start builds of field_vs_court_live / billion_pennies_live (Sonnet, copy the pilot's patterns).
+- 2026-12-01 ~00:30Z: everest_vs_giraffe_live built (Sonnet), preview checked by main session (good), final render started; title NEVER PICK THE MOUNTAIN. All 6 Wave-1 scripts voiced. field_vs_court_live building.
+- Next action: when ship_next finishes: QA contact sheet, schedule Tue 12/1 7 PM ET (2026-12-02T00:00Z). Then start builds billion_pennies_live, pool_vs_minivan_live (one at a time, Sonnet).
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
