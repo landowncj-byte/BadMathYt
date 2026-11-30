@@ -1,0 +1,15 @@
+LOUDNESS  -14.0 LUFS (target -14)   true peak -2.5 dBTP (max -1)
+PACE      166 words in 54.7 s = 182 wpm (findings target 190-210)
+BALANCE   voice -16.6 dB, gaps (music+sfx) -28.4 dB -> music 11.9 dB under the voice
+DEAD AIR  none over 1 s
+WORDS     90% of the script heard as written (8 differences; number formatting like '199' vs 'one ninety nine' also shows here)
+          replace  script: 'one dollar fifty'                       heard: '1 50'
+          replace  script: 'one fifty'                              heard: '1 50'
+          replace  script: 'one fifty nine'                         heard: '1 59'
+          replace  script: 'nine cents'                             heard: '0 09'
+          replace  script: 'nine cents'                             heard: '0 09'
+          replace  script: 'nine dollars'                           heard: '9'
+          replace  script: 'ninety thousand dollars'                heard: '90 000'
+          replace  script: 'eleven'                                 heard: '11'
+HEARD     Can a hot dog cost $1 .50 forever? Big Walt, hot dog king of funville, swore it could. His sign said, $1 .50 until I die. Then buns went up, then sausages went up, then mustard went up, and mustard is basically yellow water. Now each dog cost Walt $1 .59 to make, so he lost $0 .09 on every sale. $0 .09, no big deal, right? Boom! The line went around the park. A hundred dogs, $9 gone. A million dogs, $90 ,000 gone. And here's the kicker, 11 million dogs, almost a million dollars gone. So Walt sold his boat, then his couch, then his fancy mustache comb. The more he sold, the more he lost! The judge yelled, Walt, this is not a business! Walt yelled back, it's a promise! Real giant stores freeze hot dog prices, but they sell hundreds of millions to make it work. Is a promise worth losing money? Tell me in the comments! Brokenomics!
+PICTURE   C:\Users\cjlan\repos\BadMathYt\videos\hot-dog-forever\listen\spectrogram.png  (55.0 s)
