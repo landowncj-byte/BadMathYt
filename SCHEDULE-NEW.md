@@ -137,3 +137,4 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 
 | 2026-11-30 16:00Z | Pay in Quarters (HD, no-graphics, RULES 148-154) | YT 6b3fd4f2-87cc-4890-80ca-80c5546f662d · TT 78899501-6944-4b33-98d3-7f2874f6db75 · IG e122bf85-a6fb-4dac-9298-201a77337aff · FB d9d9aacb-57b6-4495-908b-57fd834a164e | approved |
 | 2026-11-30 20:00Z | Fort Knox (HD, no-graphics) | YT 2b5cff40-97b3-422f-8344-91d38fe4ba7b · TT fbe3bb3c-a4cb-4ca7-a396-d84b2a31b974 · IG ab120238-b1ba-473c-be2b-e4b6aa5e5495 · FB 438da17a-0315-4321-8d31-09fb62b9d5f1 | approved |
+| 2026-12-01 00:00Z | Prince of Snackistan (Owen, fiction, thumbnails) | YT b2ac6829-d9de-4c5c-9f5d-ee0b6f9edcc1 · TT bc6cf00f-54e1-47b6-a484-a07d03c23e31 · FB f7212d2b-f4bf-4b3c-8cd1-cc32a43fa5bb · IG DISCONNECTED (re-add after reconnect; media video/bfe57bba-b5a4-42ec-94cb-26ba98cf5055.mp4, cover image/7cddb3f9-d6c6-4326-bdc1-22638919f4b5.jpg) | approved |
