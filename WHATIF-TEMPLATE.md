@@ -92,3 +92,9 @@ A contact sheet next to FvC (`videos/2026-11-30-field-vs-court/video.mp4`) with 
 - **Scale reveals** are a slow eased pull-out / crane-up (use a long glide and a `high` / aerial end framing) to the WHOLE place or landmark, with the money glowing (emission on the bill material, a soft green for $1s, gold/green for $100s) so it reads at phone size.
 - **Highlight what matters:** emission/glow and a key light on the focus object (the stack, the scale readout, the board number); the rest darker. DOF stays on (auto by shot size) and the focus is on the subject; the background is blurred. One focal point per shot.
 - Write `SATISFY:` on each beat in SHOTLIST.md (what the satisfying motion is), and check it on the contact sheet.
+
+## 9. Neat layout + word-synced camera (RULES 171)
+- Signs: use plan `signs` (now auto-centred and auto-sized by the engine). Custom boards in proplib: put the text at the exact panel centre (sets_school.text centres itself), size the panel from the text, same padding on all sides, and use a consistent font size per board family.
+- Placement pass per beat: list every prop/board/character position, check bounding boxes don't intersect (stamp vs clock vs board vs heads), everything rests on the ground/table (z = surface), boards aligned to a shared height/baseline and facing the camera. Leave margins.
+- Shot pass per beat: for each shot write which spoken word it lands on and what it shows; the shot must show that word's object/number/face. Reaction close-ups are front-on (|az| ≤ 25), with the face filling the upper-middle of the frame.
+- Ship gate: a 1080x1920 frame from the middle of EVERY shot (contact sheet at full res), checked for centred text, no clipping or overlap, readable faces, and the subject matching the word.
