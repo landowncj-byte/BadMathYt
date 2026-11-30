@@ -5,7 +5,7 @@ Engine: C:\Users\cjlan\repos\BadMathYt\inbox\town-story-engine. It's local only:
 Your clip folder is `bounce/clips/<clip>/`. It already has script.txt (clean words), script_voice.txt, timings.json, audio/vo_raw.mp3 (Titan) and audio/music.mp3. The planned beats and sets are in C:\Users\cjlan\repos\BadMathYt\research\2026-12-08\<story>\scenes.md.
 
 ## Mandatory standards
-Read C:\Users\cjlan\repos\BadMathYt\RULES.md rules 135–165 and follow them:
+Read C:\Users\cjlan\repos\BadMathYt\RULES.md rules 135–166 and follow them:
 - FICTION with invented names only, no real people. The money is the heart of the story. What Ifs use real numbers with sources.
 - Unhinged, funny acting: huge reactions and faces.
 - Every clause is acted out on screen.
