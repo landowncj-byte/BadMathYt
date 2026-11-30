@@ -56,7 +56,8 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 
 ## 5. State (update after every step)
 - 2026-11-30 20:15Z: plan written. Running: engine pilot-minimum build, Tally build, SensBloxx script analysis. Render worker stopped. Nothing scheduled except Fort Knox (published/11-30 20:00Z).
-- Next action: §3 step 1.
+- 2026-11-30 20:55Z: Tally built (cast key `tally`, face `greedy`; brand/mascot/TALLY.md + sheets sent to owner). Scheduled task badmath-autopilot created (hourly). Still running: engine pilot-minimum build, script analysis.
+- Next action: §3 step 1 (engine build report), then step 3 (pilot script → voice).
 
 ## 6. Collision rule for scheduled runs
 At the start: if `C:\Users\cjlan\repos\autopilot.lock` was modified less than 40 minutes ago, another session is working: write nothing, stop. Otherwise touch it, do the next step(s) from §5, touch it again every ~20 minutes while working, and update §5 before stopping.
