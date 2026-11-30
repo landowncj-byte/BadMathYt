@@ -66,6 +66,15 @@ In FvC the last 5 s were a slow verdict, then "So, field or court? Tell me in th
 - The video ends within 1 s of the question. No outro, no lingering two-shot, no CTA bubble.
 - Total target is 42-48 s, which removes the 5-7 s tail that lost people.
 
+## 5b. Stakes, urgency and the dopamine loop (RULES 169: owner's story-loop reel, STYLE.md §18)
+The countdown is a big part of why FvC held. Every What If runs the story loop on top of the beat skeleton:
+1. **STAKES in the first ~5 s.** Someone to root for: the kid, which is "you". Something at risk: you only get ONE; pick wrong and you walk away with the loser's pile, or with nothing. A clock: the in-world shot clock / scoreboard starts counting down on the urgency line ("You have 24 seconds to pick") and is visible in most shots until the question; it hits 0 with a buzzer right on the final question. Make the stakes concrete and a bit absurd: the host holds the briefcase or the keys, the loser's pile gets bulldozed or burned, and so on.
+2. **THE BIG QUESTION.** It is the choice itself, said as a question, by 7 s ("Easy, right?").
+3. **INFORMATION AS REWARDS.** Each beat pays out ONE new fact (a hit of dopamine: a number slams onto a board, a sound hit, a reaction close-up), and every answer ends on a NEW open question, a REHOOK, every 5-8 s: "But every bill is the same size…", "Now the court.", "And here's the kicker.", "So when does the field win?". Never two facts in a row without a reaction shot, and never a fact without a new question after it.
+4. **THE TWIST.** The obvious answer flips (the trap choice), and then a second, physical twist (weight, space, time) makes the winner even better.
+5. **THE PAYOFF, then the loop.** The verdict and the question land as the clock hits 0, then BROKENOMICS!, then cut to the hook frame.
+Write the loop map on the shot list before building: `STAKES: … / CLOCK: starts w#, buzzer w# / QUESTION: … / FACTS+REHOOKS: beat → fact → next question … / TWIST 1: … / TWIST 2: … / PAYOFF: …`. A script with a gap of more than 8 s without a new question, or without stakes in the first 5 s, fails.
+
 ## 6. Script rules (on top of RULES 165-167)
 - Use exactly two options in one hook sentence, with both named and both money amounts or denominations stated.
 - Use "Easy, right?" (or a twin) by 9 s; the flip fact by 13-14 s; the payoff multiple by about 30 s; the physical twist by about 32-38 s; "So when does [A] win?" by about 39 s.
