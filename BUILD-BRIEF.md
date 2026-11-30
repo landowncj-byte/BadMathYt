@@ -29,7 +29,7 @@ Build only what is truly missing, in a NEW file bounce/render/proplib_<clip>.py:
 - ALWAYS start appended text with a newline, then verify from bounce/:
   `py -c "import ast;ast.parse(open('core/propinfo.py',encoding='utf-8').read());ast.parse(open('render/proplib.py',encoding='utf-8').read())"`
 
-Characters: make them with new_character.py. Never re-run another clip's costume script, and never overwrite shared lineup images.
+Characters: make them with new_character.py. Never re-run another clip's costume script. NEVER run tools/cast_picture.py: it overwrites the shared lineup images.
 
 ## Steps
 1. Write SHOTLIST.md.
