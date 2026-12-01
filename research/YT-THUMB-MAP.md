@@ -1,0 +1,27 @@
+# Published YouTube Shorts → local folder (thumb_16x9.jpg inside)
+
+- cd6RKEWZlC4 2026-11-24-ftx-unlimited
+- NYa-zwVPej4 2026-11-24-theranos-revenue
+- ig4bh6TZRbc 2026-11-24-lottery-every-ticket
+- m_UvUcbRmQ8 2026-11-24-fyre-bail
+- keQQihXEYYo 2026-11-24-coffee-invested
+- oh3RWgEbVfk 2026-11-25-parlay-math
+- c7dAiduvDBI 2026-11-25-impossible-number
+- aEUZn24D1f4 2026-11-26-fake-prince
+- gpUmmP1LAzA 2026-11-26-weight-vs-height
+- ug1-XAS0HuY 2026-11-26-lottery-rig
+- 4b-c6DdruPU 2026-11-26-three-briefcases
+- CO4fShR-mP4 2026-11-26-fake-wine
+- uToW8P2_9bw 2026-11-27-million-vs-billion
+- K0T2vB0f1Fk 2026-11-25-tucker-payday
+- OEnO26GSl58 2026-11-27-five-cons
+- d1qpjZnlSWE 2026-11-25-card-minimum
+- EDiqfamRNJY 2026-11-25-javice-fake-users
+- Z2KauyOOcjI 2026-11-25-one-percent-fee
+- HgW_kWdlp5I 2026-11-26-penny-doubled
+- 11bLZq1fU5w 2026-11-29-mona-lisa-thief
+- 7bp6RApCGuw 2026-11-29-fake-prince-v3
+- zsKJC5tknAQ 2026-11-30-toy-plane-airline
+- xgwiIyHccuM 2026-11-30-field-vs-court
+- i8PAanuBwM8 2026-12-01-pay-in-quarters
+- SuYAhnnpQpQ 2026-12-01-fort-knox-books

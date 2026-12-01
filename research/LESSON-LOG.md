@@ -2,6 +2,8 @@
 
 Where Tally's lesson came from in each video, newest last. Also log the bad guy (RULES 190): name/role, or "none". Mix it up: never three villain or three no-villain videos in a row.
 
+Also log the interactive hook (RULES 191): vote→Part 2 / cliffhanger / jar+recurring / guess; never the same twice in a row.
+
 Before writing a script, read the last 4 rows: never repeat the previous source, and family at most 1 in 4.
 
 Sources: bad experience (flashback) · good experience (flashback) · friend · rival/bully · kid in line · stranger/worker · pet/animal · teacher · himself · family
