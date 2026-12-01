@@ -1,0 +1,19 @@
+Format: SensBloxx-style trap-choice What If, 2-minute cut (SCRIPTS.md sections 4 and 6; RULES 165-188). Trend (RULES 179): a real-life "Hunger Games" video with a $250,000 grand prize, posted Nov 14 2026 (kursiv.media 2026-11-16, ibtimes.com.au, benzinga). Logged 2026-12-01. The winner is a private person and is never named or described. 387 words, about 113 s at 205 wpm. Cameo: MR. BEAST-LY (host, pun-name blocky character, no claims about him; the video does not say what he said or did).
+
+Trap: A = $1,000,000 in pennies (4x the prize number, a mountain). B = $250,000 in $100 bills. Rule of the world: you keep what you carry out in one trip in 60 seconds, 25 kg (55 lb). Flip: the penny bag carries $100; the lunchbox carries $250,000 = 2,500x. When A wins: after 2,500 trips (ties), 42 hours without sleep at a trip a minute; only trips beyond that win.
+
+Facts (checked):
+- $250,000 grand prize in the MrBeast "$250,000 Hunger Games In Real Life" video, posted Nov 14 2026, 24 former contestants (kursiv.media/?p=2144055 2026-11-16; ibtimes.com.au (real-life Hunger Games, $250,000 champion story) and benzinga.com agree on $250,000). Two secondary outlets, no primary page opened; the story only uses the $250,000 number, as B. A ($1,000,000 in pennies) is a hypothetical offer in the story, not a real prize. Winner not named in the script.
+- Penny 2.500 g (US Mint coin specification table, usmint.gov/learn/coin-specifications, via search summary). $100 bill 1 g (bep.gov/currency/faqs), 0.0043 in about 0.11 mm thick (archived BEP FAQ), 156 x 66 mm.
+- $1,000,000 in pennies = 100,000,000 pennies x 2.5 g = 250,000 kg = 250 t. At a 20 t truck payload (story assumption) = 12.5 loads, voiced "thirteen trucks".
+- Carry limit 25 kg (55 lb) is a story assumption (IDEAS). 25,000 g / 2.5 g = 10,000 pennies = $100 per trip ("Ten thousand pennies. A hundred dollars").
+- $250,000 / $100 = 2,500 bills = 2.5 kg, stack 2,500 x 0.11 mm = 275 mm = 27.5 cm; volume 2,500 x 1,132.6 mm3 = 2.83 L (fits a lunchbox). 250,000 / 100 = 2,500x ("twenty-five hundred times").
+- Trips: 10 trips = $1,000; 100 = $10,000; 2,500 trips = $250,000 (tie); 10,000 trips = $1,000,000. At a trip a minute, 2,500 trips = 2,500 min = 41.7 h ("forty-two hours"); 10,000 trips = 6.9 days. IDEAS' "bag lifts" are unchanged; IDEAS math was right.
+
+Builds (RULES 183):
+- Sets: a hall filled with a penny mountain (100,000,000 pennies), a stage with two doors (MILLION IN PENNIES / LUNCHBOX), gate sign PRIZE DAY, a row of 13 trucks, a garage with furniture (uncle, ending), a table with the lunchbox.
+- Props: lunchbox open with a 27.5 cm stack of $100s; a 25 kg bag of pennies; scales (penny 2.5 g, bill 1 g, 25 kg bag, 2.5 kg lunchbox); wheelbarrow with a snapping wheel; sofa on the uncle's back; clipboard with tally marks; giant wagon, bucket, backpack; sunglasses and beach ball; pencil; lamps and pillows; shot clock (60 s, 00:40 shown, buzzes 0 on the final question); 13 trucks; a calendar flipping fast.
+- Boards: $1,000,000 IN PENNIES; $250,000 IN $100s; 100,000,000 PENNIES = 250 TONS; 13 TRUCKS; 2,500 BILLS = 27.5 cm; 10,000 PENNIES; $100; $250,000; 2,500x stamp; 10 TRIPS = $1,000; 100 TRIPS = $10,000; 2,500 TRIPS = $250,000; 1 TRIP A MINUTE = 42 HOURS.
+- Characters: Tally, uncle, three kids (the first with the big bag, the second with the wheelbarrow, the third dragging the pile), cameo MR. BEAST-LY (blue hoodie, brown hair, giant fake check, name sign) resting a foot on the lunchbox, extras in the line.
+- Acted consequences (rule 188): first kid hauls the 25 kg bag, knees buckle; second kid's wheelbarrow wheel snaps; third kid cannot move the pile; Tally lifts the 25 kg bag with a red face and buckling knees, then swings the 2.5 kg lunchbox on one finger.
+- Comparison shots (rule 182): penny mountain beside the lunchbox; penny and bill on twin scales; the $100 bag beside the lunchbox of $100s.

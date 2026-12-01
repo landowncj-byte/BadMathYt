@@ -1,0 +1,21 @@
+Format: SensBloxx-style trap-choice What If, 2-minute cut (SCRIPTS.md sections 4 and 6; RULES 165-188). Trend (RULES 179): AAA national average regular $3.4889 on 12/1/2026 (year ago $3.0007, month ago $4.1732; November 2026 was the priciest November on record per AAA). Logged 2026-12-01. 391 words, about 114 s at 205 wpm. Cameo: PAT MAHOMIE (pun-name blocky character, no number, no claims).
+
+Trap: A = jug of pennies (most coins, rattles loudest). B = jug of dollar coins. Flip: dollar coin is only 2.5x the volume but worth 100x. When A wins: only if the pump counts coins; it counts dollars. Pennies lose to every other coin.
+
+Facts (checked):
+- Gas: AAA national average regular $3.4889 (12/1/26), $3.5065 yesterday, $3.6149 a week ago, $4.1732 a month ago, $3.0007 a year ago (primary: gasprices.aaa.com, read 2026-12-01). IDEAS used $3.81 (Nov 16, via wfsb.com snippet); that is stale. Another AAA page: $3.9081 on Nov 12 2026 and "falls below $4 for the first time since July" (wbtv.com 2026-11-10). Script says "about three fifty a gallon" so the number survives small daily moves.
+- Coins (US Mint coin specification table, usmint.gov/learn/coin-specifications, read via search summary; usmint.gov direct fetch was blocked): cent 19.05 mm, 1.52 mm thick, 2.500 g; nickel 21.21 mm, 1.95 mm, 5.000 g; dime 17.91 mm, 1.35 mm, 2.268 g; quarter 24.26 mm, 1.75 mm, 5.670 g; Native American / Sacagawea $1 26.49 mm, 2.00 mm, 8.10 g (Mint pages for Native American $1 coins confirm 8.10 g / 26.49 mm / 2.00 mm).
+- Coin volumes (pi r^2 x thickness): penny 433.2 mm3; dollar coin 1,102.3 mm3; ratio 2.54 ("two and a half times bigger"). Nickel 688.9, dime 340.1, quarter 808.9 mm3.
+- Gallon = 3,785,411 mm3 (3.785 L). IDEAS assumed perfect packing (8,737 pennies); loose coins fill about 64% of a jug (random close packing, story assumption; the ratio between coins is identical either way). At 64%: pennies 5,591 = $55.91; dollar coins 2,198 = $2,198 (IDEAS: $87.37 and $3,432 at perfect packing). 2,198 / 55.91 = 39.3x ("thirty-nine times more"); coin count ratio 2.54x.
+- Gas bought: 55.91 / 3.4889 = 16.0 gallons; 2,198 / 3.4889 = 630 gallons; a 15-gallon tank is a story assumption (typical cars 12-16 gal): 630 / 15 = 42 full tanks.
+- Weights: penny jug 5,591 x 2.5 g = 13.98 kg (30.8 lb, "thirty pounds"); dollar jug 2,198 x 8.1 g = 17.8 kg (39.2 lb, "almost forty pounds").
+- Other coin jugs (64% packing): nickels about 3,516 = $176; dimes about 7,123 = $712; quarters about 2,995 = $749. All beat pennies.
+- To get the dollar jug's money in pennies: 219,800 pennies = 549 kg = 39 penny jugs (used for Tally's struggling acted scene optionally).
+
+Builds (RULES 183):
+- Sets: gas station with a coin-taking pump (display shows $ amount, meter in gallons, price sign REGULAR $3.49), gate sign FILL-UP DAY, a queue of 42 cars, Dad's driveway (ending), a snack shelf.
+- Props: two gallon jugs side by side, one packed with pennies and one with dollar coins; a single penny beside a single dollar coin; scales (30 LB, 39 LB); pump hose and meter (16.0 gal, 630 gal); a pickup with a low fuel gauge; 42 cars with full tanks; coin ladder boards (nickels, dimes, quarters); a pirate chest; giant scoop, bucket, bag of chips and a collapsing shelf; car radio; football; shot clock on the pump (60 s, buzzes 0 on the final question); PENNIES / DOLLARS buttons.
+- Boards: ABOUT 5,600 PENNIES = $56; ABOUT 2,200 DOLLAR COINS = $2,198; 1 DOLLAR COIN = 100 PENNIES; VOLUME 2.5x; REGULAR $3.49; 16.0 GALLONS; 630 GALLONS; 42 FULL TANKS; 39x stamp; NICKELS $176 / DIMES $712 / QUARTERS $748 with green ticks; red X on pennies.
+- Characters: Tally, Dad, a clerk, three kids (the first with the pickup, the second carrying the jug, the third dropping it), cameo PAT MAHOMIE (red "15" jersey, headband, golden football, name sign) in the car queue, extras.
+- Acted consequences (rule 188): second kid shakes under the 30 lb jug; third drops it, pennies roll under cars; Tally hoists the 39 lb dollar jug, red face, knees knocking; the pump walks along 42 cars filling each.
+- Comparison shots (rule 182): the two jugs side by side, centred; a penny beside a dollar coin; the $56 stack beside the $2,198 stack.
