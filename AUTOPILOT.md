@@ -17,7 +17,7 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 |---|---|---|---|
 | Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | SCHEDULED + approved, all 4 platforms (IG reconnected: 97146b6d-2088-4d6b-8134-f4fecc70743d) |
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | SCHEDULED + approved, 4 platforms |
-| Thu 12/3 | 12-04 00:00 | billion_pennies_live | check 0; FINAL RENDERING |
+| Thu 12/3 | 12-04 00:00 | billion_pennies_live | SCHEDULED |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | check 0; queued to render |
 | Sat 12/5 | 12-06 00:00 | penny_per_second_live | check 0; queued to render |
 | Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | check 0; queued to render |
@@ -76,6 +76,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~04:30Z: render_list = field_vs_court_live (rendering, ~1536/2950) → billion_pennies_live (check 0; music Late Spring tempo-matched) → pool_vs_minivan_live (check 0). Agents: penny_per_second_live build, earth_vs_empire_live build. ship_next must be (re)started after each render: run it in the background after the daemon marks a clip done.
 - 2026-12-01 ~05:30Z: Wave 1 all built (check 0). Tue + Wed scheduled. Render queue: billion → pool → penny → earth; ship_next running for the next done clip. Uploads: compress (crf 21) + uguu. Next: per finished render → QA contact sheet → schedule at 00:00Z of its day → approve. After Wave 1 is scheduled: Wave 2 (trend ideas, research/trends-2026-12-01/IDEAS.md, verify numbers first).
 - 2026-12-01 ~08:50Z: session restart killed the daemon mid-billion (segs 0-11 done). Resumed with C:/Users/cjlan/repos/resume_billion.sh (segs 12-39 → post → queue2 checks → marks done → execs render_daemon for pool/penny/earth). ship_next restarted. Do NOT start render_daemon.sh separately while resume_billion.sh runs.
+- 2026-12-01 ~10:20Z: billion finished, QA ok, scheduled + approved for 12-04 00:00Z (4 platforms). Pool rendering via render_daemon (exec'd by resume_billion.sh). Restart ship_next for pool.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
