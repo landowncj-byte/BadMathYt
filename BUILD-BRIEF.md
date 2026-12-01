@@ -62,5 +62,8 @@ Every "A is as tall/big/heavy as B" line gets a dedicated shot of the two things
 ## Motivated camera (RULES 187, 2026-12-01)
 Every camera move needs a motive written in SHOTLIST.md: REVEAL (what new info), FOLLOW (which action), or PUSH (onto what). The subject stays fully framed, readable and unblocked through the whole move, and the end frame is at least as clear as the start. No moving from a good view to a worse one. The camera is always moving, and every move states its one message ("this push says: look how small the stack is"); shots may run longer so the message lands. No messageless drift.
 
+## Frame at the right scale (RULES 192, 2026-12-01)
+Every comparison or zoom shot is framed so the larger compared thing just fills the frame (80-90%), with the reference object beside it at true scale. Never zoom out past it (an Empire State stack is not shown from orbit) and push in until a small thing fills the frame (apple-thin = apple-scale shot). Write each shot's target scale in SHOTLIST.md ("frame = 381 m tall") and check it on the preview sheet.
+
 ## Act out the consequence (RULES 188, 2026-12-01)
 Every weight/size/time/effort consequence line becomes a 2-5 s acted mini-scene with Tally (or the kid who picked wrong) physically suffering it: straining at the bag that won't budge, the truck sagging as he shoves the pile on, knees buckling, the cart breaking, then the easy contrast (the winning option lifted in one hand). Numbers stay on in-world signs beside the action; a scale can appear, never instead of the struggle.
