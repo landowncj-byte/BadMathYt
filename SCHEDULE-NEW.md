@@ -167,3 +167,5 @@ Music (RULES 184, TikTok CML trending, 7DAY list 2026-12-01, all instrumental by
 
 Wave 2 music (TikTok CML 7DAY list 2026-12-01, whisper-checked instrumental): lottery_cash_live = "Time Back" (Sinny & 7vvch, 7080646813753083905); concert_booths_live = "Self Aware" (Mark Allan Wolfe, 7521887675088865297); gas_jug_live = "Prisoner" (DIDKER, 7361118354399086593); carry_limit_live = "Reb!rth" (Earl Major, 7390838440039286800).
 | 2026-12-05 16:00Z | gas_jug_live (Wave 2, "Never Pick The Penny Jug") | YT 5418cc12-aa31-4b31-bfa6-326723e0a5d3 · TT 7b73808a-23d6-41dc-a61f-aa5464c2f947 · IG 35933ec2-82d8-4a74-8d65-2e443c7b0fe6 · FB 147775cb-96af-4269-b4c7-5b51f9f3daee | approved |
+
+Wave 3 music (TikTok CML 7DAY 2026-12-01, whisper-checked instrumental): mint_press_live = "Final Game Showdown" (ProdByLucK, 7462757141536884753); movie_gate_live = "Funny" (FASSounds, 7292983468472076289); contract_day_live = "Gotta Be" (Seemann, 6902470349854623746); penny_doubler_live = "Christmas" (Axby, 7552183815725877265).

@@ -18,4 +18,8 @@ Sources: bad experience (flashback) · good experience (flashback) · friend · 
 | concert_booths_live | family (brother) | none (pre-189) | none |
 | gas_jug_live | family (Dad) | none (pre-189) | none |
 | carry_limit_live | family (uncle) | none (pre-189) | none |
-| next script | NOT family | required | VILLAIN (last 10 had none) |
+| mint_press_live (Wave 3 Thu) | bad experience (flashback: lemonade stand, cups cost more than he charged) | pay Mrs. Lin's $40,000 rent so the corner bakery keeps its ovens | VILLAIN: Cristiano Ron-Dollar-o (mocks his shoes, kicks his cup, hides the cost board; buried in pennies) |
+| movie_gate_live (Wave 3 Fri) | friend (Juno's napkin) | a year of movies with Juno plus a $20 telescope for her birthday | none (clock, crowd, small-price temptation) |
+| contract_day_live (Wave 3 Sat) | stranger/worker (Mr. Pike, ice-machine driver) | keep the free Pond Club rink lit for the town's kids | VILLAIN: Lionel Messy (laughs at his skates, knocks his cocoa, wants the pond for a parking lot; sign goes dark) |
+| penny_doubler_live (Wave 3 Sun) | pet (Waffles the bunny, her babies doubled; foot thump) | new roof and barn for Hop House bunny rescue | none (clock, crowd, a million-dollar temptation) |
+| next script | must differ from pet; prefer a source not yet used (good experience flashback, kid in line, teacher, himself); family at most 1 in 4 | required, not a rent/rescue/rink rescue again (vary: a person he wronged, a promise, a team, proving himself) | VILLAIN (last 4 were villain / none / villain / none, so villain next only if the one after is none); use a NEW bully cameo, not Ron-Dollar-o or Messy; vary the comeuppance (not buried / slid into snow) and the ending (not a warm gift or lights) |
