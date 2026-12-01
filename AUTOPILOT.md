@@ -16,7 +16,7 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 | Day | UTC | Video (clip) | Status |
 |---|---|---|---|
 | Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | SCHEDULED + approved, all 4 platforms (IG reconnected: 97146b6d-2088-4d6b-8134-f4fecc70743d) |
-| Wed 12/2 | 12-03 00:00 | field_vs_court_live | voiced; building |
+| Wed 12/2 | 12-03 00:00 | field_vs_court_live | SCHEDULED + approved, 4 platforms |
 | Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
 | Sat 12/5 | 12-06 00:00 | penny_per_second_live | voiced |
