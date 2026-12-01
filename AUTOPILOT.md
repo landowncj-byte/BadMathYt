@@ -19,7 +19,7 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | SCHEDULED + approved, 4 platforms |
 | Thu 12/3 | 12-04 00:00 | billion_pennies_live | SCHEDULED |
 | Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | SCHEDULED |
-| Sat 12/5 | 12-06 00:00 | penny_per_second_live | check 0; queued to render |
+| Sat 12/5 | 12-06 00:00 | penny_per_second_live | SCHEDULED |
 | Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | check 0; queued to render |
 
 **Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6 — TREND ideas first (rules 179-180), from research/trends-2026-12-01/IDEAS.md in its ranked order:** tall_dollars_lose (#1 Black Friday $13.1B, ISS vs Everest stacks), cash_beats_big_number (#2 Mega Millions cash vs annuity; time it before the draw news fades), higher_price_smaller_pile (#3 tour tickets, cameos The Week-Ender + Bad Bunnie), more_coins_less_money (#4 gas price jug), carry_limit (#5 MrBreast prize parody). Each new trend pass also looks for people in a current controversy (rule 181) for cameos and ideas. Before writing each: second-source every SNIPPET number (IDEAS.md marks READ/SNIPPET); drop an idea whose numbers can't be confirmed and take the next one. Add 1-3 cameos from the IDEAS.md roster.
@@ -78,6 +78,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~08:50Z: session restart killed the daemon mid-billion (segs 0-11 done). Resumed with C:/Users/cjlan/repos/resume_billion.sh (segs 12-39 → post → queue2 checks → marks done → execs render_daemon for pool/penny/earth). ship_next restarted. Do NOT start render_daemon.sh separately while resume_billion.sh runs.
 - 2026-12-01 ~10:20Z: billion finished, QA ok, scheduled + approved for 12-04 00:00Z (4 platforms). Pool rendering via render_daemon (exec'd by resume_billion.sh). Restart ship_next for pool.
 - 2026-12-01 ~11:20Z: pool scheduled + approved for 12-05 00:00Z. Penny rendering. Upload note: if crf 21 > 110 MB use crf 25 (uguu limit ~128 MB).
+- 2026-12-01 ~12:10Z: penny scheduled + approved for 12-06 00:00Z. Earth rendering; ship_next waiting. After earth: Wave 2 (trend ideas).
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
