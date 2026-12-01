@@ -89,6 +89,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~15:10Z: owner feedback → RULES 189 (vary the lesson source, family ≤ 1 in 4, log in research/LESSON-LOG.md; give Tally a personal want, stakes and a worry moment; vary pivot/ending lines). SCRIPTS.md formula + WHATIF-TEMPLATE updated. Applies to Wave 3+ scripts; Wave 2 (already voiced/built) unchanged.
 - 2026-12-01 ~15:20Z: owner → RULES 190 (always someone to root for; about half the videos get a clear bad guy with a comeuppance, half none; mix, logged in LESSON-LOG.md). New scripts only; nothing built/posted changes.
 - 2026-12-01 ~15:30Z: owner → rule 190 sharpened: the bad guy is a real bully we want to lose (mocks, laughs, snatches, cheats), ideally a parody cameo; cartoon cruelty only, no slurs/identity jokes, no real-world claims; he loses big.
+- 2026-12-01 ~15:05Z: restart killed the daemon mid lottery FINAL (segs 0-30,32 done). New reusable tool C:/Users/cjlan/repos/resume_clip.sh <clip>: renders only segments not logged ok, joins, runs checks, marks done, then execs render_daemon. Running for lottery; then concert → carry via the daemon. ship_next restarted. AFTER ANY RESTART: if render_daemon.log's last line is '=== FINAL <clip>' with no DONE, run `bash resume_clip.sh <clip>` (background), never render_daemon.sh directly.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
