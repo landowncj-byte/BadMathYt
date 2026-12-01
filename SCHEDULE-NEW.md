@@ -170,4 +170,4 @@ Wave 2 music (TikTok CML 7DAY list 2026-12-01, whisper-checked instrumental): lo
 
 Wave 3 music (TikTok CML 7DAY 2026-12-01, whisper-checked instrumental): mint_press_live = "Final Game Showdown" (ProdByLucK, 7462757141536884753); movie_gate_live = "Funny" (FASSounds, 7292983468472076289); contract_day_live = "Gotta Be" (Seemann, 6902470349854623746); penny_doubler_live = "Christmas" (Axby, 7552183815725877265).
 | 2026-12-03 16:00Z | lottery_cash_live (Wave 2, "Never Pick The Big Number", vote first comment) | YT 80214ea5-13ca-44c0-9412-5a26e8454d0d · TT e3146cb8-352f-412a-b0d2-812c13f0a2bb · IG c0c1715c-dbca-4919-8b71-26f740b3ee57 · FB 9c74a416-5b9a-47c2-b017-b8263604b010 | approved |
-| 2026-12-02 00:00Z | everest_vs_giraffe_live via BUFFER | YT 6b0f5b25f77e1a4f4a91c2a7 · IG 6b0f5b34f77e1a4f4a91c7e6 · TikTok/FB not posted (TikTok channel unconfirmed, FB not connected) | scheduled |
+| 2026-12-02 00:00Z | everest_vs_giraffe_live via BUFFER | YT 6b0f5b25f77e1a4f4a91c2a7 · IG 6b0f5b34f77e1a4f4a91c7e6 · TT (color.me.saved, owner-confirmed) 6b0f5b61f77e1a4f4a91de9e · FB not connected | scheduled |
