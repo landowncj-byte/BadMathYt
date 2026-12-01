@@ -55,3 +55,6 @@ Read WHATIF-TEMPLATE.md first. Start by copying clips/field_vs_court/make_plan.p
 
 ## Celebrity parody cameos (RULES 180, 2026-12-01)
 New builds (not already-built or already-voiced-and-building clips, unless it is nearly free) add 1-3 parody celebrity side characters with pun names (e.g. LeBron Fames) built as NEW characters (new_character.py; never edit existing ones): blocky cartoon with their signature look (jersey/number, hair colour, outfit, prop) and a name sign or jersey text with the pun name. They act in the story next to Tally (a kid in the line who picks wrong, the host, a fan). No photos, no real voices, nothing degrading. Prefer celebrities trending this week; list them in the clip's format.md.
+
+## Comparison shots (RULES 182, 2026-12-01)
+Every "A is as tall/big/heavy as B" line gets a dedicated shot of the two things side by side at true relative scale, centred, both fully in frame and in focus, nothing in front (characters step out). Build the missing landmark/object asset if needed. Every number board sits in the central safe area, big and held ≥ 1.5 s. Look at these shots specifically in the preview contact sheet.
