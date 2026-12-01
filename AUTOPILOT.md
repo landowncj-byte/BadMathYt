@@ -84,6 +84,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~14:00Z: Wave 2 scripts done (research/live-2026-12/<clip>/, WAVE2-SOURCES.md), voiced (Titan, timed 114-117 s). Music = trending CML track as the clip's own beat grid: lottery=Time Back, concert=Self Aware, gas=Prisoner, carry=Reb!rth (all whisper-checked instrumental). 3 Sonnet build agents running (lottery, concert, gas); carry_limit_live starts when one finishes. titles.txt rows added. Then: queue finals in render_list.txt + ship_next, schedule 16:00Z Thu-Sun.
 - 2026-12-01 ~14:45Z: gas_jug_live built (check 0, fix pass) → FINAL rendering via render_daemon; ship_next running. carry_limit_live build agent started. lottery + concert builds still running.
 - 2026-12-01 ~16:30Z: lottery + concert reframed (rule 182 low cameras, boards in lower third; concert ENCORE DAY banner covers BOY BAND) and queued for FINAL after gas. carry_limit_live build agent still running. QA each final's contact sheet (lottery: check the raining hundred_brick props aren't clutter; Roman-wall backdrop remains).
+- 2026-12-01 ~18:00Z: carry_limit_live reframed (lunchbox+mountain hook, 13-truck row, reveal plinths) and queued for FINAL. Known: empty floor in lower third on hook/trucks/kilos (cosmetic). All 4 Wave 2 builds done; render queue gas → lottery → concert → carry; ship_next running.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
