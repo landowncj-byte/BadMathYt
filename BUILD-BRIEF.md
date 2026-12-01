@@ -58,3 +58,6 @@ New builds (not already-built or already-voiced-and-building clips, unless it is
 
 ## Comparison shots (RULES 182, 2026-12-01)
 Every "A is as tall/big/heavy as B" line gets a dedicated shot of the two things side by side at true relative scale, centred, both fully in frame and in focus, nothing in front (characters step out). Build the missing landmark/object asset if needed. Every number board sits in the central safe area, big and held ≥ 1.5 s. Look at these shots specifically in the preview contact sheet.
+
+## Motivated camera (RULES 187, 2026-12-01)
+Every camera move needs a motive written in SHOTLIST.md: REVEAL (what new info), FOLLOW (which action), or PUSH (onto what). The subject stays fully framed, readable and unblocked through the whole move, and the end frame is at least as clear as the start. No moving from a good view to a worse one; idle drift only if framing never changes.
