@@ -157,3 +157,5 @@ All 33 unpublished v2 posts deleted from PostFast (8 Shorts x 4 platforms: doubl
 
 **2026-11-30 17:15Z — owner: "Cancel everything that's not a what if."** Deleted the 21 rebuilt fiction posts above (Prince, Goldfish, Chad, Mayor, Hot Dog, Two Dollar Parcel, Penny Heist). Only Fort Knox (What If, 11/30 20:00Z) remains scheduled. Slots from 12/1 00:00Z are free for What Ifs.
 | 2026-12-02 00:00Z | everest_vs_giraffe_live (LIVE, Tally, "Never Pick The Mountain") | YT 101e4bf8-82f8-4bd0-9ed8-c65a014db046 · TT 9799f794-34d7-457e-beae-6658df89b381 · IG 97146b6d→f44b6207-a32a-45bc-8a6f-4e7959abb158 · FB 9310dd01-fdbd-47b8-b62f-f41cae7c761f | approved |
+
+Music (RULES 184, TikTok CML trending, 7DAY list 2026-12-01, all instrumental by whisper check): billion_pennies_live = "Funny" (FASSounds, 7292983468472076289; tempo-match before final); pool_vs_minivan_live = "Double Apple" (David Cutter Music, 7413011603664259088); penny_per_second_live = "Tokyo Midnight" (ChilliZone, 7667576607158323217); earth_vs_empire_live = "Techno with a strange sense of code" (Masayuki Funami, 6817563038267213825). Files in C:\Users\cjlan\repos\tiktok_sounds\.
