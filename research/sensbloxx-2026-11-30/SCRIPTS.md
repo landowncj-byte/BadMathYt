@@ -998,7 +998,7 @@ Seconds are given for a 90 s and a 120 s cut. Sentence-length targets are the me
 | 3 | RULE | 13-17% | 12-15 s | 16-20 s | 2-4 | 5, then 2-6 | "And there's only one rule." + the rule as a command of 2-6 words. | opens B, the biggest loop: what happens when it breaks? |
 | 4 | WEIRD PART | 17-20% | 15-18 s | 20-24 s | 3 | 5, then 6-8 | "But here's the weird part." + one odd fact that does not fit yet. | opens C, the mystery |
 | 5 | HERO | 20-30% | 18-27 s | 24-36 s | 6-10 | 4-7 | Name or pet name. The flaw shown as an action. A rival. "Now everyone calls me [nickname]." | opens D, the pride loop |
-| 6 | PLANT | 30-36% | 27-32 s | 36-43 s | 2-4 | 4-8 | "[Grandpa / Dad / Nana] always tells me, [one short saying]." The hero misreads it. | opens E: what does it mean? |
+| 6 | PLANT | 30-36% | 27-32 s | 36-43 s | 2-4 | 4-8 | RULES 189: the lesson source varies each video (bad or good past experience shown as a flashback, friend, rival, kid in line, stranger, pet, teacher, or himself; family at most 1 in 4; log in research/LESSON-LOG.md). Set it up here as something we SEE; the hero misreads or ignores it. Also plant the WANT: what Tally needs the money for and who it is for. | opens E: what does it mean? |
 | 7 | TRIGGER | 36% (31-39%) | 32 s | 43 s | 1-2 | 5-12 | "Then came…" / "Until…" / "Then, one … afternoon,". Tense flips to past here and stays past. | opens F: can this be fixed? |
 | 8 | CRISIS | 36-57% | 32-51 s | 43-68 s | 9-22 (mean 15) | 5.8 | It gets worse. Three others try and fail: each is one attempt sentence (6-8 words) and one fail sentence (4-6 words). | B and F stay open; 3 to 5 loops open at once here |
 | 9 | PIVOT | about 57% (44-66%) | 51 s | 68 s | 1 | 2-5 | One short line: "Anyone except me." / "Except a [thing]." (2 of 5), "Then I remembered [the plant]." (1), "That's when I understood." (1), or a two-word action (1). The flaw becomes the answer. | closes the flaw question |
@@ -1145,7 +1145,7 @@ In plain words:
 | "But here's the weird part." | The flip fact: the one true fact that will decide the math (a bill is far thinner than a penny; every bill is the same size). Said plainly, not explained. |
 | Hero + flaw | "My name is Tally." Flaw = greed, shown as actions: he always grabs the biggest one. |
 | Nickname | Optional in 90 s. In 2 minutes: his catchphrase becomes the nickname ("Easy Money") because he always loses. |
-| Planted line from family | A grandparent's saying that is secretly the method: count the units, then ask what one unit is worth. Tally misreads it. |
+| Planted lesson (RULES 189) | A lesson from a rotating source (past bad/good experience, friend, rival, stranger, pet, teacher, himself; family at most 1 in 4) that is secretly the method: count the units, then ask what one unit is worth. Plus Tally's personal want and what he stands to lose. |
 | Trigger at about 36% | "Then came my [Pick] Day." Past tense from here. |
 | Others try and fail | Three kids ahead of him pick the obvious option. The real numbers appear as their result: total, then weight. |
 | The hero's flaw fires | "Easy money!" He runs at the obvious option. |

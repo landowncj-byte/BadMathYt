@@ -86,6 +86,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~14:10Z: lottery + concert reframed (rule 182 low cameras, boards in lower third; concert ENCORE DAY banner covers BOY BAND) and queued for FINAL after gas. carry_limit_live build agent still running. QA each final's contact sheet (lottery: check the raining hundred_brick props aren't clutter; Roman-wall backdrop remains).
 - 2026-12-01 ~14:25Z: carry_limit_live reframed (lunchbox+mountain hook, 13-truck row, reveal plinths) and queued for FINAL. Known: empty floor in lower third on hook/trucks/kilos (cosmetic). All 4 Wave 2 builds done; render queue gas → lottery → concert → carry; ship_next running.
 - 2026-12-01 ~15:00Z: gas_jug_live scheduled + approved for Sat 12-05 16:00Z (4 platforms). Lottery FINAL rendering; ship_next restarted.
+- 2026-12-01 ~15:10Z: owner feedback → RULES 189 (vary the lesson source, family ≤ 1 in 4, log in research/LESSON-LOG.md; give Tally a personal want, stakes and a worry moment; vary pivot/ending lines). SCRIPTS.md formula + WHATIF-TEMPLATE updated. Applies to Wave 3+ scripts; Wave 2 (already voiced/built) unchanged.
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs

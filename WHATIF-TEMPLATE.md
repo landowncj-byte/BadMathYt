@@ -83,6 +83,8 @@ Write the loop map on the shot list before building: `STAKES: … / CLOCK: start
 - Voice: Titan, one consistent confident energy, no whispering; the `[shouting]` tag only on the payoff multiple. No strong swears in the first 7 s or in titles.
 - Keep the sentences kid-simple (grade 3-4).
 
+- RULES 189 (2026-12-01): the lesson that flips the pick comes from a rotating source (bad or good past experience as a flashback, friend, rival, stranger, pet, teacher, himself; family at most 1 in 4; log it in research/LESSON-LOG.md). Every script gives Tally a personal want (what the money is FOR, who it helps), what he'd lose, and one low moment where we worry for him before the turn; the ending pays off the want. Vary the crisis kids, pivot line and ending habit between videos.
+
 ## 7. Ship check
 A contact sheet next to FvC (`videos/2026-11-30-field-vs-court/video.mp4`) with fps=0.7, tile 7x5. Same density of money on screen, same mix of aerials and hero close-ups, same two characters, boards readable, an ending under 2 s after the question.
 
