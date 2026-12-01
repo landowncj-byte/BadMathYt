@@ -17,10 +17,10 @@ Build in WAVES, never out of order: finish (build → render → QA → schedule
 |---|---|---|---|
 | Tue 12/1 | 12-02 00:00 | everest_vs_giraffe_live (90 s; no separate pilot/approval round) | SCHEDULED + approved, all 4 platforms (IG reconnected: 97146b6d-2088-4d6b-8134-f4fecc70743d) |
 | Wed 12/2 | 12-03 00:00 | field_vs_court_live | SCHEDULED + approved, 4 platforms |
-| Thu 12/3 | 12-04 00:00 | billion_pennies_live | voiced |
-| Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | voiced |
-| Sat 12/5 | 12-06 00:00 | penny_per_second_live | voiced |
-| Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | voiced |
+| Thu 12/3 | 12-04 00:00 | billion_pennies_live | check 0; FINAL RENDERING |
+| Fri 12/4 | 12-05 00:00 | pool_vs_minivan_live | check 0; queued to render |
+| Sat 12/5 | 12-06 00:00 | penny_per_second_live | check 0; queued to render |
+| Sun 12/6 | 12-07 00:00 | earth_vs_empire_live | check 0; queued to render |
 
 **Wave 2: a second daily video, 11 AM ET (16:00Z), Wed 12/2 → Sun 12/6 — TREND ideas first (rules 179-180), from research/trends-2026-12-01/IDEAS.md in its ranked order:** tall_dollars_lose (#1 Black Friday $13.1B, ISS vs Everest stacks), cash_beats_big_number (#2 Mega Millions cash vs annuity; time it before the draw news fades), higher_price_smaller_pile (#3 tour tickets, cameos The Week-Ender + Bad Bunnie), more_coins_less_money (#4 gas price jug), carry_limit (#5 MrBreast prize parody). Each new trend pass also looks for people in a current controversy (rule 181) for cameos and ideas. Before writing each: second-source every SNIPPET number (IDEAS.md marks READ/SNIPPET); drop an idea whose numbers can't be confirmed and take the next one. Add 1-3 cameos from the IDEAS.md roster.
 
@@ -74,6 +74,7 @@ Capacity: a 2-minute video at 24 fps ≈ 2,880 frames ≈ 1.6-2.8 h of render on
 - 2026-12-01 ~01:40Z AUTOPILOT RUNNING (owner: "Now just run autopilot"). Rules 182-185 from Thursday on. Music: trending TikTok CML instrumentals picked for Thu-Sun (SCHEDULE-NEW.md). Running: field_vs_court_live final render (daemon) + ship_next waiting; agents: billion_pennies_live fix pass, beat-snap + tempo_match.py, pool_vs_minivan_live build. Next: when billion fix lands → tempo_match tiktok_sounds/funny.m4a to its grid → audio/music.mp3 → queue render. Then build penny_per_second_live, then earth_vs_empire_live.
 - 2026-12-01 ~02:40Z: engine now has beat snap (185), pathfinding + TIMING/FRAMING/PATH checks (186-187); Tue/Wed opted out via "beat_snap": false + "pathfind": false. Rules 186-188 added (pathfinding on cue, motivated always-moving camera, act out consequences on Tally). Running: field_vs_court_live final render (500/~2950 frames at 02:30Z), billion_pennies_live fix pass 2, pool_vs_minivan_live build. Next: Wed ship+QA+schedule; billion → tempo_match tiktok_sounds/funny.m4a → render; then penny_per_second_live, earth_vs_empire_live builds.
 - 2026-12-01 ~04:30Z: render_list = field_vs_court_live (rendering, ~1536/2950) → billion_pennies_live (check 0; music Late Spring tempo-matched) → pool_vs_minivan_live (check 0). Agents: penny_per_second_live build, earth_vs_empire_live build. ship_next must be (re)started after each render: run it in the background after the daemon marks a clip done.
+- 2026-12-01 ~05:30Z: Wave 1 all built (check 0). Tue + Wed scheduled. Render queue: billion → pool → penny → earth; ship_next running for the next done clip. Uploads: compress (crf 21) + uguu. Next: per finished render → QA contact sheet → schedule at 00:00Z of its day → approve. After Wave 1 is scheduled: Wave 2 (trend ideas, research/trends-2026-12-01/IDEAS.md, verify numbers first).
 - (old) when the engine build reports, build the pilot (§3 step 4); voice scripts 2-5 as they land.
 
 ## 6. Collision rule for scheduled runs
