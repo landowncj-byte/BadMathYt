@@ -166,3 +166,4 @@ Music (RULES 184, TikTok CML trending, 7DAY list 2026-12-01, all instrumental by
 | 2026-12-07 00:00Z | earth_vs_empire_live (LIVE, "Never Pick The Line") | YT 795cd385-cdf2-4ac7-a6fb-cff9fb91cebb · TT 0c79ddaa-9c8e-4f77-930f-1a4909436762 · IG 32187ceb-eee6-431a-8d35-07bc906e4c2c · FB 8ac72af7-90f3-485f-a62e-4519fe9b39ef | approved |
 
 Wave 2 music (TikTok CML 7DAY list 2026-12-01, whisper-checked instrumental): lottery_cash_live = "Time Back" (Sinny & 7vvch, 7080646813753083905); concert_booths_live = "Self Aware" (Mark Allan Wolfe, 7521887675088865297); gas_jug_live = "Prisoner" (DIDKER, 7361118354399086593); carry_limit_live = "Reb!rth" (Earl Major, 7390838440039286800).
+| 2026-12-05 16:00Z | gas_jug_live (Wave 2, "Never Pick The Penny Jug") | YT 5418cc12-aa31-4b31-bfa6-326723e0a5d3 · TT 7b73808a-23d6-41dc-a61f-aa5464c2f947 · IG 35933ec2-82d8-4a74-8d65-2e443c7b0fe6 · FB 147775cb-96af-4269-b4c7-5b51f9f3daee | approved |
