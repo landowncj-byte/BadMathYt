@@ -18,4 +18,4 @@ Sources: bad experience (flashback) · good experience (flashback) · friend · 
 | concert_booths_live | family (brother) | none (pre-189) | none |
 | gas_jug_live | family (Dad) | none (pre-189) | none |
 | carry_limit_live | family (uncle) | none (pre-189) | none |
-| next script | NOT family | required | pick: villain or none |
+| next script | NOT family | required | VILLAIN (last 10 had none) |
