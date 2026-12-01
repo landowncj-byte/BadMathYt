@@ -59,3 +59,24 @@ First Bad Math posts go out tonight (YouTube FTX 20:00 ET, lottery 22:00 ET; Tik
 - Instagram, same video: @h4yd3nbl1ss "Thanks I'll remember this when I have to make that choice". Reply FAILED: `inbox.accountNotFound` (comment arrived on Instagram account id e82d5470…, not the badmath.tv id 1beb5c7d…). Not answered.
 - No flags, removals or topic requests. All conversations marked read.
 - Old pre-halt queue: nothing left to pause. The 21 scheduled posts are all the other session's new videos; untouched.
+
+## 2026-12-01 15:10 UTC — auto performance review (PostFast, posts 11-29 → 11-30)
+Platform medians, posts 24–72 h old (impressions): YT 240 · TT 279 · FB 243 · IG 223. (YT = impressions / views / avg s; TT = impr / avg s / full-watch; IG = impr / avg s / 3-s skip.)
+| Video | Age | YouTube | TikTok | Facebook | Instagram | Likes / comm. / shares (all) |
+|---|---|---|---|---|---|---|
+| Field vs Court (trap choice) | 37 h | 2,594 / 1,517 / 26.3 s | 4,314 / 28.1 s / 15% | 1,502 | 6,142 / 33.6 s / 20% | 334 / 13 / 0 |
+| Fake Saudi prince (Decoded) | 40 h | 240 / 74 / 6.9 s | 275 / 21.5 s / 23% | 1,354 | 1,609 / 24.3 s / 25% | 70 / 4 / 0 |
+| Pearlman airline (Decoded) | 39 h | 166 / 48 / 7.2 s | 279 / 18.7 s / 15% | 957 | 1,410 / 28.4 s / 22% | 66 / 4 / 1 |
+| Mona Lisa (Decoded) | 47 h | 258 / 65 / 3.6 s | 183 / 8.0 s / 3% | 243 | 223 / 15.6 s / 50% | 14 / 4 / 0 |
+| Year of pay in quarters (What If, no A/B) | 17–23 h | 210 / 58 / 8.2 s | 268 / 24.5 s / 13% | 1,192 | 1,486 / 28.3 s / 21% | 67 / 3 / 0 |
+| Fort Knox gold (What If, no A/B) | 18–19 h | 6 / 2 / 5.2 s | 285 / 32.4 s / 18% | 1,296 | 1,898 / 31.7 s / 20% | 83 / 3 / 1 |
+
+**Top:** Field vs Court — IG 27x, TT 15x, YT 11x, FB 6x the median; 1,517 YT views at 26 s avg; 9 TikTok comments (people answer the choice). **Bottom:** Mona Lisa — IG 3-s skip 49.7% (others 20–25%), YT 3.6 s avg, TT 3% full watch; hook "He stole the f*cking Mona Lisa…" is an old real story with no money stake or choice in line 1.
+**Lessons**
+1. The A-or-B choice is the multiplier, not "What If" alone: quarters and Fort Knox (physical What Ifs, statement hooks) got ~1/4 of FvC on IG (1.5–1.9k vs 6.1k) and ~1/15 on TikTok (~270 vs 4,314). Confirms RULES 167.
+2. Captions: every FvC caption opens with the choice ("Would you take…", "…or a basketball court…"); the five non-choice posts open with a statement and got 1–3 comments each vs 13.
+3. YouTube punishes everything except the choice video: avg watch 3.6–8.2 s on 5 videos vs 26.3 s for FvC; Fort Knox YT has 6 impressions at 19 h.
+4. IG/FB give every new-style video ~1–1.9k reach with 20–25% skip — the 3D look now clears the first 3 s; the break-out is decided on TikTok/YT.
+5. Old Decoded with a shock-word hook (Mona Lisa) is the worst opener: 2x the IG skip of every other video. One video only — watch, no rule.
+- Inbox: 3 unread, all our own first comments (no viewer comments to read). Voice per video not checked (not in PostFast data).
+- Rule added: RULES 191 (caption's first line is the A-or-B question).
