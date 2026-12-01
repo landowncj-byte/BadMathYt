@@ -61,3 +61,6 @@ Every "A is as tall/big/heavy as B" line gets a dedicated shot of the two things
 
 ## Motivated camera (RULES 187, 2026-12-01)
 Every camera move needs a motive written in SHOTLIST.md: REVEAL (what new info), FOLLOW (which action), or PUSH (onto what). The subject stays fully framed, readable and unblocked through the whole move, and the end frame is at least as clear as the start. No moving from a good view to a worse one; idle drift only if framing never changes.
+
+## Act out the consequence (RULES 188, 2026-12-01)
+Every weight/size/time/effort consequence line becomes a 2-5 s acted mini-scene with Tally (or the kid who picked wrong) physically suffering it: straining at the bag that won't budge, the truck sagging as he shoves the pile on, knees buckling, the cart breaking, then the easy contrast (the winning option lifted in one hand). Numbers stay on in-world signs beside the action; a scale can appear, never instead of the struggle.
