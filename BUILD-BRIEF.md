@@ -62,6 +62,13 @@ Every "A is as tall/big/heavy as B" line gets a dedicated shot of the two things
 ## Motivated camera (RULES 187, 2026-12-01)
 Every camera move needs a motive written in SHOTLIST.md: REVEAL (what new info), FOLLOW (which action), or PUSH (onto what). The subject stays fully framed, readable and unblocked through the whole move, and the end frame is at least as clear as the start. No moving from a good view to a worse one. The camera is always moving, and every move states its one message ("this push says: look how small the stack is"); shots may run longer so the message lands. No messageless drift.
 
+## Storyboard, idea gate, adult tone, drone camera (RULES 193-196, 2026-12-02)
+- Write STORYBOARD.md before make_plan.py: per shot the ONE message, the subject, the shot size/angle chosen for it, the emotion on faces (no default smiles), what changed. Read research/STORYBOARD-CRAFT.md first.
+- format.md starts with the idea gate: EMOTIONAL / FINANCIAL / LITERAL / WHY WATCH. Fail one → drop the idea.
+- Adult audience 18-35: adult money stakes, dry humor, Tally as a young adult; no kid whimsy.
+- Clear shot always: nothing between camera and subject at any frame (occlusion check), drone-smooth moves, subject in the central third and in focus. Move the camera or delete the blocker.
+- New props/sets/characters: generate a reference image first (image model), save it in the clip folder, build to match it.
+
 ## Frame at the right scale (RULES 192, 2026-12-01)
 Every comparison or zoom shot is framed so the larger compared thing just fills the frame (80-90%), with the reference object beside it at true scale. Never zoom out past it (an Empire State stack is not shown from orbit) and push in until a small thing fills the frame (apple-thin = apple-scale shot). Write each shot's target scale in SHOTLIST.md ("frame = 381 m tall") and check it on the preview sheet.
 
