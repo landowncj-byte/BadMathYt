@@ -69,6 +69,9 @@ Every camera move needs a motive written in SHOTLIST.md: REVEAL (what new info),
 - Clear shot always: nothing between camera and subject at any frame (occlusion check), drone-smooth moves, subject in the central third and in focus. Move the camera or delete the blocker.
 - New props/sets/characters: generate a reference image first (image model), save it in the clip folder, build to match it.
 
+## Concept art per shot (RULES 204)
+After STORYBOARD.md and before make_plan.py: generate one concept image per shot (series style) into clips/<clip>/concept/shot_NN.png + CONCEPT-PAGES.jpg, then stage every shot to match its image. Note per shot what matches and what the engine can't do.
+
 ## Frame at the right scale (RULES 192, 2026-12-01)
 Every comparison or zoom shot is framed so the larger compared thing just fills the frame (80-90%), with the reference object beside it at true scale. Never zoom out past it (an Empire State stack is not shown from orbit) and push in until a small thing fills the frame (apple-thin = apple-scale shot). Write each shot's target scale in SHOTLIST.md ("frame = 381 m tall") and check it on the preview sheet.
 
