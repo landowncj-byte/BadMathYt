@@ -12,7 +12,7 @@ Concept images: research/series/img_host_full, img_host_face, img_vault_set, img
 - Signature prop: a huge brass rubber stamp. THUNK = a decision is final. Sound: a slow typewriter ding, then a soft reversed "ka-ching" before he speaks. Catchphrases: "Your balance is... noted." and, on a loser, "Account closed." (The viewer learns to dread the word "closed".)
 - Movement: never walks. He is simply closer between cuts; head tilts in 15-degree snaps (stop-motion, 12 fps feel). When he leans in, the camera cannot back away.
 - What unsettles: he knows each person's debt to the cent, says it softly in front of everyone, and is always polite. He never raises his voice, never hurries. The cheerful ledger-clerk politeness is the horror.
-- Motive (stated): "I only collect what is owed." Real motive (slow reveal, section 4): he is what is left of Hollow Trust & Savings, and his own balance can never be cleared.
+- Motive (stated): "I only collect what is owed." Real motive (slow reveal): he is what is left of Hollow Trust & Savings; his own balance can never be cleared.
 
 ## 2. THE GAME
 
@@ -71,7 +71,6 @@ Each beat names its feeling (RULES 199); no 10-second stretch is flat.
 - Light: cold and dark. One hard amber key on the subject; teal-black everything else; red counter glow on the Teller. No bright act: the world stays dim, with only Tally's orange hoodie as colour.
 - Camera: drone-style, clear shot of the subject, nothing in front (rule 196). Push-ins on faces for fear; wide, slow pull-outs for the Wall and the vault.
 - Music: low drone plus ticking; "Numbers" by TEMPOREX as the bed on tense rounds (>=10 dB under the voice, rule 184), silence right before a trapdoor.
-- Voice: Titan, calm and low for the Teller's lines, [excited] only on relief, [shouting] only at a reveal.
 - Platform-safe scary: the threat is dread and disappearance. Show the hand reaching, the floor opening, the coin landing. Never blood, gore, injury, weapon violence, or a body. "Collected" and "closed" only. The bully's cruelty is words and slapstick. Parody names are fictional characters.
 
 ## 7. SYMBOLS, PLANTS AND PAYOFFS (RULES 200)
@@ -84,8 +83,8 @@ Theme: every debt is owed to someone, and "paying" can mean paying for another p
 - SOUND: reversed "ka-ching" before the Teller speaks (a bank that opens backwards). "Account closed." is the death knell; Tally says "Account open." to Wes's coin in ep 12.
 - Set Easter eggs: plaque "HOLLOW TRUST & SAVINGS, EST. 1931"; teller window #7 always has a "CLOSED" sign; a dusty 1989 calendar on the wall; a wedding band in the Teller's left glove; a bag of 4,000 deposit slips.
 - Dramatic irony: the viewer sees Grant whisper to the Teller (ep 3) before Tally does (ep 5); the viewer knows Tally's cuff reads the same as Dez's.
-- Parallels: Tally's first pick (free $150) and Dez's last pick; Hollis (ep 1) and Wes (ep 8) both pick kindly and lose.
-- Callbacks: Dot's "the fee is the loan" (ep 1) returns in eps 5, 9, 11.
 - Plants to payoffs: the 4,000 slips (ep 1) -> R5 (ep 10); the stamp THUNK (ep 1) -> the stamp is how Tally clears the Teller (ep 12); the 60-second shot clock count (ep 2) -> an extra 5 seconds (ep 12); Nia's pen (ep 2) -> fine print that frees the coins (ep 12); Wes's "kid" (ep 3) -> Wes's last word (ep 8); the "CLOSED" window 7 (ep 4) -> the Teller's own booth (ep 10).
 
-Image notes: the vault set image shows "Riverton" on the floor; build it as Hollow Trust. Contestants wear their own clothes, never uniforms (first draft of img_collected had green numbered tracksuits, too close to Squid Game; it was discarded and re-rolled).
+Image notes: the set image shows "Riverton"; build it as Hollow Trust. Contestants wear own clothes, never uniforms (a first draft with numbered green tracksuits was discarded as too close to Squid Game).
+
+TEMPLATE ADDITIONS (RULES 201): every beat carries a visual question chain (raise it, or answer it and raise the next; one is always open until the cliffhanger). Each loop opens on a word with an unresolved image and closes on a word with the same image resolved from a matching angle, plus a payoff beat (impact frame, music hit, held reaction). Each episode's format.md has a LOOPS table.
