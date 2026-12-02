@@ -1330,3 +1330,5 @@ Where the samples sit outside the winners' range, and why:
 1. BREAKDOWN section 6 proposes a "What if someone offered you…" opening and a 45 s template with a countdown and a "BROKENOMICS!" sign-off. These samples use the SensBloxx "In this world," opening and a warm ending with no sign-off, as asked. The two cannot both be the template; pick one per test.
 2. The samples say "My name is Tally." Only two of the five winners name the narrator in the script (Ocean and Fire, at 23-24% of the runtime), not every script as BREAKDOWN states. Naming Tally is still recommended because the channel needs the mascot.
 3. Runtimes are estimates. Time the first voice take and trim the WORLD section first if it runs long; it is the only section where the samples are at the top of the winners' share of runtime.
+
+- RULES 203 (permanent, all scripts): write the script as a continuous chain of open questions; every answer opens the next one; never ~10 s with no open question; list the chain at the top of format.md; each question opens/closes visually on the same words (201).

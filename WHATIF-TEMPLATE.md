@@ -106,3 +106,5 @@ A contact sheet next to FvC (`videos/2026-11-30-field-vs-court/video.mp4`) with 
 
 ## 10. Live animation (RULES 173) — overrides the "pose" habits in §2-§3
 Field vs Court's beat ORDER and story loop stay, but its staging was mostly posed characters and camera angles. From now on each beat is an ACTION performed on screen: write `ACTION:` per beat (who does what, start → end, in one continuous move), give every character a moving verb in every shot (walk/run/carry/push/climb/throw/stack/drive/fall/chase/give/hug/high_five/fly/loop…; reactions happen while moving), move props with `path`, and shoot it with moving cameras (`follow=True`, tracking glides, push-ins, crane-ups) in fewer, longer takes. A pose-only shot fails review. Final details follow research/sensbloxx-2026-11-30/BREAKDOWN.md (RULES 172).
+
+- RULES 203 (permanent, all scripts): write the script as a continuous chain of open questions; every answer opens the next one; never ~10 s with no open question; list the chain at the top of format.md; each question opens/closes visually on the same words (201).
