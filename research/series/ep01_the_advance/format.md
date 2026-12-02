@@ -1,59 +1,48 @@
-# ep01_the_advance (series "The Ledger Game", RULES 198-201)
+# ep01_the_advance (series "The Ledger Game", RULES 198-208), NEW script (382 words, 104.4 s, Owen voice)
 
 ## IDEA GATE (rule 194), weighted: emotional and why-watch first
-- EMOTIONAL (highest): a broke guy with a dead phone gives his last snack to a scared stranger, then we watch a kind man we just met pay for a mistake anyone would make. Fear for Tally, anger at Musk-rat, a gasp on the last line.
-- WHY WATCH (highest): "A creepy bank-monster makes broke people play a game where the wrong pick drops you through the floor, and the guy narrating is secretly looking for his brother."
-- FINANCIAL: payday loans cost far more than they look; $15 per $100 sounds small, but repeated, the fees pass the money you got.
-- LITERAL/CURIOSITY: "Wait, a $300 loan can cost $180 in fees in two months and you still owe the $300?"
+- EMOTIONAL: a broke man we like (Hollis, night janitor, a daughter who needs braces) makes the choice anyone would make and we watch him pay for it; a bully (Musk-rat) cheats the room; a brother (Dez) who never came home. Dread, then anger, hope, grief, a gasp on "He picked A."
+- WHY WATCH: "A creepy white-box banker makes twelve broke people pick a door, and the guy narrating is secretly looking for his brother."
+- FINANCIAL: a small fee repeated is a trap: a $300 advance that charges $45 every two weeks costs $180 in four bells and you still owe the $300. $15 per $100 per two weeks is 391% a year.
+- LITERAL/CURIOSITY: "Wait, the $300 door loses to the $150 door?"
 
 ## FEELING ARC (rule 199)
-dread -> pity/attachment -> fear -> anger at Musk-rat -> hope -> relief -> grief -> vindicated laugh -> dread. Per-beat tags in signs.md; no 10-second stretch is flat.
+dread (twelve wake) -> awe/horror (names on the coins) -> fear (the Teller) -> pity (Tally's debt) -> temptation (two doors) -> anger (Musk-rat's shove) -> attachment (Hollis) -> rising fear (the fee stack) -> hope (Dot) -> surprise (the math) -> relief (door B) -> anger (Musk-rat on B) -> grief (Hollis gone) -> shock (the eye flips, the Teller leans in) -> dread (your brother picked A). Per-shot tags in STORYBOARD.md.
 
-## Format
-Story-first monster-game episode, ~398 words, ~2 min. Round 1 of 12. Series bible: research/SERIES-BIBLE.md. Not financial advice.
+## Trap and math flip (one reveal)
+Door A $300 now, but every bell takes $45 "for waiting"; Door B $150, takes nothing; four bells; under $150 at the fourth bell = closed. A: $300 - 4 x $45 = $120 (< $150). B: $150. Flip: a repeating fee passes the money received. Sources (CFPB: median $15 per $100 per 14 days, 391% APR on $350; CFPB Ask: $45 rollover on a $300 loan; Pew) as in the earlier draft; script says "real lenders", no year.
 
-## Trap and math flip (kept short, one reveal)
-A = $300 advance, owe $345 each bell or pay $45 to roll (looks twice as big). B = $150 free. Four bells: A pays $45 x 4 = $180 in fees, still owes $300 (net -$180); B nets +$150. Flip type: a fee that REPEATS (rollover) until the fees pass the money received; new vs the excluded list. A wins only if you can repay at bell one. Bells stand in for two-week cycles.
+## LOOPS (rule 201): visual open and close on the matching words
+| loop | story open (word) | VISUAL OPEN | story close (word) | VISUAL CLOSE |
+|---|---|---|---|---|
+| A who are the twelve / who survives | "Twelve of us woke up" | twelve strangers on the floor; eye reads 12 on "Twelve." (shot 8) | "Eleven." | coin HOLLIS clangs on the Wall; the eye counter reads 11 from the same close frame |
+| B the shut vault | "The vault door was already shut" | wide push on the sealed round door | "Round two, Thursday." | same angle, door ajar, a slice of gold light, a Thursday sign |
+| C the fee | "forty-five dollars" | empty fee board falls ($0 then $45) | "One hundred eighty gone" | board slam to $180, impact frame |
+| D Musk-rat's trick | "Easy. Three hundred." | smirk, hands behind his back, low angle | "He had slipped onto B" | same hands, same low angle, on door B, found in Tally's POV |
+| E whose names | "Every coin had a name" | names on the coins, one empty dish | "HOLLIS." | the empty dish takes the HOLLIS coin |
+| F his brother | "Dez got the same invitation" | a coin high on the Wall glints; the ledger page is sealed | "He picked A." | the sealed page falls open on a torn name (D E, PAID ON TIME) |
+Payoffs: impact frames + hit-stop on THUNK x3, the $45 board, the $180 board, the coin clang; held reaction on Hollis; music hit on "Eleven".
 
-## Real numbers and sources (checked 2026-12-01; the research is older, so the script says "real lenders", no year)
-1. CFPB, Payday Loans: Highlights From CFPB Research (median fee $15 per $100, 14-day term, 391% APR on $350, over 80% of loans rolled over or reborrowed): https://files.consumerfinance.gov/f/documents/Payday_Loans_Highlights_From_CFPB_Research.pdf (2013-2016 era).
-2. CFPB Ask, costs and fees for a payday loan ($45 rollover; $300 loan costs $90 over four weeks): https://consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/ (undated, accessed 2026-12-01).
-3. Pew Charitable Trusts, How Borrowers Choose and Repay Payday Loans (Feb 2013): https://www.pewtrusts.org/-/media/assets/2013/02/20/pew_choosing_borrowing_payday_feb2013-(1).pdf and fact sheet (Jan 2016) https://www.pewtrusts.org/research-and-analysis/fact-sheets/2016/01/payday-loan-facts-and-the-cfpbs-impact (average $375 borrowed, $520 fees over five months).
-Counterpoint, not on screen: some think tanks argue APR overstates short loans.
+## VISUAL QUESTION CHAIN (rule 201 follow-up, each question opens on its word and is answered on the answering word)
+who are the twelve (g0) -> whose names are on the coins (g26) -> what is the thing in the window (g38) -> what will he do / what is the stamp (g75) -> why is Tally here: Dez (g94) -> which door (g110) -> what is the fine print (g191) -> will Hollis make it (g210) -> where did Musk-rat go (g285) -> what happened to Dez (g361). Full per-shot table in bounce/clips/ep01_the_advance/STORYBOARD.md.
+
+## POINT OF VIEW (rule 208): everything is what Tally sees
+POV (the Teller towering, the doors at his feet, the fine print), over-the-shoulder, reaction close-ups, half-seen things at the frame edge. Musk-rat on B is revealed only in Tally's eyeline at "Bell three" (shot 27).
+
+## BUILT TO THE CONCEPT ART (match notes)
+- THE TELLER (prop rig, ~10.9 studs = 3.4 m, twice a contestant; img_host_full / img_host_face): bone-white cracked cube head tilted 7 degrees, two small red digital counters (his right eye = contestants left, 12 -> 11; left eye = round clock), brass teller-grill mouth with an arched bar, charcoal pinstripe suit of stacked boxes with name plate THE TELLER and a watch chain, shoulder boxes, left arm long with a big white blocky glove and a wedding band, right arm = separate rig with the brass APPROVED stamp (swings for THUNK), no legs: a receipt-paper ribbon with climbing numbers curls from the hips along the floor. Matches the art's silhouette, palette and stamp; differences: rig is boxes (no cloth), mouth slat does not animate, stoop is a tilt.
+- THE VAULT (img_vault_set; set `ledger_vault`): black reflective marble floor with a brass HOLLOW TRUST & SAVINGS EST. 1931 seal, black marble walls and pillars, giant round vault opening with gold glimpsed inside and the door leaf as a prop, ten brass-barred teller windows (7 CLOSED), red TIME REMAINING board (props tb_4..tb_1), banners TRUST PAYS FOREVER, doors A (amber) / B (ice) as floor pads and doorways, ledger crates, deposit-slip cart, 1989 calendar, drifting mist layers, one hard amber point light over the stage, teal fill. Differences: no true volumetric fog (haze + mist layers + bloom), no dust motes.
+- THE WALL: 96 gold coins stamped with names and one empty dish; prop coin_hollis spins in and clangs into it. Matches the art's wall of named coins.
+- Cast (new_character.py): hollis (47, janitor, grey work shirt), dot_gig (19, hoodie), musk_rat (black quarter-zip, smug; parody), ct_a..ct_h (8 contestants), tally (existing).
+- Brass wrist-cuffs (props cuff_*), gold trapdoor + dark hole (trapdoor_closed/open), receipt tendrils (ribbon_tendrils, no gore), brass bell (bell_stand + bell_swing reused).
+- Generated concept images: bounce/clips/ep01_the_advance/concept/ (CONCEPT-PAGES.jpg), only for new scenes (hook, Wall names, doors, trapdoor, lean-down); other shots reuse research/series/img_*.png.
 
 ## RULES checks
-- Lesson source (189): KID IN LINE (Dot's mom). Previous was pet; no family.
-- Villain (190): YES, Elon Musk-rat (fictional parody cameo). Cruel act: kicks Tally's coin cup down the drain. Goal: fewer survivors, bigger share. Comeuppance: caught standing on B, Dot's coin, room roars.
-- Want: $1,850 rent in three days (survivor earnings wired at dawn); secretly, to find Dez.
-- Hook (191): CLIFFHANGER + dated Part 2 ("Round two drops Thursday"). First comment: "Door A or B? Most-liked answer picks who Tally trusts in Round 2."
-- Ending habit: spoken stinger, no warm gift.
-
-## LOOPS (rule 201): each opens on a word with an unresolved image and closes on a word with the same image resolved
-| loop | open word + image | close word + image |
-|---|---|---|
-| A: who survives round one | "Pick a door" + doors A/B glowing, floor blank | "Eleven" + same doors, one new coin on the Wall, counters 12 -> 11 |
-| B: the shut vault | "closed behind me" + vault door shuts, wheel spins | "Round two drops Thursday" + same door from the same angle, wheel turns, light leaks in |
-| C: what the fee costs | "forty-five dollar fee" + empty fee board | "a hundred eighty" + board full at $180, slam, impact frame |
-| D: Musk-rat's trick | "Fewer survivors, bigger share" + his hands behind his back, shadow on B | "He's on B" + same hands in frame, cuff on B, crowd roars |
-| E: Dot's laugh | "last time anyone laughed" + Dot laughing, cut to black | "The room roared" + Dot's laugh returns, held reaction |
-| F: his brother | "Your brother paid on time" + sealed ledger page in the Teller's glove | "Until he didn't" + page falls open, a name cropped, torn |
-Payoff beats: impact frame on THUNK and the HOLLIS coin; music hit on "Eleven"; held reaction on Dot.
-
-## VISUAL QUESTION CHAIN (rule 201 follow-up): see signs.md column "visual question"; chain: inside the vault? -> who shakes? -> what is the dark shape? -> which door? -> who steers the crowd? -> what happens to Hollis? -> who is lying? -> whose name is on the page?
+- Lesson source (189): Dot's mom's loan (kid in line). Villain (190): Musk-rat (fictional parody; cruelty is a shove and a lie; comeuppance in ep 2). Want: Tally needs rent and Dez; need: accept Dot's warning. Hook (191): CLIFFHANGER + dated Part 2. Ending habit: spoken stinger.
+- Series sign-off "Brokenomics." does not fit (script ends at 104.4 s with the question): skipped, flagged for the owner.
 
 ## PLANTS -> PAYOFFS
-- 4,000 deposit slips (cart) -> the 1989 depositors (ep 10).
-- THUNK stamp: final -> Tally turns the stamp on the Teller (ep 12).
-- Window 7 CLOSED -> Dot hides there, finds the 1989 calendar (ep 4); the Teller's own booth (ep 10).
-- Dot's "rent on the same money" -> returns in eps 5, 9, 11.
-- "Your brother paid on time. Until he didn't." -> Dez's coin (ep 4), warm coin (ep 6).
-- Musk-rat's share motive -> why he cheats until ep 11.
+- coin_dez glint on the Wall (g103) -> Dez's coin (ep 4). 4,000 deposit slips (cart) -> ep 10. Window 7 CLOSED -> ep 4 / ep 10. 1989 calendar -> ep 10. THUNK stamp -> Tally turns it on the Teller (ep 12). Ring on the Teller's left glove -> ep 8. Dot's loan line -> eps 5, 9, 11. The sealed ledger page -> Dez's fate.
 
-## SYMBOLS, CLUES, THEME
-- Symbols: coin (money to person); ledger-tick; red eyes vs Tally's orange.
-- Clues: the Teller knows Tally's name unprompted; ring on his left glove; right eye counts the living.
-- Dramatic irony: viewers see Musk-rat step onto B before Tally does.
-- Theme: a small fee repeated is a trap; kindness costs, and should be repaid.
-- Want vs need: Tally wants rent and Dez; needs to accept help (Dot's warning).
-
-## ATTACHMENT checklist (12): 1 want at 0:00 yes; 2 vulnerability (dead phone) yes; 3 pet-the-dog (granola bar by 0:15) yes; 4 competence (the math) yes; 5 feelings tagged yes; 6 bully act + goal yes; 7 Teller effect-first, calm, ring tell yes; 8 packages (Dot, Hollis) yes; 9 named peril (Hollis) yes; 10 mirror (2% phone, overdraft) yes; 11 wordless hold (hand over A) yes; 12 loop + hook + plant yes.
+## SYMBOLS
+Coin (money to person), ledger-tick, red eyes vs Tally's orange, typewriter ding before the Teller speaks, reversed ka-ching, bells (time), the stamp (finality). Theme: a small fee repeated is a trap; kindness costs and should be repaid.

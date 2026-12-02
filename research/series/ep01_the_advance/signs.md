@@ -1,28 +1,43 @@
-# ep01_the_advance: signs, actions, feelings and visual questions (~398 words, ~117 s at 205 wpm)
+# ep01_the_advance: signs, actions, feelings and visual questions (NEW script, 382 words, 104.4 s)
 
-Subject named per shot (rule 196); one message per shot (rule 193). VQ = visual question (rule 201 follow-up): each beat raises one (R) or answers the last and raises the next (A>R). At least one VQ is open at every moment until the final cliffhanger.
+Subject named per shot (rule 196); one message per shot (rule 193); Tally's POV (rule 208). VQ = visual question (R raises, A answers). Full table with camera, motive, speaker, critique: bounce/clips/ep01_the_advance/STORYBOARD.md.
 
-| t | line | shot / action / in-world sign | feeling | visual question |
+| t | line | in-world sign / picture | feeling | VQ |
 |---|---|---|---|---|
-| 0 | Forty-one dollars | Close on Tally's phone at 2%: OVERDRAWN text; eviction notice taped on a door behind. Sign: RENT $1,850 DUE 3 DAYS | pity, mirror | R: what is he signing up for? |
-| 6 | So I signed | Hand signs HOLLOW TRUST INVITES YOU; vault door shuts, wheel spins (loop B open) | unease | A: signed. R: what is inside the vault? |
-| 11 | A girl shook | Dot (19) trembling; Tally hands her his last granola bar. Sign: DOT, 19, GIG DRIVER | warmth | A: inside = people. R: why is she shaking? |
-| 17 | last time anyone laughed | Dot laughs, cut to black | dread | R: who stops laughing? |
-| 20 | Lights died | Red counters flip in dark (right eye 12): ledger-tick, dropped shoe, receipt paper slides. Never fully shown | fear | A: the dark has a shape. R: what is it? |
-| 25 | Welcome | Teller in teller window, stamp THUNK, impact frame, push-in | fear | A: it is tall and polite. R: what is the stamp for? |
-| 32 | Door A / Door B | Doors A (amber), B (teal) glow on floor. Signs: A $300 NOW OWE $345 EACH BELL OR PAY $45 TO WAIT; B $150 FREE; 4 BELLS | tension | A: the stamp decides doors. R: which door is safe? |
-| 42 | Easy, right? | Wide: crowd drifts to A. Cuff plates: HOLLIS, DOT, TALLY, MUSK-RAT | dry laugh | R: who is steering them? |
-| 46 | Musk-rat | Musk-rat hands out "scale or die" stickers, kicks the coin cup down the drain grate. Crowd laughs | anger | A: it is him. R: what does he want? |
-| 54 | Hollis | Hollis (47) offers half his sandwich. Sign: BRACES $2,800 | attachment | R: what happens to him? |
-| 60 | He picked A | Hollis steps on A, THUNK, impact frame | dread | A: his door. R: is A a trap? |
-| 66 | Hand hovered | Tally alone, hand over A, face hold 1.5 s, soft piano note | sadness | R: will Tally pick wrong too? |
-| 72 | Bell one | Fee board stacks: $45, $90, $135. Receipt paper curls up Hollis's boots | rising fear | A: the fee stack grows. R: where does the paper pull him? |
-| 82 | Dot grabbed my sleeve | Dot close-up, urgent. Lesson plant | hope | R: what does she know? |
-| 88 | the math | Board slam: A -$180 vs B +$150; "$15 PER $100 EVERY 2 WEEKS = 391% A YEAR" | surprise | A: the stack passes the gift. R: can Hollis still be saved? |
-| 98 | I stepped onto B | Tally steps on B, THUNK | relief | A: his door. R: what happens at bell four? |
-| 101 | Bell four | Hollis's floor turns gold, paper drags him down; coin clangs onto Wall: HOLLIS; counters 12 -> 11 | grief, horror | A: the price of A. R: who is on the right door? |
-| 109 | Dot shook | Dot on his shoulder; hold on survivors' faces | sadness | R: who is lying? |
-| 112 | Musk-rat on B | Musk-rat stands on B; Dot throws a coin; crowd roars | anger to laugh | A: he lied. R: what does the Teller say? |
-| 116 | Your brother | Teller leans in; Tally freezes; sealed ledger page in the Teller's glove | shock, dread | R: whose name is on that page? (open into ep 2) |
+| 0.0 | Twelve of us woke up inside a bank that died in 1989 | twelve strangers wake on wet black marble; plaque HOLLOW TRUST & SAVINGS EST. 1931, calendar 1989 | dread | R: who are the twelve? |
+| 2.9 | The vault door was already shut | giant round door, wheel, rivets | claustrophobia | A: where. R: what is behind it? |
+| 4.5 | thousands of gold coins | the Wall | awe | A: the wall. R: what are they? |
+| 6.7 | Every coin had a name on it | names on coins, one empty dish | horror | A: people. R: who is missing? |
+| 8.0 | Then the lights came on. Something stood in the teller window | amber key slams on; half-seen figure | fear | R: what is it? |
+| 10.7 | Too tall. Too still | Teller from ribbon to stamp | dread | A: huge |
+| 12.2 | A white box for a head. Two red numbers for eyes. "Good evening" | face, counters 12 / 04, grill | uncanny | R: what does he say? |
+| 16.4 | "Every one of you owes... Or you are closed." | huddle; stamp arm rises | fear, anger | R: what is closed? |
+| 20.2 | THUNK. His eye flipped. Twelve. | stamp slams, mark APPROVED, eye 12 | jolt | A: the stamp |
+| 23.6 | I owe twenty-three thousand dollars | cuff sign TALLY -$23,400 | pity | R: why is he here? |
+| 26.2 | my brother Dez... never came home | coin glints high on the Wall | sadness | R: where is Dez? |
+| 29.6 | Round one. Two doors on the floor | pads A (gold) and B (ice) ignite | tension | R: which? |
+| 31.4 | Door A: $300 right now. Door B: $150 | signs A: $300 NOW, B: $150 FREE | temptation | A: terms |
+| 35.2 | fourth bell... less than $150 is closed | bell, red TIME REMAINING board | dread | R: who breaks? |
+| 40.3 | Musk-rat laughed ... Easy. Three hundred. | smirk, hands behind back | anger | R: his plan? |
+| 44.4 | He shoved me. Move, intern. | shove | anger | R: who helps? |
+| 46.4 | Hollis grabbed my shoulder ... shaking | trembling hands | attachment | A: a friend |
+| 50.6 | My girl needs braces, kid | Hollis close | sympathy | R: will A hurt him? |
+| 53.2 | He stepped on A. THUNK. fine print | stamp mark; sign FINE PRINT: A -$45 EVERY BELL | dread | R: the print |
+| 56.6 | Every bell, Door A takes forty-five dollars | fee board slams | alarm | A: it grows |
+| 59.6 | Bell one. Hollis paid. Bell two. | fee $45 then $90, paper curls | rising fear | R: where does the paper go? |
+| 62.5 | He looked at me like he already knew | Hollis face | sadness | |
+| 63.9 | Dot ... grabbed my sleeve. "My mom took that loan." | Dot close | hope | R: what does she know? |
+| 66.7 | "Real lenders charge it every two weeks." | Dot points at the doors | hope | A: how |
+| 69.4 | I counted. Four bells. $180 gone ... $120. Less than $150 | board A -$180 / B +$150; sign $300 - $180 = $120 | surprise | A: A is a trap |
+| 74.2 | Door B pays one fifty | cold door B | relief | |
+| 76.4 | I stepped on B | stamp mark under him | relief + fear | |
+| 78.8 | Bell three. Musk-rat wasn't on A anymore ... He lied | Tally POV pan: empty A, Musk-rat on B | anger | A: where he went |
+| 84.2 | Bell four. The floor under Hollis turned to gold | gold tile, cracks, paper | horror | |
+| 86.7 | He didn't scream... "Tally." And he was gone | hole, tendrils, sink | grief | R: where? |
+| 90.0 | A coin spun up ... rang against the wall. HOLLIS. | coin clangs into the empty dish | grief | A: he became a coin |
+| 93.3 | The red eye flipped. Eleven. | eye 11 | shock | |
+| 94.8 | the Teller leaned down ... hear his gears | lean variant, face fills the lens | terror | |
+| 98.0 | "Your brother stood exactly where you are standing." "He picked A." | sealed page falls open: D E, PAID ON TIME | shock | A: Dez was here |
+| 102.2 | Would you have picked A? Round two, Thursday. | same door as shot 1, ajar, sign ROUND TWO: THURSDAY | dread | open into ep 2 |
 
-Plants visible: cart of 4,000 deposit slips behind the Teller; window 7 CLOSED sign; THUNK stamp; 1989 calendar.
+Plants visible: deposit-slip cart behind the stage; window 7 CLOSED; THUNK stamp; 1989 calendar; ring on the Teller's left glove; coin DEZ high on the Wall.
